@@ -2,7 +2,7 @@
 
 [![checks](https://github.com/lyhjeremy/validated/actions/workflows/ci.yml/badge.svg)](https://github.com/lyhjeremy/validated/actions/workflows/ci.yml)
 
-Finds free and cheap visitor parking in Los Angeles County, says what would change the price, and counts down to when you have to leave. Not launched yet. [Read the write-up](https://lyhjeremy.github.io/validated/overview/).
+Finds free and cheap visitor parking in Los Angeles County, says what would change the price, and counts down to when you have to leave. A beta covering 12 places is at [lyhjeremy.com/validated](https://lyhjeremy.com/validated/). [Read the write-up](https://lyhjeremy.com/validated/overview/).
 
 ## How it works
 

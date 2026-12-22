@@ -1,6 +1,6 @@
 # Validated: what parking will cost in Los Angeles, and when to leave
 
-Status on December 22, 2026: in progress, not launched. The illustrated version is at [lyhjeremy.github.io/validated/overview](https://lyhjeremy.github.io/validated/overview/).
+Status on December 22, 2026: a beta covering 12 places is at [lyhjeremy.com/validated](https://lyhjeremy.com/validated/). The illustrated version of this write-up is at [lyhjeremy.com/validated/overview](https://lyhjeremy.com/validated/overview/).
 
 ## The problem
 
