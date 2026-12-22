@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { publishAreas } from '../../shared/engine/publish-area.ts';
 import { loadParkingData } from './ask.tsx';
 import { Find } from './Find.tsx';
-import { type Car, type Data, loadCar, saveCar, span, today } from './lib.ts';
+import { type Car, type Data, loadCar, locate, meters, saveCar, span, today } from './lib.ts';
 import { Parked } from './Parked.tsx';
 
 export function useNow(everyMs = 15_000) {
@@ -25,6 +25,20 @@ export function App() {
   const date = today(now);
   const rules = useMemo(() => data && publishAreas(data.areas, date).rules, [data, date]);
   const setCar = (c: Car | null) => { saveCar(c); setCarState(c); };
+
+  // Saving a car also notes where the phone is, unless the phone is clearly somewhere else.
+  const park = (c: Car) => {
+    setCar(c);
+    setTab('parked');
+    const at = data?.areas.flatMap((a) => a.facilities).find((f) => f.id === c.facilityId)?.entrances[0];
+    void locate().then((p) => {
+      const saved = loadCar();
+      if (!p || (saved && saved.entry !== c.entry)) return;
+      const here = { lat: p.coords.latitude, lng: p.coords.longitude, accuracy: Math.round(p.coords.accuracy) };
+      if (at && meters(here, at) > 800) return;
+      setCarState((now) => { if (!now || now.entry !== c.entry) return now; const next = { ...now, ...here }; saveCar(next); return next; });
+    });
+  };
 
   useEffect(() => {
     const sync = () => setCarState(loadCar());
@@ -49,8 +63,8 @@ export function App() {
         {!failed && !rules && <p>Loading</p>}
         {rules && data && (
           <>
-            <div hidden={tab !== 'find'}><Find data={data} rules={rules} now={now} onPark={(c) => { setCar(c); setTab('parked'); }} /></div>
-            {tab === 'parked' && <Parked rules={rules} car={car} setCar={setCar} now={now} />}
+            <div hidden={tab !== 'find'}><Find data={data} rules={rules} now={now} onPark={park} /></div>
+            {tab === 'parked' && <Parked rules={rules} car={car} setCar={setCar} park={park} now={now} />}
             {tab === 'about' && <About />}
           </>
         )}
@@ -73,8 +87,9 @@ function About() {
       <p>Validated covers parking in Los Angeles County. Prices and rules come from public pages, each with its source and date. Coverage is still small.</p>
       <p>Posted signs and the garage's own prices always win. Street meters are shown with their city rate and time limit; hours, sweeping and permits are not included, so check the sign.</p>
       <h3>Privacy</h3>
-      <p>There is no account, no tracking and no analytics. A saved car stays in this browser until you clear it. If you type a sentence or record one, it goes to this project's own server, where Cloudflare's AI reads it. It is not stored or logged by the app.</p>
-      <p>Meter data: City of Los Angeles, LADOT. Coordinates: OpenStreetMap contributors. Fonts: Anybody, Archivo and Archivo Narrow, under the SIL Open Font License.</p>
+      <p>There is no account, no tracking and no analytics. A saved car stays in this browser until you clear it. If you type a sentence or record one, it goes to this project's own server, where Cloudflare's AI reads it. It is not stored or logged by the app. An address you search for is looked up with OpenStreetMap's search service, through the same server.</p>
+      <p>Your location is used to center the map and to save where you parked, if you allow it. It stays in this browser, with any photo of your spot. If you turn on reminders, this project's server keeps your browser's notification address and the two times until they have rung.</p>
+      <p>Meter data: City of Los Angeles, LADOT. Coordinates, lots and address search: OpenStreetMap contributors. Fonts: Anybody, Archivo and Archivo Narrow, under the SIL Open Font License.</p>
     </section>
   );
 }

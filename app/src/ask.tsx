@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { Fields } from '../../shared/engine/parse.ts';
 
 // Empty in development (Vite forwards /api to the local server). Without an address, a built app offers the form only.
-const API: string | null = import.meta.env.VITE_API_URL ?? (import.meta.env.DEV ? '' : null);
+export const API: string | null = import.meta.env.VITE_API_URL ?? (import.meta.env.DEV ? '' : null);
 export const canAsk = API !== null;
 const RECORD_MS = 20_000;
 
@@ -40,6 +40,17 @@ export async function readSentence(text: string): Promise<Reading> {
   } catch { return { problem: problem() }; }
 }
 
+export type Spot = { name: string; address: string; lat: number; lng: number };
+
+/** Looks up an address or a place name that is not on the checked list. */
+export async function findAddress(words: string): Promise<{ places: Spot[] } | { problem: string }> {
+  try {
+    const res = await fetch(`${API}/api/geocode?q=${encodeURIComponent(words.slice(0, 300))}`, { signal: AbortSignal.timeout(8000) });
+    const body = (await res.json()) as { places?: Spot[]; error?: string };
+    return Array.isArray(body.places) ? { places: body.places } : { problem: body.error === 'slow_down' ? problem(body.error) : 'The address search is not answering. Pick a listed place.' };
+  } catch { return { problem: 'The address search is not answering. Pick a listed place.' }; }
+}
+
 export function Mic({ onText, onProblem }: { onText: (text: string) => void; onProblem: (message: string) => void }) {
   const [state, setState] = useState<'idle' | 'recording' | 'reading'>('idle');
   const recorder = useRef<MediaRecorder | null>(null);
@@ -69,5 +80,12 @@ export function Mic({ onText, onProblem }: { onText: (text: string) => void; onP
       setState('recording');
     } catch { onProblem('The microphone is not available. Type instead.'); }
   };
-  return <button type="button" disabled={state === 'reading'} aria-pressed={state === 'recording'} onClick={() => (state === 'recording' ? recorder.current?.stop() : void start())}>{state === 'recording' ? 'Stop' : state === 'reading' ? 'Reading' : 'Speak'}</button>;
+  const label = state === 'recording' ? 'Stop' : state === 'reading' ? 'Reading' : 'Speak';
+  return (
+    <button type="button" className="mic" aria-label={label} title={label} disabled={state === 'reading'} aria-pressed={state === 'recording'} onClick={() => (state === 'recording' ? recorder.current?.stop() : void start())}>
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2">
+        {state === 'recording' ? <rect x="7" y="7" width="10" height="10" fill="currentColor" /> : <path d="M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3ZM5 11a7 7 0 0 0 14 0M12 18v3" />}
+      </svg>
+    </button>
+  );
 }

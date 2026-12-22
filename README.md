@@ -2,7 +2,7 @@
 
 [![checks](https://github.com/lyhjeremy/validated/actions/workflows/ci.yml/badge.svg)](https://github.com/lyhjeremy/validated/actions/workflows/ci.yml)
 
-Finds free and cheap visitor parking in Los Angeles County, says what would change the price, and counts down to when you have to leave. A beta covering 12 places is at [lyhjeremy.com/validated](https://lyhjeremy.com/validated/). [Read the write-up](https://lyhjeremy.com/validated/overview/).
+Finds free and cheap visitor parking in Los Angeles County, says what would change the price, saves where you parked, and reminds you when to walk back. A beta covering 12 places is at [lyhjeremy.com/validated](https://lyhjeremy.com/validated/). [Read the write-up](https://lyhjeremy.com/validated/overview/).
 
 ## How it works
 
@@ -12,7 +12,7 @@ flowchart LR
   job -->|two matching reads| data[(Rules with sources)]
   data --> app[Phone app]
   app --> engine[Price engine in code]
-  app -->|a typed or spoken sentence| worker[Cloudflare Worker]
+  app -->|a typed or spoken sentence, an address, a reminder time| worker[Cloudflare Worker]
   worker --> ai[Workers AI: words to fields]
 ```
 

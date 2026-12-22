@@ -40,7 +40,6 @@ test('park, note the spot, survive a reload, leave and undo', async ({ page }) =
   await pick(page);
   await page.getByRole('button', { name: "I've parked" }).first().click();
   await expect(page.locator('.countdown')).toBeVisible();
-  await page.getByText('Note where the car is').click();
   await page.getByLabel('Level').fill('P2');
   await page.getByLabel('Space').fill('214');
   await page.reload();
@@ -104,7 +103,7 @@ test('a reader that never answers gives up', async ({ page }) => {
   await open(page);
   await ask(page, 'somewhere for a long lunch with friends');
   await expect(page.getByRole('status').first()).toHaveText(/Use the buttons/, { timeout: 15_000 });
-  await expect(page.getByRole('button', { name: 'Search' })).toBeEnabled();
+  await expect(page.getByRole('button', { name: 'Search', exact: true })).toBeEnabled();
 });
 
 test('a late reply does not overwrite what was done after it', async ({ page }) => {
@@ -132,4 +131,38 @@ test('each length of stay and each place shows its price before a tap', async ({
   await expect(page.locator('.places button b').first()).toHaveText(/\$\d|Free/);
   await pick(page);
   await expect(chip(page, '3 hr')).toContainText('$17');
+});
+
+const lots = JSON.stringify([[34.0781, -118.4741, 'Getty Center Parking', '1200 Getty Center Dr', 'g', ''], [34.079, -118.475, '', '', 'l', 'free']]);
+
+test('an address without checked prices shows the lots around it', async ({ page }) => {
+  await reader(page, { place: 'Getty Center' });
+  await page.route('**/api/geocode*', (r) => r.fulfill({ json: { places: [{ name: 'Getty Center', address: '1200 Getty Center Dr', lat: 34.078, lng: -118.474 }] } }));
+  await page.route('**/lots.json', (r) => r.fulfill({ body: lots, contentType: 'application/json' }));
+  await open(page);
+  await ask(page, 'the getty center this afternoon');
+  await expect(page.locator('.sheet article')).toHaveCount(2);
+  await expect(page.locator('.sheet')).toContainText('Price not checked');
+  await page.getByRole('button', { name: "I've parked" }).first().click();
+  await expect(page.locator('.countdown')).toContainText('Parked');
+  await page.getByRole('button', { name: '2 hr' }).click();
+  await expect(page.locator('.countdown')).toContainText(/left/);
+  await expect(page.getByRole('button', { name: 'Add to calendar' })).toBeVisible();
+});
+
+test('parking saves where the phone is, and only if it is nearby', async ({ page, context }) => {
+  await context.grantPermissions(['geolocation']);
+  await context.setGeolocation({ latitude: 34.0722, longitude: -118.3572, accuracy: 9 });
+  await open(page);
+  await pick(page);
+  await page.getByRole('button', { name: "I've parked" }).first().click();
+  await expect(page.locator('.spot')).toContainText('within about 9 m');
+  await page.getByRole('button', { name: "I'm back" }).click();
+  await context.setGeolocation({ latitude: 34.2, longitude: -118.6, accuracy: 9 });
+  await page.getByRole('button', { name: 'Find' }).click();
+  await page.getByRole('button', { name: 'Clear search' }).click();
+  await pick(page);
+  await page.getByRole('button', { name: "I've parked" }).first().click();
+  await page.waitForTimeout(1000);
+  await expect(page.locator('.spot')).toContainText('No location saved');
 });

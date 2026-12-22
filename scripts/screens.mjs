@@ -6,7 +6,7 @@ const server = spawn('npx', ['vite', 'preview', '--outDir', '../.e2e-dist', '--p
 await new Promise((r) => setTimeout(r, 2500));
 const browser = await webkit.launch();
 for (const scheme of ['light', 'dark']) {
-  const context = await browser.newContext({ ...devices['iPhone 13'], colorScheme: scheme, serviceWorkers: 'block', timezoneId: 'America/Los_Angeles' });
+  const context = await browser.newContext({ ...devices['iPhone 13'], colorScheme: scheme, serviceWorkers: 'block', timezoneId: 'America/Los_Angeles', geolocation: { latitude: 34.0722, longitude: -118.3572, accuracy: 12 }, permissions: ['geolocation'] });
   const page = await context.newPage();
   await page.clock.install({ time: new Date('2026-12-22T19:10:00Z') });
   const shot = async (name) => { await page.waitForTimeout(1500); await page.screenshot({ path: `figures/${name}-${scheme}.png` }); };

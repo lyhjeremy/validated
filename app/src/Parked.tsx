@@ -1,14 +1,16 @@
-import { useState } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import { entryFromClock, parkedStatus } from '../../shared/engine/parked.ts';
 import { resolveTime } from '../../shared/engine/parse.ts';
 import { addMinutes, rateAt } from '../../shared/engine/time.ts';
 import { canAsk, Mic, readSentence } from './ask.tsx';
-import { calendarFile, type Car, clock, download, mapsLink, type Rules, span, usd } from './lib.ts';
+import { MapGuard, MapView } from './Find.tsx';
+import { calendarFile, type Car, clock, download, locate, mapsLink, type Rules, span, usd } from './lib.ts';
+import { allowPush, cancelPush, canPush, needsHomeScreen, schedulePush } from './push.ts';
 
 const COLORS = ['Red', 'Orange', 'Yellow', 'Green', 'Blue', 'Purple', 'Pink', 'Brown'];
 const HEADLINE = { plenty: '', soon: 'Under 30 minutes left', walk: 'Start walking now', over: 'Time is up', no_limit: 'No end time published' } as const;
 
-export function Parked({ rules, car, setCar, now }: { rules: Rules; car: Car | null; setCar: (c: Car | null) => void; now: Date }) {
+export function Parked({ rules, car, setCar, park, now }: { rules: Rules; car: Car | null; setCar: (c: Car | null) => void; park: (c: Car) => void; now: Date }) {
   const [typed, setTyped] = useState('');
   const [error, setError] = useState('');
   const facility = car && rules.facilities.find((f) => f.id === car.facilityId);
@@ -36,16 +38,21 @@ export function Parked({ rules, car, setCar, now }: { rules: Rules; car: Car | n
       <p role="status">{message}</p>
     </form>
   );
+  const blank = (facilityId: string, destinationId: string, walkMinutes: number): Car => ({ facilityId, destinationId, validationId: null, validated: false, entry: new Date().toISOString(), walkMinutes, level: '', color: '', space: '', note: '', ...said });
+  const leave = () => { if (!car) return; void cancelPush(); setCleared({ ...car, remind: false }); setSaid({}); setMessage(''); setCar(null); };
+  if (car && !car.facilityId) return <Anywhere car={car} setCar={setCar} leave={leave} now={now} />;
   if (!car || !facility) {
     const places = rules.destinations.filter((d) => d.kind === 'place');
     return (
       <section className="card">
         {cleared && <p>Cleared. <button type="button" onClick={() => { setCar(cleared); setCleared(null); }}>Undo</button></p>}
         <h2>Where did you park?</h2>
+        <p className="actions"><button type="button" className="primary" disabled={message === 'Finding you'} onClick={() => { setMessage('Finding you'); void locate().then((p) => { if (!p) { setMessage('Location is off or unavailable. Pick a garage below.'); return; } setMessage(''); setCar({ ...blank('', '', 3), label: 'My car', lat: p.coords.latitude, lng: p.coords.longitude, accuracy: Math.round(p.coords.accuracy) }); }); }}>Save where I am</button></p>
+        {!teller && <p role="status">{message}</p>}
         {teller}
         <ul className="places">
           {places.flatMap((p) => rules.facilities.filter((f) => f.kind !== 'street' && !f.grayArea && f.walkMinutes[p.id] !== undefined && f.serves[0] === p.id).map((f) => (
-            <li key={f.id}><button type="button" onClick={() => setCar({ facilityId: f.id, destinationId: p.id, validationId: null, validated: false, entry: new Date().toISOString(), walkMinutes: f.walkMinutes[p.id] ?? 3, level: '', color: '', space: '', note: '', ...said })}>{f.name}</button></li>
+            <li key={f.id}><button type="button" onClick={() => park(blank(f.id, p.id, f.walkMinutes[p.id] ?? 3))}>{f.name}</button></li>
           )))}
         </ul>
       </section>
@@ -73,7 +80,6 @@ export function Parked({ rules, car, setCar, now }: { rules: Rules; car: Car | n
       {s.startWalkingBy && s.state !== 'over' && <p>Start walking back by {clock(s.startWalkingBy)}</p>}
       {s.state === 'over' && <p className="warn">The current price has ended. {s.priceNow === 'unknown' ? 'No price is published for this long.' : `The published price so far is ${usd(s.priceNow)}.`}</p>}
       <p>Entered {clock(entry)}, {span(s.minutesParked)} ago</p>
-      {(car.level || car.color || car.space) && <p className="where">{[car.level, car.color, car.space && `Space ${car.space}`].filter(Boolean).join(', ')}</p>}
       {choices.length > 0 && (
         <>
           <label>Validation <select value={car.validationId ?? ''} onChange={(e) => update({ validationId: e.target.value || null, validated: false })}>
@@ -84,19 +90,10 @@ export function Parked({ rules, car, setCar, now }: { rules: Rules; car: Car | n
           {validation && !car.validated && <p className="warn">Not validated yet. {validation.howTo}</p>}
         </>
       )}
-      <p className="actions">
-        <a className="primary" href={mapsLink(facility.entrances[0]?.address ?? facility.name)} target="_blank" rel="noreferrer">Directions to car</a>
-        {s.leaveBy && <button type="button" onClick={() => download('leave-parking.ics', calendarFile(`Leave ${facility.name}`, s.leaveBy as Date))}>Add reminder</button>}
-        <button type="button" onClick={() => { setCleared(car); setSaid({}); setMessage(''); setCar(null); }}>I'm back</button>
-      </p>
-      <details>
-        <summary>Note where the car is</summary>
-        {teller}
-        <label>Level <input value={car.level} maxLength={8} onChange={(e) => update({ level: e.target.value })} /></label>
-        <label>Zone color <select value={car.color} onChange={(e) => update({ color: e.target.value })}><option value="">None</option>{COLORS.map((c) => <option key={c}>{c}</option>)}</select></label>
-        <label>Space <input value={car.space} maxLength={12} onChange={(e) => update({ space: e.target.value })} /></label>
-        <label>Note <input value={car.note} maxLength={100} onChange={(e) => update({ note: e.target.value })} /></label>
-      </details>
+      <Reminders car={car} update={update} walkBy={s.state === 'over' ? null : s.startWalkingBy} name={facility.name} />
+      <p className="actions"><button type="button" onClick={leave}>I'm back</button></p>
+      <SpotBox car={car} update={update} fallback={facility.entrances[0]?.address ?? facility.name} />
+      {teller && <details><summary>Say or type where the car is</summary>{teller}</details>}
       <details>
         <summary>Fix the entry time</summary>
         <fieldset className="chips">
@@ -108,5 +105,93 @@ export function Parked({ rules, car, setCar, now }: { rules: Rules; car: Car | n
         <p role="alert">{error}</p>
       </details>
     </section>
+  );
+}
+
+/** Where the car is: the saved GPS point on a map, the spot number and a photo. */
+function SpotBox({ car, update, fallback }: { car: Car; update: (x: Partial<Car>) => void; fallback: string }) {
+  const [note, setNote] = useState('');
+  const here = car.lat !== undefined && car.lng !== undefined;
+  const save = () => { setNote('Finding you'); void locate().then((p) => { if (!p) { setNote('Location is off or unavailable.'); return; } setNote(''); update({ lat: p.coords.latitude, lng: p.coords.longitude, accuracy: Math.round(p.coords.accuracy) }); }); };
+  // The photo is shrunk so it fits in the browser's storage.
+  const photo = async (file: File | undefined) => {
+    if (!file) return;
+    try {
+      const image = await createImageBitmap(file);
+      const scale = Math.min(1, 900 / Math.max(image.width, image.height));
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.round(image.width * scale);
+      canvas.height = Math.round(image.height * scale);
+      canvas.getContext('2d')?.drawImage(image, 0, 0, canvas.width, canvas.height);
+      update({ photo: canvas.toDataURL('image/jpeg', 0.6) });
+    } catch { setNote('That picture could not be read.'); }
+  };
+  return (
+    <section className="spot">
+      <h3>Your car</h3>
+      {here && <div className="minimap"><MapGuard><Suspense fallback={<p>Loading the map</p>}><MapView small pins={[{ id: 'car', lat: car.lat as number, lng: car.lng as number, label: 'Car', kind: 'car' }]} /></Suspense></MapGuard></div>}
+      <p className="meta">{here ? `Location saved, within about ${car.accuracy ?? '?'} m. Inside a garage it can be far off, so note the spot too.` : 'No location saved.'}</p>
+      <p className="actions">
+        <a href={mapsLink(here ? `${car.lat},${car.lng}` : fallback)} target="_blank" rel="noreferrer" className="primary">Directions to car</a>
+        <button type="button" onClick={save}>{here ? 'Update location' : 'Save location'}</button>
+      </p>
+      <p role="status">{note}</p>
+      {(car.level || car.color || car.space) && <p className="where">{[car.level, car.color, car.space && `Space ${car.space}`].filter(Boolean).join(', ')}</p>}
+      <div className="three">
+        <label>Level <input value={car.level} maxLength={8} onChange={(e) => update({ level: e.target.value })} /></label>
+        <label>Space <input value={car.space} maxLength={12} onChange={(e) => update({ space: e.target.value })} /></label>
+        <label>Zone color <select value={car.color} onChange={(e) => update({ color: e.target.value })}><option value="">None</option>{COLORS.map((c) => <option key={c}>{c}</option>)}</select></label>
+      </div>
+      <label>Note <input value={car.note} maxLength={100} onChange={(e) => update({ note: e.target.value })} /></label>
+      <label>Photo of the spot <input type="file" accept="image/*" capture="environment" onChange={(e) => void photo(e.target.files?.[0])} /></label>
+      {car.photo && <><img className="photo" src={car.photo} alt="Where the car is parked" /><button type="button" onClick={() => update({ photo: '' })}>Remove photo</button></>}
+    </section>
+  );
+}
+
+/** A lot with no checked rules: the driver says when to be back. */
+function Anywhere({ car, setCar, leave, now }: { car: Car; setCar: (c: Car) => void; leave: () => void; now: Date }) {
+  const update = (x: Partial<Car>) => setCar({ ...car, ...x });
+  const back = car.backBy ? new Date(car.backBy) : null;
+  const left = back ? Math.ceil((back.getTime() - now.getTime()) / 60_000) : null;
+  const parked = Math.max(0, Math.floor((now.getTime() - Date.parse(car.entry)) / 60_000));
+  return (
+    <section className="card">
+      <h2>{car.label || 'My car'}</h2>
+      <p className="countdown">{left === null ? `Parked ${parked ? span(parked) : 'just now'}` : left > 0 ? `${span(left)} left` : 'Time is up'}</p>
+      <p>No checked price or time limit here. Check the signs, then set when to be back.</p>
+      <fieldset className="chips">
+        <legend>Be back in</legend>
+        {[60, 120, 180, 240].map((m) => <button key={m} type="button" onClick={() => update({ backBy: new Date(Date.parse(car.entry) + m * 60_000).toISOString() })}>{span(m)}</button>)}
+      </fieldset>
+      <Reminders car={car} update={update} walkBy={back && left !== null && left > 0 ? new Date(back.getTime() - car.walkMinutes * 60_000) : null} name={car.label ?? 'Your car'} />
+      <p className="actions"><button type="button" onClick={leave}>I'm back</button></p>
+      {back && <p>Be back by {clock(back)}.</p>}
+      <SpotBox car={car} update={update} fallback={car.label ?? ''} />
+    </section>
+  );
+}
+
+/** A notification 15 minutes before it is time to walk back, and at that time. The calendar is the backup. */
+function Reminders({ car, update, walkBy, name }: { car: Car; update: (x: Partial<Car>) => void; walkBy: Date | null; name: string }) {
+  const [note, setNote] = useState('');
+  const at = walkBy?.getTime() ?? null;
+  // A new time (validated, a different entry) moves the reminder with it.
+  useEffect(() => {
+    if (!car.remind || at === null) return;
+    void schedulePush(new Date(at), name).then((ok) => setNote(ok ? '' : 'The reminder could not be saved. Check your signal, or add the calendar alert.'));
+  }, [car.remind, at, name]);
+  if (!walkBy) return null;
+  const turnOn = async () => { setNote('Setting up'); const problem = await allowPush(); setNote(problem); if (!problem) update({ remind: true }); };
+  return (
+    <div className="remind">
+      <p className="actions">
+        {canPush() && <button type="button" className={car.remind ? undefined : 'primary'} aria-pressed={Boolean(car.remind)} onClick={() => { if (car.remind) { update({ remind: false }); void cancelPush(); } else void turnOn(); }}>{car.remind ? 'Reminder on' : 'Remind me'}</button>}
+        <button type="button" onClick={() => download('leave-parking.ics', calendarFile(`Walk back to your car at ${name}`, walkBy))}>Add to calendar</button>
+      </p>
+      {car.remind && <p className="meta">You'll be notified 15 minutes before {clock(walkBy)}, and again then.</p>}
+      {needsHomeScreen() && <p className="meta">For notifications on iPhone: tap Share, then Add to Home Screen, and open Validated from there.</p>}
+      <p role="status">{note}</p>
+    </div>
   );
 }

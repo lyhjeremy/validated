@@ -281,7 +281,7 @@
       <div class="claim"><div class="n">12 places</div><p>covered so far, in eight areas. The county list has 4,064.</p></div>
       <div class="claim"><div class="n">41 / 46</div><p>test sentences read fully right on the first run, with the sentences committed before it. 45 of 46 after fixes made with them in view.</p></div>
       <div class="claim"><div class="n">39 / 100</div><p>places in a research trial had a publishable answer. Supermarkets, hardware and department stores had none.</p></div>
-      <div class="claim"><div class="n">154</div><p>browser tests passing on iPhone, Android, Firefox and laptop setups. Real phones are not tested yet.</p></div>
+      <div class="claim"><div class="n">162</div><p>browser tests passing on iPhone, Android, Firefox and laptop setups. Real phones are not tested yet.</p></div>
     </div>
   </section>
 </div>
@@ -290,11 +290,11 @@
 <div class="route">
   <section class="stop stop--key">
     <h2>Three screens</h2>
-    <p>Each place and each length of stay shows its price before a tap. After parking, a countdown says when to leave the garage and when to start walking back.</p>
+    <p>A map with one search bar: type a place or an address, or say "the Grove today at 3pm for about 3 hours". Parking options come with a price, an address and the walk. After parking, the app saves your position, spot number and a photo, counts down, and can notify you 15 minutes before it is time to walk back. Searching somewhere without checked prices lists the public lots around it, marked as unchecked.</p>
     <div class="screens">
-      <figure><img width="1170" height="1992" src="../figures/places-light.png" alt="List of covered places with the best price for three hours beside each, from free to $25"><figcaption>Where are you going?</figcaption></figure>
-      <figure><img width="1170" height="1992" src="../figures/answer-light.png" alt="The Grove: prices for 1 to 4 hours, a map with price pins, and the best pick at $17 with directions"><figcaption>The answer, with its sources one tap away.</figcaption></figure>
-      <figure><img width="1170" height="1992" src="../figures/parked-dark.png" alt="Parked screen in dark mode: 35 minutes left, a time bar, and the time to leave"><figcaption>Counting down, dark mode.</figcaption></figure>
+      <figure><img width="1170" height="1992" src="../figures/places-light.png" alt="A map with price pins around the driver, a search bar with a microphone, and nearby places in a drawer"><figcaption>The map around you.</figcaption></figure>
+      <figure><img width="1170" height="1992" src="../figures/answer-light.png" alt="The Grove: prices for 1 to 4 hours, and the best pick at $17 with its address and a Directions button"><figcaption>Options, with Directions and I've parked.</figcaption></figure>
+      <figure><img width="1170" height="1992" src="../figures/parked-dark.png" alt="Parked screen in dark mode: time left, a time bar, and the time to leave"><figcaption>Counting down, dark mode.</figcaption></figure>
     </div>
   </section>
 
@@ -318,20 +318,20 @@
 
   <section class="stop stop--warn">
     <h2>Limits</h2>
-    <p>Coverage is 12 places. Many rules come from guides and visitor reports and show as low confidence; posted signs and the garage's own prices always win. Street meters show the city's rate and time limit, without hours. The sentence reader has not been scored on new sentences, and no baseline has been measured for it. The app has not run on a real iPhone or Android phone, and the weekly job has not yet run.</p>
+    <p>Coverage is 12 places. Many rules come from guides and visitor reports and show as low confidence; posted signs and the garage's own prices always win. Street meters show the city's rate and time limit, without hours. The sentence reader has not been scored on new sentences, and no baseline has been measured for it. Lots marked unchecked come from OpenStreetMap and may be closed or private. The app has not run on a real iPhone or Android phone, so push notifications are untested on a device, and the weekly job has not yet run.</p>
   </section>
 
   <section class="stop stop--end">
     <h2>Next</h2>
     <ul>
-      <li>Test on real phones: microphone, share sheet, calendar reminder and offline.</li>
+      <li>Test on real phones: microphone, share sheet, notifications, location and offline.</li>
       <li>Research the places where a price is most likely to be published, and leave the zero-result kinds for last.</li>
       <li>Work through the county list until every place has a status.</li>
     </ul>
     <dl class="specs">
       <div class="spec"><dt>Built with</dt><dd>TypeScript, React, MapLibre with a self-hosted county map, a Cloudflare Worker and Workers AI.</dd></div>
       <div class="spec"><dt>Cost</dt><dd>$0 to run. Research uses a Claude subscription.</dd></div>
-      <div class="spec"><dt>Sources</dt><dd>Official garage, mall and city pages, local guides, <a href="https://geohub.lacity.org/">City of Los Angeles</a> meter data, and map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Each rule's sources are in <a href="https://github.com/lyhjeremy/validated/tree/main/data/areas">data/areas</a>.</dd></div>
+      <div class="spec"><dt>Sources</dt><dd>Official garage, mall and city pages, local guides, <a href="https://geohub.lacity.org/">City of Los Angeles</a> meter data, and map data, lots and address search &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Each rule's sources are in <a href="https://github.com/lyhjeremy/validated/tree/main/data/areas">data/areas</a>.</dd></div>
     </dl>
   </section>
 </div>

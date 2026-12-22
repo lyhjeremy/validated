@@ -1,5 +1,5 @@
 name = "validated-api"
-main = "src/index.ts"
+main = "src/main.ts"
 compatibility_date = "2026-12-01"
 workers_dev = true
 preview_urls = false
@@ -8,6 +8,8 @@ preview_urls = false
 binding = "AI"
 
 [vars]
+# The public half of the push key. The private half is a Worker secret.
+VAPID_PUBLIC = "BOsrTNyrHw1L88a9yMYZAlj1NCTBooyx-Dob9nYQn6xnwl_J_jMB1lhY699Xj_nuZGKnXhv_8l69Ctvl4r6nVMY"
 PARSE_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
 SPEECH_MODEL = "@cf/openai/whisper-large-v3-turbo"
 # The public copy of the current data, so a data change reaches the app without a site update.
@@ -18,3 +20,12 @@ DATA_URL = "https://raw.githubusercontent.com/lyhjeremy/validated/main/app/publi
 name = "LIMIT"
 namespace_id = "4501"
 simple = { limit = 10, period = 60 }
+
+# One small object per phone, to ring a reminder at the set time.
+[[durable_objects.bindings]]
+name = "REMINDERS"
+class_name = "Reminder"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Reminder"]

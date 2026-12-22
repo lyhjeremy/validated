@@ -11,6 +11,8 @@ export type Trip = { destinationId: string; stayMinutes: number; entry: Date; ac
 export type Option = {
   facilityId: string; validationId: string | null; merchantId: string | null;
   walkMinutes: number; garageMinutes: number; cents: number;
+  /** The validation makes this stay cheaper than not validating. */
+  saves: boolean;
   /** A purchase the driver did not mention. */
   extraSpendCents: number; requiredSpendCents: number;
   label: Label; lastConfirmed: string; leaveBy: Date | null; trap: boolean;
@@ -95,6 +97,7 @@ export function answer(rules: Rules, trip: Trip): Answer {
         if (s) shorter.push({ facilityId: f.id, validationId: v?.rule.id ?? null, ...s, leaveBy: addMinutes(trip.entry, s.minutes) });
         return;
       }
+      const plain: Cents = v && rate ? base(rate.rule, m) : 'unknown';
       const rise = nextRise(priceAt, m);
       const priceEnd = rise ? addMinutes(trip.entry, rise.minute) : null;
       const byLaw = law.leaveBy !== null && (!priceEnd || law.leaveBy < priceEnd);
@@ -108,7 +111,7 @@ export function answer(rules: Rules, trip: Trip): Answer {
       const tight = trap && leaveBy !== null && (leaveBy.getTime() - addMinutes(trip.entry, m).getTime()) / 60_000 <= R.tightExitMinutes;
       options.push({
         facilityId: f.id, validationId: v?.rule.id ?? null, merchantId: v?.rule.merchantId ?? null, walkMinutes: walk, garageMinutes: m, cents,
-        extraSpendCents: extra, requiredSpendCents: v?.rule.requirement.minSpendCents ?? 0, label, lastConfirmed: used.map((u) => u.lastConfirmed).sort()[0] ?? '',
+        saves: v !== null && (plain === 'unknown' || cents < plain), extraSpendCents: extra, requiredSpendCents: v?.rule.requirement.minSpendCents ?? 0, label, lastConfirmed: used.map((u) => u.lastConfirmed).sort()[0] ?? '',
         leaveBy, trap,
         nearMiss: near && { cents: near.cents, exitBy: addMinutes(trip.entry, near.minutes), backAtCarBy: addMinutes(trip.entry, near.minutes - CONFIG.exitMinutes) },
         score: cents + extra + walk * R.centsPerWalkMinute + R.confidencePenalty[label] * R.riskFactor[trip.risk ?? 'low'] + (tight ? R.tightExitPenalty : 0),

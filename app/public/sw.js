@@ -1,5 +1,5 @@
 // Keeps the app and its data usable without a signal. Pages and data come from the network when it answers.
-const CACHE = 'validated-2';
+const CACHE = 'validated-3';
 const BASE = '/validated/';
 self.addEventListener('install', (e) => e.waitUntil((async () => {
   const cache = await caches.open(CACHE);
@@ -32,5 +32,20 @@ self.addEventListener('fetch', (e) => {
       if (fallback) return fallback;
       throw err;
     }
+  })());
+});
+
+// A reminder arrives with no text; the words come from what this phone saved when it was set.
+self.addEventListener('push', (e) => e.waitUntil((async () => {
+  const saved = await (await caches.open('reminder-validated')).match(`${BASE}reminder.json`);
+  const note = saved ? await saved.json() : null;
+  const minutes = note ? Math.round((note.walkBy - Date.now()) / 60000) : 0;
+  await self.registration.showNotification(minutes > 2 ? `Walk back to your car in ${minutes} min` : 'Time to walk back to your car', { body: note?.name ?? '', tag: 'validated', renotify: true, icon: `${BASE}icon-192.png` });
+})()));
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  e.waitUntil((async () => {
+    const [open] = await self.clients.matchAll({ type: 'window' });
+    await (open ? open.focus() : self.clients.openWindow(BASE));
   })());
 });

@@ -44,14 +44,34 @@ export function download(name: string, text: string) {
   URL.revokeObjectURL(a.href);
 }
 
+/** Straight-line meters between two points. */
+export function meters(a: { lat: number; lng: number }, b: { lat: number; lng: number }): number {
+  const rad = Math.PI / 180;
+  const h = Math.sin(((b.lat - a.lat) * rad) / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(((b.lng - a.lng) * rad) / 2) ** 2;
+  return 12_742_000 * Math.asin(Math.sqrt(h));
+}
+
+/** Unchecked lots from OpenStreetMap: latitude, longitude, name, address, g(arage) or l(ot), free, customers or blank. */
+export type Lot = [number, number, string, string, 'g' | 'l', '' | 'free' | 'customers'];
+
+/** Asks the phone where it is. Null when refused or unavailable. */
+export const locate = () => new Promise<GeolocationPosition | null>((done) => {
+  if (!navigator.geolocation) return done(null);
+  navigator.geolocation.getCurrentPosition(done, () => done(null), { enableHighAccuracy: true, timeout: 10_000, maximumAge: 15_000 });
+});
+
 /** The saved car. It stays in this browser only. */
-export type Car = { facilityId: string; destinationId: string; validationId: string | null; validated: boolean; entry: string; walkMinutes: number; level: string; color: string; space: string; note: string };
+export type Car = { facilityId: string; destinationId: string; validationId: string | null; validated: boolean; entry: string; walkMinutes: number; level: string; color: string; space: string; note: string;
+  /** Where the phone was when the car was saved, and how far off that may be, in meters. */
+  lat?: number; lng?: number; accuracy?: number; photo?: string;
+  /** For a lot with no checked rules (facilityId is empty): its name and the time the driver chose. */
+  label?: string; backBy?: string; remind?: boolean };
 const KEY = 'validated.car';
 export function loadCar(): Car | null {
   try { const c = JSON.parse(localStorage.getItem(KEY) ?? 'null') as Car | null; // A damaged or impossible record is ignored. A few minutes ahead is allowed for a changed device clock.
     const ok = c && typeof c.facilityId === 'string' && typeof c.walkMinutes === 'number' && Date.parse(c.entry) <= Date.now() + 300_000;
     const text = (v: unknown) => (typeof v === 'string' ? v : '');
-    return ok ? { ...c, level: text(c.level), color: text(c.color), space: text(c.space), note: text(c.note) } : null; } catch { return null; }
+    return ok ? { ...c, level: text(c.level), color: text(c.color), space: text(c.space), note: text(c.note), photo: text(c.photo).startsWith('data:image/') ? c.photo : '', label: text(c.label), lat: Number.isFinite(c.lat) && Number.isFinite(c.lng) ? c.lat : undefined, lng: Number.isFinite(c.lat) && Number.isFinite(c.lng) ? c.lng : undefined } : null; } catch { return null; }
 }
 export function saveCar(car: Car | null) {
   try { if (car) localStorage.setItem(KEY, JSON.stringify(car)); else localStorage.removeItem(KEY); } catch { /* private mode: the car lasts until the page closes */ }

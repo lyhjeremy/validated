@@ -5,7 +5,7 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { useEffect, useRef, useState } from 'react';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
-export type Pin = { id: string; lat: number; lng: number; label: string; kind: 'pick' | 'other' | 'gray' | 'place' };
+export type Pin = { id: string; lat: number; lng: number; label: string; kind: 'pick' | 'other' | 'gray' | 'place' | 'car'; title?: string };
 
 maplibregl.setWorkerUrl(workerUrl);
 maplibregl.addProtocol('pmtiles', new Protocol().tile);
@@ -29,7 +29,10 @@ function themed(mode: 'light' | 'dark') {
 }
 
 /** The county map, from files on our own site. */
-export default function MapView({ pins, onSelect }: { pins: Pin[]; onSelect: (id: string) => void }) {
+export default function MapView({ pins, onSelect, onHere, around, small }: { pins: Pin[]; onSelect?: (id: string) => void; onHere?: (at: { lat: number; lng: number }) => void; around?: boolean; small?: boolean }) {
+  const here = useRef(onHere);
+  here.current = onHere;
+  const locate = Boolean(onHere);
   const box = useRef<HTMLElement>(null);
   const map = useRef<maplibregl.Map | null>(null);
   const select = useRef(onSelect);
@@ -50,11 +53,18 @@ export default function MapView({ pins, onSelect }: { pins: Pin[]; onSelect: (id
           layers: layers('protomaps', themed(flavor), { lang: 'en' }),
         },
       });
+      if (locate) {
+        const control = new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true }, fitBoundsOptions: { maxZoom: 14 }, trackUserLocation: true });
+        control.on('geolocate', (e) => { const c = (e as unknown as GeolocationPosition).coords; here.current?.({ lat: c.latitude, lng: c.longitude }); });
+        map.current.addControl(control, 'top-right');
+        // Ask once the map is up, so it opens around the driver.
+        map.current.once('load', () => control.trigger());
+      }
     } catch { setFailed(true); return; }
     // A missing map file means no map at all. A missing glyph or tile is not worth a message.
     map.current.on('error', (e) => { if ('sourceId' in e && !map.current?.isSourceLoaded('protomaps') && /pmtiles|header|magic|fetch|status/i.test(e.error.message)) setFailed(true); });
     return () => { map.current?.remove(); map.current = null; };
-  }, []);
+  }, [locate]);
 
   const key = JSON.stringify(pins);
   useEffect(() => {
@@ -65,16 +75,17 @@ export default function MapView({ pins, onSelect }: { pins: Pin[]; onSelect: (id
       const el = document.createElement(p.kind === 'place' ? 'div' : 'button');
       el.className = `pin ${p.kind}`;
       el.textContent = p.label;
-      if (el instanceof HTMLButtonElement) { el.type = 'button'; el.addEventListener('click', () => select.current(p.id)); }
+      if (p.title) { el.title = p.title; el.setAttribute('aria-label', `${p.title}, ${p.label}`); }
+      if (el instanceof HTMLButtonElement) { el.type = 'button'; el.addEventListener('click', () => select.current?.(p.id)); }
       return new maplibregl.Marker({ element: el, anchor: p.kind === 'place' ? 'center' : 'bottom' }).setLngLat([p.lng, p.lat]).addTo(m);
     });
     const bounds = list.reduce((b, p) => b.extend([p.lng, p.lat]), new maplibregl.LngLatBounds());
     const { clientWidth: w, clientHeight: h } = m.getContainer();
     // Keep the pins clear of the search box above and the sheet below on a phone.
-    const padding = w < 700 ? { top: Math.min(90, h * 0.15), bottom: h * 0.55, left: 64, right: 64 } : { top: 60, bottom: 60, left: 60, right: 60 };
-    if (w > 0 && h > 0) m.fitBounds(bounds, { padding, maxZoom: 16, animate: !matchMedia('(prefers-reduced-motion: reduce)').matches });
+    const padding = small ? 20 : w < 700 ? { top: Math.min(120, h * 0.18), bottom: h * 0.66, left: 64, right: 64 } : { top: 60, bottom: 60, left: 60, right: 60 };
+    if (!around && w > 0 && h > 0) m.fitBounds(bounds, { padding, maxZoom: 16, animate: !matchMedia('(prefers-reduced-motion: reduce)').matches });
     return () => { for (const x of markers) x.remove(); };
-  }, [key]);
+  }, [key, small, around]);
 
   return <>
     <section ref={box} className="mapbox" aria-label="Map of parking choices" />
