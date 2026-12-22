@@ -166,3 +166,13 @@ test('parking saves where the phone is, and only if it is nearby', async ({ page
   await page.waitForTimeout(1000);
   await expect(page.locator('.spot')).toContainText('No location saved');
 });
+
+test('when no lot is within a walk, the nearest are still listed', async ({ page }) => {
+  await reader(page, { place: 'Far Museum' });
+  await page.route('**/api/geocode*', (r) => r.fulfill({ json: { places: [{ name: 'Far Museum', address: '1 Hill Rd', lat: 34.066, lng: -118.474 }] } }));
+  await page.route('**/lots.json', (r) => r.fulfill({ body: lots, contentType: 'application/json' }));
+  await open(page);
+  await ask(page, 'the far museum this afternoon');
+  await expect(page.locator('.sheet article')).toHaveCount(2);
+  await expect(page.locator('.sheet')).toContainText('None is within a 10 minute walk');
+});

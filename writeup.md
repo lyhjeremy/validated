@@ -24,7 +24,7 @@ For research, Claude returns each rule with a sentence copied from a public page
 | Research trial | 39 of 100 places had a publishable answer |
 | Quotes found on the cited page in that trial | 125 of 133 |
 | Second test, rules as numbers | price or time limit at 7 of 20 places |
-| Browser tests | 162 pass on iPhone, Android, Firefox and laptop setups |
+| Browser tests | 166 pass on iPhone, Android, Firefox and laptop setups |
 | Local server, 2,000 requests, 200 at once | no server errors, median 140 ms |
 
 ![Price by length of stay with and without validation](figures/validation.svg)

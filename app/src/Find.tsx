@@ -60,7 +60,11 @@ export function Find({ data, rules, now, onPark }: { data: Data; rules: Rules; n
     else if (r.places.length === 1 && r.places[0]) chooseSpot(r.places[0]);
     else { setSpots(r.places); setSize('full'); setMessage('Which one?'); }
   };
-  const near = spot ? lots.map((l) => ({ lot: l, m: meters(spot, { lat: l[0], lng: l[1] }) })).filter((x) => x.m < 900).sort((a, b) => a.m - b.m).slice(0, 8) : [];
+  const byDistance = spot ? lots.map((l) => ({ lot: l, m: meters(spot, { lat: l[0], lng: l[1] }) })).sort((a, b) => a.m - b.m) : [];
+  const walkable = byDistance.filter((x) => x.m < 900).slice(0, 8);
+  // Some places have their parking a ride away, so the nearest few are still worth showing.
+  const near = walkable.length ? walkable : byDistance.filter((x) => x.m < 3000).slice(0, 3);
+  const far = !walkable.length && near.length > 0;
   const nearPlaces = spot ? places.filter((p) => meters(spot, p) < 900) : [];
   const [message, setMessage] = useState('');
   const [reading, setReading] = useState(false);
@@ -203,6 +207,7 @@ export function Find({ data, rules, now, onPark }: { data: Data; rules: Rules; n
               <h2 className="going">{spot.name}</h2>
               <p className="meta">{spot.address}</p>
               <p>Prices here are not checked yet. These are public lots and garages from OpenStreetMap, nearest first.</p>
+              {far && <p className="warn">None is within a 10 minute walk. These are the nearest; look for a shuttle or tram.</p>}
               {nearPlaces.length > 0 && <ul className="places" aria-label="Checked places nearby">{nearPlaces.map((p) => <li key={p.id}><button type="button" onClick={() => choose(p)}><span>{p.name}<small>Checked prices nearby</small></span> <b>{priceFor(p.id, stayMinutes, { visiting: [] }) ?? 'No price'}</b></button></li>)}</ul>}
               {near.map(({ lot: [lat, lng, name, address, kind, fee], m }, i) => {
                 const title = name || (kind === 'g' ? 'Parking garage' : 'Parking lot');
@@ -218,7 +223,7 @@ export function Find({ data, rules, now, onPark }: { data: Data; rules: Rules; n
                   </article>
                 );
               })}
-              {!near.length && <p className="card">{lots.length ? 'No public lot is mapped within a 10 minute walk. Check the street signs.' : 'Loading lots'}</p>}
+              {!near.length && <p className="card">{lots.length ? 'No public lot is mapped within 2 miles. Check the street signs.' : 'Loading lots'}</p>}
             </>
           )}
         </div>
