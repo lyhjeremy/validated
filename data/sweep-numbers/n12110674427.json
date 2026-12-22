@@ -1,0 +1,190 @@
+{
+ "place": {
+  "id": "n12110674427",
+  "name": "City National Plaza Marketplace",
+  "kind": "shopping_area",
+  "city": "Los Angeles",
+  "lat": 34.05118,
+  "lng": -118.2573,
+  "address": "505 South Flower Street",
+  "website": "https://www.cbre.com/properties/properties-for-lease/retail/details/US-SMPL-76713/city-national-plaza-retail-505-s-flower-st-los-angeles-ca-90071"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The rates come from the page of the garage operator, ABM, for the City National Plaza garage at 400 S. Flower Street. The page shows no update date. It also lists $24.00 for 1 hour and $40.00 all day on Monday to Friday. The $40.00 weekday maximum is not encoded as a cap because it appears on a separate line from the 10-minute price, so the weekday 10-minute rule stops at 60 minutes. I found no shopper or merchant validation and no free parking for the Marketplace on the pages I read. The plaza's own website showed no parking information on the page I read. Other listings give different prices for a separate valet facility, and those are not included.",
+  "sources": [
+   {
+    "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "rate",
+    "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+    "quote": "10 Mins (Mon - Sun) = $4.00",
+    "lot": "City National Plaza Garage, 400 S. Flower Street",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "segments": [
+     {
+      "kind": "increment",
+      "everyMinutes": 10,
+      "addCents": 400,
+      "throughMinutes": 60
+     }
+    ]
+   },
+   {
+    "kind": "rate",
+    "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+    "quote": "Weekend (Sat - Sun) = $15.00",
+    "lot": "City National Plaza Garage, 400 S. Flower Street",
+    "days": [
+     "sat",
+     "sun"
+    ],
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 1440,
+      "totalCents": 1500
+     }
+    ]
+   },
+   {
+    "kind": "rate",
+    "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+    "quote": "After Hours (Mon - Fri, 5PM-5AM) = $15.00",
+    "lot": "City National Plaza Garage, 400 S. Flower Street",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "startTime": "17:00",
+    "endTime": "05:00",
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 1440,
+      "totalCents": 1500
+     }
+    ]
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "accepted": [
+  {
+   "lot": "City National Plaza Garage, 400 S. Flower Street",
+   "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+   "quote": "10 Mins (Mon - Sun) = $4.00",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "increment",
+     "everyMinutes": 10,
+     "addCents": 400,
+     "throughMinutes": 60
+    }
+   ]
+  },
+  {
+   "lot": "City National Plaza Garage, 400 S. Flower Street",
+   "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+   "quote": "Weekend (Sat - Sun) = $15.00",
+   "days": [
+    "sat",
+    "sun"
+   ],
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "flat",
+     "throughMinutes": 1440,
+     "totalCents": 1500
+    }
+   ]
+  },
+  {
+   "lot": "City National Plaza Garage, 400 S. Flower Street",
+   "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+   "quote": "After Hours (Mon - Fri, 5PM-5AM) = $15.00",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "startTime": "17:00",
+   "endTime": "05:00",
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "flat",
+     "throughMinutes": 1440,
+     "totalCents": 1500
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 6969,
+  "cache_read_input_tokens": 27502,
+  "output_tokens": 2872,
+  "output_tokens_details": {
+   "thinking_tokens": 1278
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6969,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1891,
+    "cache_read_input_tokens": 8683,
+    "cache_creation_input_tokens": 250,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 250
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 53116,
+ "listUsd": 0.09611120000000001
+}

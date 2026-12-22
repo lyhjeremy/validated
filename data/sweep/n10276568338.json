@@ -1,0 +1,90 @@
+{
+ "place": {
+  "id": "n10276568338",
+  "name": "Target",
+  "kind": "department_store",
+  "city": "Los Angeles",
+  "lat": 34.10209,
+  "lng": -118.34261,
+  "address": "7021 Hollywood Boulevard",
+  "website": "https://www.target.com/sl/hollywood-galaxy/3346"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No official Target or Hollywood Galaxy page that I read states parking terms. The Target store page had no parking text. The only page I read with rates is a Hollywood Partnership directory listing, which does not mention Target or validation, and I found no second page I could read that confirms it. Parkopedia returned HTTP 403, and the ParkMe page text returned no rates. Search summaries mentioned free or validated parking for Target shoppers, but they were old or conflicting and partly from Yelp, so I did not count them. Confirm validation with the store at (213) 588-7106 before relying on it. The rates below come from that single directory page.",
+  "sources": [
+   {
+    "url": "https://hollywoodpartnership.com/go/hollywood-galaxy-parking",
+    "sourceType": "directory",
+    "date": null
+   },
+   {
+    "url": "https://www.target.com/sl/hollywood-galaxy/3346",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Hollywood Galaxy parking costs $2.50 every 15 minutes.",
+    "kind": "rate",
+    "url": "https://hollywoodpartnership.com/go/hollywood-galaxy-parking",
+    "quote": "$2.50 Every 15 Minutes"
+   },
+   {
+    "summary": "Daily maximum of $20 Monday to Thursday, and Friday before 5pm.",
+    "kind": "rate",
+    "url": "https://hollywoodpartnership.com/go/hollywood-galaxy-parking",
+    "quote": "$20 Daily Maximum (Monday-Thursday & Friday before 5:00pm)"
+   },
+   {
+    "summary": "Flat rate of $20 Friday after 5pm, Saturday and Sunday.",
+    "kind": "rate",
+    "url": "https://hollywoodpartnership.com/go/hollywood-galaxy-parking",
+    "quote": "$20 Flat Rate (Friday after 5:00pm, Saturday & Sunday)"
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 5028,
+  "cache_read_input_tokens": 14029,
+  "output_tokens": 1631,
+  "output_tokens_details": {
+   "thinking_tokens": 306
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5028,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 893,
+    "cache_read_input_tokens": 5840,
+    "cache_creation_input_tokens": 834,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 834
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 43137,
+ "listUsd": 0.0641935
+}

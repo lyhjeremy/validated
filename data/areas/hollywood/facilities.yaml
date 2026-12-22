@@ -1,0 +1,14 @@
+- id: ovation-garage
+  areaId: hollywood
+  name: Ovation Hollywood garage
+  kind: garage
+  access: public
+  serves:
+  - ovation-hollywood
+  entrances:
+  - name: Highland Ave
+    lat: 34.1026
+    lng: -118.3402
+    address: 6801 Hollywood Blvd
+  walkMinutes:
+    ovation-hollywood: 3

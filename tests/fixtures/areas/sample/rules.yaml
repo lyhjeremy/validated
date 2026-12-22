@@ -1,0 +1,8 @@
+rates:
+  - id: sample-rate
+    facilityId: sample-garage
+    days: [mon, tue, wed, thu, fri, sat, sun]
+    segments:
+      - { kind: flat, throughMinutes: 60, totalCents: 0 }
+      - { kind: flat, throughMinutes: 120, totalCents: 500 }
+    evidenceIds: [sample-page]

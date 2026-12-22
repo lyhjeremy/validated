@@ -1,0 +1,7 @@
+- id: sample-garage
+  areaId: sample
+  name: Sample garage
+  kind: garage
+  access: public
+  serves: [sample-mall]
+  entrances: [{ name: Main, lat: 34.05, lng: -118.4, address: 1 Sample St }]

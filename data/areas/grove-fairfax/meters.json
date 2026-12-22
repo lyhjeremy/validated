@@ -1,0 +1,799 @@
+{
+ "source": "https://data.lacity.org/d/s49e-q6j2",
+ "checkedOn": "2026-12-21",
+ "meters": [
+  {
+   "id": "meter-grove-fairfax-100-crescent-heights-blvd",
+   "block": "100 CRESCENT HEIGHTS BLVD",
+   "lat": 34.072473,
+   "lng": -118.365756,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 1,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-100-edinburgh-ave",
+   "block": "100 EDINBURGH AVE",
+   "lat": 34.072845,
+   "lng": -118.363625,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "farmers-market",
+    "ross-third-street"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-100-hayworth-ave",
+   "block": "100 HAYWORTH AVE",
+   "lat": 34.075804,
+   "lng": -118.362565,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 3,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-100-laurel-ave",
+   "block": "100 LAUREL AVE",
+   "lat": 34.072244,
+   "lng": -118.364682,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 3,
+   "serves": [
+    "farmers-market",
+    "ross-third-street"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-101-edinburgh-ave",
+   "block": "101 EDINBURGH AVE",
+   "lat": 34.075769,
+   "lng": -118.363768,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-101-fairfax-ave",
+   "block": "101 FAIRFAX AVE",
+   "lat": 34.073947,
+   "lng": -118.361524,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 22,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-101-hayworth-ave",
+   "block": "101 HAYWORTH AVE",
+   "lat": 34.075688,
+   "lng": -118.362696,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 1,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-200-vista-st",
+   "block": "200 VISTA ST",
+   "lat": 34.075865,
+   "lng": -118.35215,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-201-vista-st",
+   "block": "201 VISTA ST",
+   "lat": 34.075826,
+   "lng": -118.35228,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-300-crescent-heights-blvd",
+   "block": "300 CRESCENT HEIGHTS BLVD",
+   "lat": 34.071776,
+   "lng": -118.365746,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-300-edinburgh-ave",
+   "block": "300 EDINBURGH AVE",
+   "lat": 34.074358,
+   "lng": -118.363673,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 7,
+   "serves": [
+    "farmers-market",
+    "ross-third-street"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-300-fairfax-ave",
+   "block": "300 FAIRFAX AVE",
+   "lat": 34.077348,
+   "lng": -118.361337,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-300-gardner-st",
+   "block": "300 GARDNER ST",
+   "lat": 34.076473,
+   "lng": -118.353161,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-300-genesee-ave",
+   "block": "300 GENESEE AVE",
+   "lat": 34.07642,
+   "lng": -118.35832,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-300-hayworth-ave",
+   "block": "300 HAYWORTH AVE",
+   "lat": 34.076431,
+   "lng": -118.362571,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-300-ogden-dr",
+   "block": "300 OGDEN DR",
+   "lat": 34.076442,
+   "lng": -118.359352,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 3,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-300-orange-grove-ave",
+   "block": "300 ORANGE GROVE AVE",
+   "lat": 34.076462,
+   "lng": -118.360328,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-300-sierra-bonita-ave",
+   "block": "300 SIERRA BONITA AVE",
+   "lat": 34.076468,
+   "lng": -118.354198,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-300-spaulding-ave",
+   "block": "300 SPAULDING AVE",
+   "lat": 34.076452,
+   "lng": -118.3573,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 3,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-300-stanley-ave",
+   "block": "300 STANLEY AVE",
+   "lat": 34.076484,
+   "lng": -118.356279,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-301-crescent-heights-blvd",
+   "block": "301 CRESCENT HEIGHTS BLVD",
+   "lat": 34.071839,
+   "lng": -118.365909,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-301-curson-ave",
+   "block": "301 CURSON AVE",
+   "lat": 34.07644,
+   "lng": -118.355351,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 1,
+   "serves": [
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-301-edinburgh-ave",
+   "block": "301 EDINBURGH AVE",
+   "lat": 34.075226,
+   "lng": -118.363797,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "farmers-market",
+    "ross-third-street"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-301-fairfax-ave",
+   "block": "301 FAIRFAX AVE",
+   "lat": 34.076995,
+   "lng": -118.361544,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 7,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-301-ogden-dr",
+   "block": "301 OGDEN DR",
+   "lat": 34.076431,
+   "lng": -118.359465,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-301-orange-grove-ave",
+   "block": "301 ORANGE GROVE AVE",
+   "lat": 34.076441,
+   "lng": -118.360438,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-301-spaulding-ave",
+   "block": "301 SPAULDING AVE",
+   "lat": 34.076473,
+   "lng": -118.357414,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 1,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-301-stanley-ave",
+   "block": "301 STANLEY AVE",
+   "lat": 34.076439,
+   "lng": -118.356393,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-401-fairfax-ave",
+   "block": "401 FAIRFAX AVE",
+   "lat": 34.068802,
+   "lng": -118.361505,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 13,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-501-fairfax-ave",
+   "block": "501 FAIRFAX AVE",
+   "lat": 34.066668,
+   "lng": -118.361496,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 14,
+   "serves": [
+    "farmers-market",
+    "ross-third-street"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-6100-5th-st",
+   "block": "6100 5TH ST",
+   "lat": 34.067391,
+   "lng": -118.361822,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 1,
+   "serves": [
+    "farmers-market",
+    "ross-third-street"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-6101-5th-st",
+   "block": "6101 5TH ST",
+   "lat": 34.067493,
+   "lng": -118.36176,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "ross-third-street"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-6101-maryland-dr",
+   "block": "6101 MARYLAND DR",
+   "lat": 34.066662,
+   "lng": -118.361754,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 4,
+   "serves": [
+    "farmers-market",
+    "ross-third-street"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-6200-drexel-ave",
+   "block": "6200 DREXEL AVE",
+   "lat": 34.068199,
+   "lng": -118.361684,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "ross-third-street"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-6300-colgate-ave",
+   "block": "6300 COLGATE AVE",
+   "lat": 34.069034,
+   "lng": -118.361688,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-6301-colgate-ave",
+   "block": "6301 COLGATE AVE",
+   "lat": 34.069153,
+   "lng": -118.361761,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7400-beverly-blvd",
+   "block": "7400 BEVERLY BLVD",
+   "lat": 34.076042,
+   "lng": -118.352726,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 7,
+   "serves": [
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7401-beverly-blvd",
+   "block": "7401 BEVERLY BLVD",
+   "lat": 34.076244,
+   "lng": -118.352661,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7500-beverly-blvd",
+   "block": "7500 BEVERLY BLVD",
+   "lat": 34.076037,
+   "lng": -118.354129,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 12,
+   "serves": [
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7501-beverly-blvd",
+   "block": "7501 BEVERLY BLVD",
+   "lat": 34.07624,
+   "lng": -118.354032,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 7,
+   "serves": [
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7600-beverly-blvd",
+   "block": "7600 BEVERLY BLVD",
+   "lat": 34.076025,
+   "lng": -118.35701,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 6,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7601-beverly-blvd",
+   "block": "7601 BEVERLY BLVD",
+   "lat": 34.07623,
+   "lng": -118.356376,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 12,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7700-beverly-blvd",
+   "block": "7700 BEVERLY BLVD",
+   "lat": 34.076021,
+   "lng": -118.357736,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 8,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7701-beverly-blvd",
+   "block": "7701 BEVERLY BLVD",
+   "lat": 34.076221,
+   "lng": -118.358295,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 10,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7801-beverly-blvd",
+   "block": "7801 BEVERLY BLVD",
+   "lat": 34.076215,
+   "lng": -118.35995,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 7,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7900-1st-st",
+   "block": "7900 1ST ST",
+   "lat": 34.074258,
+   "lng": -118.361855,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7900-3rd-st",
+   "block": "7900 3RD ST",
+   "lat": 34.071624,
+   "lng": -118.362808,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 16,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7900-4th-st",
+   "block": "7900 4TH ST",
+   "lat": 34.069884,
+   "lng": -118.361737,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7900-beverly-blvd",
+   "block": "7900 BEVERLY BLVD",
+   "lat": 34.075998,
+   "lng": -118.362727,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 11,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7900-blackburn-ave",
+   "block": "7900 BLACKBURN AVE",
+   "lat": 34.070734,
+   "lng": -118.361752,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 3,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7901-1st-st",
+   "block": "7901 1ST ST",
+   "lat": 34.074348,
+   "lng": -118.361733,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7901-3rd-st",
+   "block": "7901 3RD ST",
+   "lat": 34.071815,
+   "lng": -118.362853,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 13,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7901-4th-st",
+   "block": "7901 4TH ST",
+   "lat": 34.069994,
+   "lng": -118.361739,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 1,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7901-beverly-blvd",
+   "block": "7901 BEVERLY BLVD",
+   "lat": 34.076201,
+   "lng": -118.362739,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 11,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-7901-blackburn-ave",
+   "block": "7901 BLACKBURN AVE",
+   "lat": 34.070836,
+   "lng": -118.361702,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "farmers-market",
+    "ross-third-street",
+    "the-grove"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-8000-3rd-st",
+   "block": "8000 3RD ST",
+   "lat": 34.071904,
+   "lng": -118.364847,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 16,
+   "serves": [
+    "farmers-market",
+    "ross-third-street"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-8000-beverly-blvd",
+   "block": "8000 BEVERLY BLVD",
+   "lat": 34.075991,
+   "lng": -118.364314,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 6,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-8001-3rd-st",
+   "block": "8001 3RD ST",
+   "lat": 34.072057,
+   "lng": -118.364669,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 8,
+   "serves": [
+    "farmers-market",
+    "ross-third-street"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-8001-beverly-blvd",
+   "block": "8001 BEVERLY BLVD",
+   "lat": 34.076194,
+   "lng": -118.364218,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 6,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-8100-3rd-st",
+   "block": "8100 3RD ST",
+   "lat": 34.072134,
+   "lng": -118.366546,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 7,
+   "serves": [
+    "farmers-market"
+   ]
+  },
+  {
+   "id": "meter-grove-fairfax-8101-3rd-st",
+   "block": "8101 3RD ST",
+   "lat": 34.072272,
+   "lng": -118.366331,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 8,
+   "serves": [
+    "farmers-market"
+   ]
+  }
+ ]
+}

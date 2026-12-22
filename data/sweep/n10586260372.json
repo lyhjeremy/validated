@@ -1,0 +1,62 @@
+{
+ "place": {
+  "id": "n10586260372",
+  "name": "American Precast Concrete Inc.",
+  "kind": "supermarket",
+  "city": "El Monte",
+  "lat": 34.04889,
+  "lng": -118.02499,
+  "address": "2246 Durfee Avenue",
+  "website": "https://www.americanprecastfences.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "Neither the one search I ran nor the company's homepage gave any visitor parking rule for 2246 Durfee Avenue, El Monte. The listing also looks wrong in two ways. Search results describe American Precast Concrete as a concrete products manufacturer, not a supermarket. The company website's homepage gives a Pomona address (1143 W 2nd St) instead of the El Monte one, so check the address before visiting.",
+  "sources": [
+   {
+    "url": "https://www.americanprecastfences.com/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 2535,
+  "cache_read_input_tokens": 3997,
+  "output_tokens": 478,
+  "output_tokens_details": {
+   "thinking_tokens": 69
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2535,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 270,
+    "cache_read_input_tokens": 2351,
+    "cache_creation_input_tokens": 1830,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1830
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 3,
+ "ms": 7598,
+ "listUsd": 0.02864
+}

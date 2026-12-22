@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n2271324983",
+  "name": "Anawalt Lumber",
+  "kind": "hardware",
+  "city": "West Hollywood",
+  "lat": 34.08197,
+  "lng": -118.38571,
+  "address": "641 North Robertson Blvd",
+  "website": "https://www.anawaltlumber.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no page I could read that states parking rules, fees, validation or time limits for Anawalt Lumber at 641 N Robertson Blvd. The official site returned HTTP 403. A search summary said a WeHoville feature describes the store's lot, but the article link redirected to the WeHo Online home page and I did not read it, so it is not cited. The store may also have closed: an October 25, 2023 WeHo Online article (https://wehoonline.com/2023/10/25/anawalt-lumber-readies-closing-west-hollywood-location/) reported that the property had been sold and quoted an employee saying it would close \"in ten months or less.\" I found nothing confirming whether it closed, so check that it is still open before visiting.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 4931,
+  "cache_read_input_tokens": 8236,
+  "output_tokens": 926,
+  "output_tokens_details": {
+   "thinking_tokens": 112
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4931,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 370,
+    "cache_read_input_tokens": 4241,
+    "cache_creation_input_tokens": 2336,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2336
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 15645,
+ "listUsd": 0.0541906
+}

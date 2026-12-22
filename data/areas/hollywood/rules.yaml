@@ -1,0 +1,56 @@
+rates:
+- id: ovation-rate
+  facilityId: ovation-garage
+  days:
+  - sun
+  - mon
+  - tue
+  - wed
+  - thu
+  - fri
+  - sat
+  segments:
+  - kind: increment
+    everyMinutes: 20
+    addCents: 250
+    throughMinutes: 1440
+  dailyMaxCents: 2500
+  evidenceIds:
+  - ovation-base
+validations:
+- id: ovation-shop
+  facilityId: ovation-garage
+  merchantId: ovation-shops
+  requirement:
+    kind: purchase
+  coveredMinutes: 120
+  coveredTotalCents: 300
+  overstay: excess_restart
+  stackable: false
+  howTo: Validate where you shop or eat.
+  evidenceIds:
+  - ovation-v2
+- id: ovation-tcl
+  facilityId: ovation-garage
+  merchantId: tcl-chinese
+  requirement:
+    kind: ticket
+  coveredMinutes: 240
+  coveredTotalCents: 300
+  overstay: excess_restart
+  stackable: false
+  evidenceIds:
+  - ovation-v4
+- id: ovation-fun
+  facilityId: ovation-garage
+  merchantId: ovation-entertainment
+  requirement:
+    kind: other
+  coveredMinutes: 240
+  coveredTotalCents: 300
+  overstay: excess_restart
+  stackable: false
+  howTo: Validate at the venue.
+  evidenceIds:
+  - ovation-v4
+limits: []

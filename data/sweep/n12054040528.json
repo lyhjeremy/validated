@@ -1,0 +1,92 @@
+{
+ "place": {
+  "id": "n12054040528",
+  "name": "Cinépolis Luxury Cinemas Inglewood IMAX",
+  "kind": "cinema",
+  "city": "Inglewood",
+  "lat": 33.94635,
+  "lng": -118.34307,
+  "address": "1233 District Drive",
+  "website": "https://www.cinepolisusa.com/our-theaters/g01u0-cinepolis-inglewood-imax/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "Hollywood Park's official parking page lists a Cinepolis rate: no charge for the first 3 hours with validation, then half-hourly charges up to a daily maximum. The page shows no effective date, and these rules may not cover event days. Cinépolis's own theater page returned HTTP 403, so nothing here is taken from it.",
+  "sources": [
+   {
+    "url": "https://hollywoodparkca.com/parking",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Free for the first 3 hours with Cinepolis validation.",
+    "kind": "validation",
+    "url": "https://hollywoodparkca.com/parking",
+    "quote": "$0 for the first 3 Hours (or fraction thereof) with Cinepolis validation"
+   },
+   {
+    "summary": "Under the Cinepolis rate, $5 for each additional half hour or part of one.",
+    "kind": "rate",
+    "url": "https://hollywoodparkca.com/parking",
+    "quote": "$5 each additional half hour (or fraction thereof)"
+   },
+   {
+    "summary": "$30 daily maximum.",
+    "kind": "rate",
+    "url": "https://hollywoodparkca.com/parking",
+    "quote": "$30 Daily Maximum"
+   },
+   {
+    "summary": "A lost ticket is charged the daily maximum.",
+    "kind": "rate",
+    "url": "https://hollywoodparkca.com/parking",
+    "quote": "Lost Ticket Pays Daily Maximum"
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 5364,
+  "cache_read_input_tokens": 10071,
+  "output_tokens": 1029,
+  "output_tokens_details": {
+   "thinking_tokens": 133
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5364,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 602,
+    "cache_read_input_tokens": 6041,
+    "cache_creation_input_tokens": 969,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 969
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 38497,
+ "listUsd": 0.058188500000000004
+}

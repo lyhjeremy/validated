@@ -1,0 +1,94 @@
+{
+ "place": {
+  "id": "n358816697",
+  "name": "Palisades Beach",
+  "kind": "beach",
+  "city": "Santa Monica",
+  "lat": 34.02334,
+  "lng": -118.51314
+ },
+ "report": {
+  "status": "published",
+  "reason": "The City of Santa Monica's page for the Annenberg Community Beach House lot gives a $4 hourly rate all year. That lot is at 415 Pacific Coast Highway, right by the given coordinates. It may not be the only lot serving Palisades Beach, and I found no confirmed current rates for the other northern beach lots.\n\nThe rule below stops at 120 minutes because the daily maximum depends on the season, which this format can't express. The page lists $10 a day from Nov 1 to Mar 31 (7AM–8PM) and $15 a day from Apr 1 to Oct 31 (7AM–9PM). Today's date falls in the winter period. The page also says holiday rates may apply and shows no update date. It was read through a summarizing page reader, so check the quoted line against the page or the posted sign.",
+  "sources": [
+   {
+    "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "rate",
+    "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+    "quote": "Hourly: $4",
+    "lot": "Annenberg Community Beach House Parking Lot",
+    "segments": [
+     {
+      "kind": "increment",
+      "everyMinutes": 60,
+      "addCents": 400,
+      "throughMinutes": 120
+     }
+    ]
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "accepted": [
+  {
+   "lot": "Annenberg Community Beach House Parking Lot",
+   "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+   "quote": "Hourly: $4",
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "increment",
+     "everyMinutes": 60,
+     "addCents": 400,
+     "throughMinutes": 120
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 8403,
+  "cache_read_input_tokens": 35930,
+  "output_tokens": 2357,
+  "output_tokens_details": {
+   "thinking_tokens": 858
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8403,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1018,
+    "cache_read_input_tokens": 9627,
+    "cache_creation_input_tokens": 740,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 740
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 43815,
+ "listUsd": 0.10774570000000001
+}

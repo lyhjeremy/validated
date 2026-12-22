@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n12047037069",
+  "name": "Ross",
+  "kind": "department_store",
+  "city": "Unincorporated",
+  "lat": 33.80914,
+  "lng": -118.29094,
+  "address": "902 Sepulveda Boulevard",
+  "website": "https://www.rossstores.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no page I could read that states whether parking at this Ross (Palo Woods Shopping Center, Harbor City) is free, paid, validated or time-limited. The shopping center owner's page (https://www.srwatt.com/properties/palo-woods-shopping-center/) has no parking text. The MapQuest listing came back empty, the leasing flyer on LoopNet returned 403, and the 2010 GlobeSt page showed no article body. Search summaries mentioned parking space counts and customer parking, but these were not verified on a page and do not give any parking terms. I did not open a Ross store page.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 7705,
+  "cache_read_input_tokens": 37107,
+  "output_tokens": 1369,
+  "output_tokens_details": {
+   "thinking_tokens": 198
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7705,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 258,
+    "cache_read_input_tokens": 9064,
+    "cache_creation_input_tokens": 287,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 287
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 38174,
+ "listUsd": 0.0956453
+}

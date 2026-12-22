@@ -1,0 +1,118 @@
+{
+ "place": {
+  "id": "n358816697",
+  "name": "Palisades Beach",
+  "kind": "beach",
+  "city": "Santa Monica",
+  "lat": 34.02334,
+  "lng": -118.51314
+ },
+ "report": {
+  "status": "published",
+  "reason": "The City of Santa Monica's page for the Annenberg Community Beach House lot (415 Pacific Coast Highway) publishes rates, hours and conditions. I matched that lot to Palisades Beach because it appears to be very close to the given coordinates; no page I read states that link. These rules apply only to that lot, not to other beach lots or street parking nearby. The page shows no date. It also gives conflicting closing times: the main hours list says 8 PM daily, while the April to October section says 9 PM.",
+  "sources": [
+   {
+    "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Annenberg Beach House lot: $4 per hour. The page also notes that holiday rates may apply.",
+    "kind": "rate",
+    "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+    "quote": "Hourly: $4"
+   },
+   {
+    "summary": "Daily rate from November 1 through March 31 is $10.",
+    "kind": "rate",
+    "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+    "quote": "Daily: $10"
+   },
+   {
+    "summary": "Daily rate from April 1 through October 31 is $15.",
+    "kind": "rate",
+    "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+    "quote": "Daily: $15"
+   },
+   {
+    "summary": "Vehicles with a valid disabled placard or plate pay half the posted rate.",
+    "kind": "rate",
+    "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+    "quote": "Vehicles displaying a valid Disabled Person placard or license plate receive 50% off the posted parking rate."
+   },
+   {
+    "summary": "Credit card payments carry a 2.95% processing fee.",
+    "kind": "rate",
+    "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+    "quote": "Please note that credit-card payments are subject to a 2.95% credit-card processing fee."
+   },
+   {
+    "summary": "Parking is first-come, first-served all year.",
+    "kind": "limit",
+    "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+    "quote": "Parking is available year-round on a first-come, first-served basis."
+   },
+   {
+    "summary": "City Day Beach Permits and California State Parks annual day use passes are not accepted in this lot.",
+    "kind": "limit",
+    "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+    "quote": "City of Santa Monica Day Beach Permits and California State Parks Vehicle Day Use Annual Passes are NOT accepted"
+   },
+   {
+    "summary": "City-issued Senior Beach Parking Permits are valid in this lot.",
+    "kind": "limit",
+    "url": "https://www.santamonica.gov/places/parking-lots/annenberg-community-beach-house-parking-lot",
+    "quote": "Senior Beach Parking Permits issued by the City of Santa Monica are valid in the Beach House lot."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "missing",
+  "missing",
+  "missing"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 7193,
+  "cache_read_input_tokens": 23418,
+  "output_tokens": 2272,
+  "output_tokens_details": {
+   "thinking_tokens": 298
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7193,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1277,
+    "cache_read_input_tokens": 7914,
+    "cache_creation_input_tokens": 925,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 925
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 78391,
+ "listUsd": 0.0991877
+}

@@ -1,0 +1,86 @@
+rates: []
+validations:
+- id: figat7th-30
+  facilityId: figat7th-garage
+  merchantId: figat7th-shops
+  requirement:
+    kind: purchase
+  coveredMinutes: 30
+  coveredTotalCents: 0
+  overstay: unknown
+  stackable: false
+  howTo: Validate at a shop or restaurant. Park on L1, L2 or L3 only.
+  evidenceIds:
+  - figat7th-official
+- id: figat7th-60
+  facilityId: figat7th-garage
+  merchantId: figat7th-shops
+  requirement:
+    kind: purchase
+  coveredMinutes: 60
+  coveredTotalCents: 100
+  overstay: unknown
+  stackable: false
+  howTo: Validate at a shop or restaurant. Park on L1, L2 or L3 only.
+  evidenceIds:
+  - figat7th-official
+- id: figat7th-120
+  facilityId: figat7th-garage
+  merchantId: figat7th-shops
+  requirement:
+    kind: purchase
+  coveredMinutes: 120
+  coveredTotalCents: 250
+  overstay: unknown
+  stackable: false
+  howTo: Validate at a shop or restaurant. Park on L1, L2 or L3 only.
+  evidenceIds:
+  - figat7th-official
+- id: figat7th-180
+  facilityId: figat7th-garage
+  merchantId: figat7th-shops
+  requirement:
+    kind: purchase
+  coveredMinutes: 180
+  coveredTotalCents: 400
+  overstay: unknown
+  stackable: false
+  howTo: Validate at a shop or restaurant. Park on L1, L2 or L3 only.
+  evidenceIds:
+  - figat7th-official
+- id: figat7th-evening
+  facilityId: figat7th-garage
+  merchantId: figat7th-shops
+  requirement:
+    kind: purchase
+  coveredMinutes: 480
+  coveredTotalCents: 700
+  overstay: unknown
+  stackable: false
+  howTo: Flat rate after 4 PM. No overnight parking.
+  days:
+  - mon
+  - tue
+  - wed
+  - thu
+  - fri
+  startTime: '16:00'
+  endTime: '23:59'
+  evidenceIds:
+  - figat7th-official
+- id: figat7th-weekend
+  facilityId: figat7th-garage
+  merchantId: figat7th-shops
+  requirement:
+    kind: purchase
+  coveredMinutes: 480
+  coveredTotalCents: 700
+  overstay: unknown
+  stackable: false
+  howTo: Weekend flat rate. No overnight parking.
+  days:
+  - sat
+  - sun
+  evidenceIds:
+  - figat7th-official
+limits: []

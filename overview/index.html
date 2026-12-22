@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Validated: what parking will cost in Los Angeles, and when to leave</title>
+<meta name="description" content="A phone app for visitor parking in Los Angeles County. AI reads sentences and web pages; code calculates every price from rules that carry a source and a date. Not launched yet: 12 places covered." />
+<meta name="theme-color" content="#E9EAE6" />
+<meta property="og:title" content="Validated" />
+<meta property="og:description" content="Free and cheap visitor parking in Los Angeles County, with what would change the price and a countdown to leave. In progress." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://lyhjeremy.github.io/validated/overview/" />
+<meta property="og:image" content="https://lyhjeremy.github.io/validated/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Validated" />
+<meta name="twitter:card" content="summary_large_image" />
+<style>
+  :root {
+    --paper: #E9EAE6;
+    --card: #F2F3EF;
+    --plate: #F2F3EF;
+    --ink: #191B1A;
+    --ink2: #4B504D;
+    --muted: #4B504D;
+    --rule: #C3C6C1;
+    --accent: #2F6243;
+    --accent2: #7C5A26;
+    --link: #2F6243;
+    --serif: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+    --sans: "IBM Plex Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --mono: "IBM Plex Mono", "SF Mono", Menlo, Consolas, monospace;
+    --display: "IBM Plex Sans Condensed", "Arial Narrow", sans-serif;
+    --edge: #727773;
+    --spine:  92px;
+    --col:    min(100% - 2.6rem, 62rem);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #161817;
+      --card: #1F2220;
+      --plate: #1F2220;
+      --ink: #E3E5E1;
+      --ink2: #A0A6A1;
+      --muted: #A0A6A1;
+      --rule: #373B38;
+      --accent: #7DC096;
+      --accent2: #CBA668;
+      --link: #7DC096;
+      --edge: #686E6A;
+    }
+  }
+
+  @font-face{font-family:"Source Serif 4";src:url("../fonts/SourceSerif4-400.woff2")format("woff2");font-weight:400;font-display:swap}
+  @font-face{font-family:"Source Serif 4";src:url("../fonts/SourceSerif4-600.woff2")format("woff2");font-weight:600;font-display:swap}
+  @font-face{font-family:"IBM Plex Sans";src:url("../fonts/IBMPlexSans-400.woff2")format("woff2");font-weight:400;font-display:swap}
+  @font-face{font-family:"IBM Plex Sans";src:url("../fonts/IBMPlexSans-600.woff2")format("woff2");font-weight:600;font-display:swap}
+  @font-face{font-family:"IBM Plex Mono";src:url("../fonts/IBMPlexMono-400.woff2")format("woff2");font-weight:400;font-display:swap}
+
+  * { box-sizing: border-box; border-radius: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: var(--serif); font-size: clamp(17px, 0.55rem + 0.6vw, 19.5px);
+    line-height: 1.68; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--link); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 0; }
+  strong { font-weight: 700; color: var(--ink); }
+  code { font-family: var(--mono); font-size: .86em;
+         background: color-mix(in srgb, var(--ink) 7%, transparent);
+         padding: .12em .38em; border-radius: 0; }
+  .wrap { width: var(--col); margin: 0 auto; }
+
+  .eyebrow { font-family: var(--mono); font-weight: 600; font-size: 11.5px;
+             letter-spacing: .17em; text-transform: uppercase; color: var(--muted);
+             margin: 0 0 14px; }
+
+  .masthead { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; padding: 30px 0 0; }
+  .logo { font-family: var(--sans); font-weight: 800; font-size: 21px;
+          letter-spacing: -.02em; display: flex; align-items: center; gap: 9px; }
+  .dot { width: 9px; height: 9px; border-radius: 0; background: var(--accent); flex: none; }
+  .tagline { font-size: 15px; color: var(--ink2); font-family: var(--sans); }
+
+  .hero { padding: 44px 0 54px; }
+  .kicker { font-family: var(--sans); font-size: clamp(18px, 2.1vw, 23px); font-weight: 600;
+            color: var(--muted); margin: 0 0 8px; letter-spacing: -.01em; }
+  .hero h1 { font-family: var(--sans); font-size: clamp(37px, 6vw, 72px); font-weight: 800;
+             letter-spacing: -.035em; line-height: 1.04; margin: 0; max-width: 17ch; }
+  .hero-sub { margin: 24px 0 0; font-size: 1.06em; color: var(--ink2); max-width: 60ch; }
+
+  .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; align-items: center; }
+  .btn { display: inline-block; padding: 13px 26px; border-radius: 0;
+         font-family: var(--sans); font-weight: 700; font-size: 16px;
+         text-decoration: none; border: 1px solid var(--ink); }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary { background: var(--ink); color: var(--paper); }
+  .textlink { font-family: var(--sans); font-size: 16px; font-weight: 600; color: var(--ink2);
+              text-decoration: underline; text-underline-offset: 4px;
+              text-decoration-thickness: 1px; }
+  .textlink:hover { color: var(--ink); }
+
+  .claims { display: grid; grid-template-columns: 1fr; gap: 0 52px; margin: 50px 0 0; }
+  @media (min-width: 760px) { .claims { grid-template-columns: 1fr 1fr; } }
+  .claim { padding: 18px 0 20px; border-top: 1px solid var(--rule); }
+  .claim:first-child, .claim:nth-child(2) { border-top: 2px solid var(--ink); }
+  @media (max-width: 759px) { .claim:nth-child(2) { border-top: 1px solid var(--rule); } }
+  .claim .n { font-family: var(--sans); font-weight: 800; font-size: 40px; line-height: 1.05;
+              color: var(--accent); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+  .claim h3 { margin: 0 0 6px; }
+  .claim p { margin: 9px 0 0; font-size: 15.5px; color: var(--ink2); line-height: 1.5;
+             font-family: var(--sans); }
+
+  .route { position: relative; padding-bottom: 30px; }
+  .route::before { content: ""; position: absolute; left: calc(var(--spine) / 2); top: 8px;
+                   bottom: 80px; width: 2px; background: var(--rule); }
+  .stop { position: relative; padding: 0 0 76px var(--spine); }
+  .stop::before { content: ""; position: absolute; left: calc(var(--spine) / 2 - 7px); top: 7px;
+                  width: 16px; height: 16px; border-radius: 0;
+                  background: var(--paper); border: 2px solid var(--ink); box-sizing: border-box; }
+  .stop--key::before { background: var(--accent); border-color: var(--accent); }
+  .stop--warn::before { background: var(--accent2); border-color: var(--accent2); }
+  .stop--end::before { background: var(--ink); }
+
+  h2 { font-family: var(--sans); font-size: clamp(27px, 3.7vw, 38px); font-weight: 800;
+       letter-spacing: -.027em; line-height: 1.13; margin: 12px 0 16px; max-width: 19ch; }
+  h3 { font-family: var(--sans); font-size: 17px; font-weight: 700; margin: 0 0 7px;
+       letter-spacing: -.012em; }
+  .stop p { margin: 0 0 17px; max-width: 60ch; color: var(--ink2); }
+
+  .bignum { font-family: var(--sans); font-weight: 800; font-size: clamp(74px, 10vw, 128px);
+            line-height: .86; letter-spacing: -.05em; margin: 6px 0 4px; color: var(--accent);
+            font-variant-numeric: tabular-nums; }
+  .bignum-note { font-family: var(--sans); font-size: 16px; color: var(--muted); margin: 0 0 20px; }
+
+  /* A white-background chart would glow in dark mode; the plate makes it read
+     as a deliberately printed page instead. */
+  figure { margin: 28px 0 0; }
+  .plate { background: var(--plate); border: 1px solid var(--rule); border-radius: 0;
+           padding: 14px; overflow: hidden; }
+  .plate img { border-radius: 0; }
+  .plate--flush { padding: 0; }
+  .shot { border-radius: 0; border: 1px solid var(--rule);
+          overflow: hidden; background: var(--card); }
+  /* min() so the cap never exceeds the column on a phone */
+  .shot--narrow { max-width: min(430px, 100%); }
+  figcaption { margin-top: 11px; font-family: var(--sans); font-size: 14.5px;
+               color: var(--muted); line-height: 1.5; }
+  .panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(258px, 1fr));
+            gap: 22px; margin-top: 28px; }
+  .panels figure { margin: 0; }
+
+  .pull { margin: 30px 0 0; padding: 20px 25px; border-left: 3px solid var(--accent);
+          background: color-mix(in srgb, var(--accent) 7%, transparent);
+          border-radius: 0; }
+  .pull p { margin: 0 0 9px; color: var(--ink); max-width: none; }
+  .pull p:last-of-type { margin: 0; }
+  .pull .who { font-family: var(--mono); font-size: 11px; letter-spacing: .12em;
+               text-transform: uppercase; color: var(--muted); display: block; margin-top: 9px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(238px, 1fr));
+          gap: 1px; margin-top: 28px; background: var(--rule);
+          border: 1px solid var(--rule); border-radius: 0; overflow: hidden; }
+  .cell { background: var(--paper); padding: 22px 20px; }
+  .cell p { font-size: 15px; margin: 0; color: var(--ink2); max-width: none;
+            line-height: 1.55; font-family: var(--sans); }
+
+  /* results tables: scroll inside their own box, never the page */
+  .tablewrap { margin-top: 26px; overflow-x: auto; border: 1px solid var(--rule);
+               border-radius: 0; background: var(--card); }
+  table { border-collapse: collapse; width: 100%; min-width: 480px;
+          font-family: var(--sans); font-size: 15.5px; }
+  th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--rule); }
+  th { font-family: var(--mono); font-size: 11px; letter-spacing: .1em;
+       text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  td { color: var(--ink2); font-variant-numeric: tabular-nums; }
+  tr:last-child td { border-bottom: 0; }
+  .win td { color: var(--ink); font-weight: 700;
+            background: color-mix(in srgb, var(--accent) 8%, transparent); }
+
+  /* real terminal output, quoted verbatim */
+  .term { margin-top: 26px; background: #14141f; color: #e6e3da; border-radius: 0;
+          padding: 18px 20px; overflow-x: auto;
+          border: 1px solid #2a2a3a; }
+  .term pre { margin: 0; font-family: var(--mono); font-size: 13px; line-height: 1.62;
+              white-space: pre; }
+  .term .c { color: #9aa08f; }
+  .term .g { color: #7fd18f; }
+  .term .y { color: #E3BC5E; }
+
+  .specs { margin-top: 26px; border-top: 1px solid var(--rule); }
+  .spec { display: grid; grid-template-columns: 1fr; gap: 2px;
+          padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  @media (min-width: 700px) { .spec { grid-template-columns: 178px 1fr; gap: 24px; } }
+  .spec dt { font-family: var(--mono); font-size: 11.5px; letter-spacing: .1em;
+             text-transform: uppercase; color: var(--muted); padding-top: 4px; }
+  .spec dd { margin: 0; font-size: 16px; color: var(--ink2); font-family: var(--sans); }
+
+  .close { padding: 6px 0 80px var(--spine); position: relative; }
+  .close h2 { max-width: 20ch; }
+  footer { border-top: 1px solid var(--rule); padding: 28px 0 60px;
+           font-family: var(--sans); font-size: 14.5px; color: var(--muted); }
+  footer a { color: var(--ink2); }
+  footer p { margin: 0 0 8px; }
+
+  @media (max-width: 640px) {
+    :root { --spine: 38px; }
+    .hero { padding: 36px 0 46px; }
+    .stop { padding-bottom: 58px; }
+    .plate { padding: 9px; }
+    .term { padding: 14px 14px; }
+    .term pre { font-size: 11.5px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn { }
+  }
+  @font-face{font-family:"IBM Plex Sans Condensed";src:url("../fonts/IBMPlexSansCondensed-600.woff2")format("woff2");font-weight:600;font-style:normal;font-display:swap}
+  @font-face{font-family:"IBM Plex Mono";src:url("../fonts/IBMPlexMono-600.woff2")format("woff2");font-weight:600;font-style:normal;font-display:swap}
+
+  .btn:hover { transform: none; background: var(--accent); border-color: var(--accent); color: var(--paper); }
+  .pull { border: 1px solid var(--edge); border-left: 1px solid var(--edge); background: transparent; }
+  .term { background: var(--card); color: var(--ink); border: 1px solid var(--rule); }
+  .term .c { color: var(--muted); } .term .g { color: var(--accent2); } .term .y { color: var(--accent); }
+  .logo, .hero h1, h2, .claim .n, .bignum { font-family: var(--display); }
+
+  /* Workshop: an engineering spec sheet. Condensed headings, mono labels, numbered sections. */
+  .masthead { border: 1px solid var(--edge); padding: 10px 14px; margin-top: 24px; justify-content: space-between; }
+  .logo { font-weight: 600; font-size: 19px; letter-spacing: 0; }
+  .tagline { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .1em; }
+  .hero h1 { font-weight: 600; font-size: clamp(40px, 6.4vw, 78px); letter-spacing: -.02em; line-height: 1; max-width: 17ch; }
+  .kicker { font-family: var(--mono); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: var(--accent); }
+  h2 { font-weight: 600; letter-spacing: -.015em; font-size: clamp(28px, 3.6vw, 38px); }
+  .claims { border: 1px solid var(--edge); gap: 0; }
+  .claim, .claim:first-child, .claim:nth-child(2) { border-top: 0; border-bottom: 1px solid var(--rule); padding: 18px 20px; }
+  @media (min-width: 760px) { .claim:nth-child(odd) { border-right: 1px solid var(--rule); } }
+  .claim .n { font-family: var(--mono); font-weight: 600; font-size: 34px; letter-spacing: -.02em; }
+  .bignum { font-family: var(--mono); font-weight: 600; letter-spacing: -.04em; }
+  .route { counter-reset: sec; }
+  .route::before { width: 1px; background: var(--edge); }
+  .stop { counter-increment: sec; }
+  .stop::before { content: counter(sec, decimal-leading-zero); width: auto; height: auto; left: 0; top: 4px;
+                  border: 0; background: none; font: 600 13px/1 var(--mono); color: var(--accent); padding: 4px 0;
+                  background: var(--paper); }
+  .stop--key::before, .stop--warn::before, .stop--end::before { background: var(--paper); border: 0; }
+  .stop--end::before { color: var(--ink); }
+
+
+  .screens { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 26px; }
+  .screens figure { margin: 0; }
+  .screens img { border: 1px solid var(--edge); }
+  .screens figcaption, .cap { font-size: 14px; color: var(--muted); margin: 8px 0 0; font-family: var(--sans); }
+  .chart { margin-top: 26px; border: 1px solid var(--edge); }
+  .chart img { display: block; width: 100%; height: auto; }
+  .hscroll { overflow-x: auto; }
+  .hscroll img { min-width: 600px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="logo">Validated</div>
+    <div class="tagline">Los Angeles parking / in progress, not launched</div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker">Parking rules, read from public pages</p>
+    <h1>A movie at Century City: free with validation, $14 without</h1>
+    <p class="hero-sub">
+      Los Angeles garage prices turn on who validates your ticket, for how long, and what
+      happens a minute past it. This phone app says what a visit will cost, which purchase or
+      stamp would lower it, and when you have to be out. AI reads sentences and web pages.
+      Code calculates every price from rules that each carry a source and a date.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/lyhjeremy/validated">Code and data</a>
+    </div>
+    <div class="claims">
+      <div class="claim"><div class="n">12 places</div><p>covered so far, in eight areas. The county list has 4,064.</p></div>
+      <div class="claim"><div class="n">41 / 46</div><p>test sentences read fully right on the first run, with the sentences committed before it. 45 of 46 after fixes made with them in view.</p></div>
+      <div class="claim"><div class="n">39 / 100</div><p>places in a research trial had a publishable answer. Supermarkets, hardware and department stores had none.</p></div>
+      <div class="claim"><div class="n">154</div><p>browser tests passing on iPhone, Android, Firefox and laptop setups. Real phones are not tested yet.</p></div>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+<div class="route">
+  <section class="stop stop--key">
+    <h2>Three screens</h2>
+    <p>Each place and each length of stay shows its price before a tap. After parking, a countdown says when to leave the garage and when to start walking back.</p>
+    <div class="screens">
+      <figure><img width="1170" height="1992" src="../figures/places-light.png" alt="List of covered places with the best price for three hours beside each, from free to $25"><figcaption>Where are you going?</figcaption></figure>
+      <figure><img width="1170" height="1992" src="../figures/answer-light.png" alt="The Grove: prices for 1 to 4 hours, a map with price pins, and the best pick at $17 with directions"><figcaption>The answer, with its sources one tap away.</figcaption></figure>
+      <figure><img width="1170" height="1992" src="../figures/parked-dark.png" alt="Parked screen in dark mode: 35 minutes left, a time bar, and the time to leave"><figcaption>Counting down, dark mode.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="stop">
+    <h2>What validation changes</h2>
+    <p>The same stay at the same garage, with the cinema's validation and without it. Between two and three hours the difference is $10 to $14. No official page states this validation, so the app labels the answer Low confidence and lists the reports it relies on.</p>
+    <div class="chart hscroll"><img src="../figures/validation.svg" width="724" height="388" alt="Step chart of price by length of stay: from 2 to 3 hours the validated price is free while the unvalidated price rises from $10 to $14; otherwise the two match"></div>
+  </section>
+
+  <section class="stop">
+    <h2>The model reads, code decides</h2>
+    <p>A typed or spoken request goes to a Cloudflare Worker, where Llama 3.3 70B turns it into fields and Whisper turns speech into text. A value the sentence does not support is dropped. If the model is unavailable or the free daily allowance is used up, the buttons still work.</p>
+    <p>For research, Claude reads public pages and returns each rule with a sentence copied from the page. Code fetches the page again and checks that the sentence is there and that it contains every price and time in the rule. A weekly job needs two matching reads on different days before a change is published.</p>
+  </section>
+
+  <section class="stop">
+    <h2>Covering the county is the open problem</h2>
+    <p>In the first trial of 100 places, 125 of 133 quoted sentences were found on their pages. An AI check of 20 rules against their quotes found 17 faithful, and 3 of the 20 were not really parking rules. A second test of 20 places that had answered found a price or time limit at only 7. Scaled to the county, that is roughly one place in seven, from a small sample.</p>
+    <div class="chart hscroll"><img src="../figures/trial.svg" width="724" height="468" alt="Bar chart of publishable answers by kind of place: marketplaces and stadiums 5 of 6, beaches 4 of 6, down to 0 of 6 for supermarkets, hardware stores and department stores"></div>
+  </section>
+
+  <section class="stop stop--warn">
+    <h2>Limits</h2>
+    <p>Coverage is 12 places. Many rules come from guides and visitor reports and show as low confidence; posted signs and the garage's own prices always win. Street meters show the city's rate and time limit, without hours. The sentence reader has not been scored on new sentences, and no baseline has been measured for it. The app has not run on a real iPhone or Android phone, and the weekly job has not yet run.</p>
+  </section>
+
+  <section class="stop stop--end">
+    <h2>Next</h2>
+    <ul>
+      <li>Test on real phones: microphone, share sheet, calendar reminder and offline.</li>
+      <li>Research the places where a price is most likely to be published, and leave the zero-result kinds for last.</li>
+      <li>Launch once the county list has a status for every place.</li>
+    </ul>
+    <dl class="specs">
+      <div class="spec"><dt>Built with</dt><dd>TypeScript, React, MapLibre with a self-hosted county map, a Cloudflare Worker and Workers AI.</dd></div>
+      <div class="spec"><dt>Cost</dt><dd>$0 to run. Research uses a Claude subscription.</dd></div>
+      <div class="spec"><dt>Sources</dt><dd>Official garage, mall and city pages, local guides, <a href="https://geohub.lacity.org/">City of Los Angeles</a> meter data, and map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Each rule's sources are in <a href="https://github.com/lyhjeremy/validated/tree/main/data/areas">data/areas</a>.</dd></div>
+    </dl>
+  </section>
+</div>
+</div>
+
+<div class="wrap">
+  <footer>
+    <p>Validated &middot; <a href="https://github.com/lyhjeremy/validated">Source</a> &middot; MIT &copy; 2026 Jeremy Lee</p>
+    <p>Charts are drawn by scripts/figures.ts from the price engine and the trial files.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+{
+ "place": {
+  "id": "w1350369662",
+  "name": "Wallis Annenberg Stadium",
+  "kind": "stadium",
+  "city": "Los Angeles",
+  "lat": 34.07264,
+  "lng": -118.44548,
+  "address": "221 Westwood Plaza",
+  "website": "https://recreation.ucla.edu/facilities/wallis-annenberg-stadium"
+ },
+ "report": {
+  "status": "published",
+  "reason": "Official UCLA pages place the stadium by Parking Structure 4 (Lot 4) and publish visitor rates and payment rules for that structure. No free parking or validation was found. The UCLA Bruins stadium page also lists a $15 per car charge, but it is undated, its address dates from 2013 and it may be outdated, so it is not included as a current rate. Event-day pricing may differ, so check before attending.",
+  "sources": [
+   {
+    "url": "https://www.transportation.ucla.edu/campus-parking/visitors",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://uclabruins.com/sports/2013/4/17/208192879",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "The stadium is easily reached from Lot 4 (Parking Structure 4).",
+    "kind": "limit",
+    "url": "https://uclabruins.com/sports/2013/4/17/208192879",
+    "quote": "Wallis Annenberg Stadium is easily accessible from Lot 4."
+   },
+   {
+    "summary": "Parking Structure 4 visitor hourly rates run from $5 to $14 for 1 to 3 hours. Night and weekend rates are listed as the same as day rates.",
+    "kind": "rate",
+    "url": "https://www.transportation.ucla.edu/campus-parking/visitors",
+    "quote": "$5.00 - $14.00 (1 Hour - 3 Hours)"
+   },
+   {
+    "summary": "The Parking Structure 4 all-day visitor rate is $18.",
+    "kind": "rate",
+    "url": "https://www.transportation.ucla.edu/campus-parking/visitors",
+    "quote": "$18.00 (All Day)"
+   },
+   {
+    "summary": "A valid UCLA parking permit is always required on campus.",
+    "kind": "limit",
+    "url": "https://www.transportation.ucla.edu/campus-parking/visitors",
+    "quote": "A valid UCLA parking permit is always required to park on campus."
+   },
+   {
+    "summary": "Visitors must pay before leaving their vehicles.",
+    "kind": "limit",
+    "url": "https://www.transportation.ucla.edu/campus-parking/visitors",
+    "quote": "Visitors must pay for parking BEFORE they leave their vehicles."
+   },
+   {
+    "summary": "All-day permits expire at 7:59 a.m. the next day.",
+    "kind": "limit",
+    "url": "https://www.transportation.ucla.edu/campus-parking/visitors",
+    "quote": "All-Day parking permits expire at 7:59 a.m. the next day."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 4000,
+  "cache_read_input_tokens": 8216,
+  "output_tokens": 1559,
+  "output_tokens_details": {
+   "thinking_tokens": 294
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4000,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1109,
+    "cache_read_input_tokens": 4203,
+    "cache_creation_input_tokens": 1443,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1443
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 56615,
+ "listUsd": 0.0492595
+}

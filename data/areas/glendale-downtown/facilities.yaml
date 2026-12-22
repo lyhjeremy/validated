@@ -1,0 +1,53 @@
+- id: galleria-garages
+  areaId: glendale-downtown
+  name: Glendale Galleria garages A and B
+  kind: garage
+  access: public
+  serves:
+  - glendale-galleria
+  - americana-at-brand
+  - downtown-glendale
+  entrances:
+  - name: Galleria parking
+    lat: 34.1455
+    lng: -118.2565
+    address: 100 W Broadway
+  walkMinutes:
+    glendale-galleria: 3
+- id: americana-garage
+  areaId: glendale-downtown
+  name: Americana at Brand garage
+  kind: garage
+  access: public
+  serves:
+  - americana-at-brand
+  - glendale-galleria
+  entrances:
+  - name: Americana Way
+    lat: 34.1444
+    lng: -118.258
+    address: 889 Americana Way
+  walkMinutes:
+    americana-at-brand: 3
+- id: glendale-city-garages
+  areaId: glendale-downtown
+  name: Glendale city garages
+  kind: garage
+  access: public
+  serves:
+  - downtown-glendale
+  - glendale-galleria
+  - americana-at-brand
+  entrances:
+  - name: Exchange
+    lat: 34.1472
+    lng: -118.2542
+    address: 115 N Artsakh Ave
+  - name: Marketplace
+    lat: 34.1451
+    lng: -118.2535
+    address: 120 S Artsakh Ave
+  - name: Orange Street
+    lat: 34.1493
+    lng: -118.256
+    address: 222 N Orange St

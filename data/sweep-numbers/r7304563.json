@@ -1,0 +1,73 @@
+{
+ "place": {
+  "id": "r7304563",
+  "name": "Plaza West Covina",
+  "kind": "mall",
+  "city": "West Covina",
+  "lat": 34.07073,
+  "lng": -117.93194,
+  "address": "112 Plaza Drive",
+  "website": "https://www.shoppingplazawestcovina.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "A local guide, not the mall itself, says parking at the mall's garages and outdoor lots is free. The mall's home page had no parking price information, and its code of conduct only bars unauthorized overnight parking or camping. I found no price, validation or time-limit rules. The guide page shows no publication date, so confirm on site or with mall management at 626.960.8032.",
+  "sources": [
+   {
+    "url": "https://westcovinaliving.com/explore/plaza-west-covina/",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "free",
+    "url": "https://westcovinaliving.com/explore/plaza-west-covina/",
+    "quote": "Yes, free multi-level covered parking garages and outdoor lots surround all main entrances.",
+    "lot": "Plaza West Covina parking garages and outdoor lots"
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "accepted": [],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 6443,
+  "cache_read_input_tokens": 13027,
+  "output_tokens": 1109,
+  "output_tokens_details": {
+   "thinking_tokens": 192
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6443,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 451,
+    "cache_read_input_tokens": 5836,
+    "cache_creation_input_tokens": 607,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 607
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 35225,
+ "listUsd": 0.0634525
+}

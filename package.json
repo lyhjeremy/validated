@@ -1,0 +1,42 @@
+{
+  "name": "validated",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "app",
+    "worker"
+  ],
+  "scripts": {
+    "dev": "npm run -s export:data && npm -w app run dev",
+    "build": "npm run -s export:data && npm -w app run build",
+    "typecheck": "tsc -p shared --noEmit && tsc -p app --noEmit && tsc -p worker --noEmit",
+    "lint": "biome lint --error-on-warnings .",
+    "test": "vitest run",
+    "import:meters": "tsx scripts/city-data/import-meters.ts",
+    "validate:data": "tsx scripts/validate-data.ts",
+    "check": "npm run typecheck && npm run lint && npm test && npm run validate:data",
+    "export:data": "tsx scripts/export-data.ts",
+    "test:stress": "STRESS=1 vitest run tests/stress.test.ts",
+    "test:e2e": "playwright test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@biomejs/biome": "^2.6.11",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "fast-check": "^5.0.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261217.1": true,
+    "fsevents@2.3.3": true
+  }
+}

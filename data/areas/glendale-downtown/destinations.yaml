@@ -1,0 +1,29 @@
+- id: glendale-galleria
+  name: Glendale Galleria
+  kind: place
+  lat: 34.1455
+  lng: -118.2565
+  aliases:
+  - galleria
+- id: americana-at-brand
+  name: The Americana at Brand
+  kind: place
+  lat: 34.1441
+  lng: -118.257
+  aliases:
+  - americana
+- id: downtown-glendale
+  name: Downtown Glendale
+  kind: place
+  lat: 34.147
+  lng: -118.2545
+  aliases:
+  - brand boulevard
+- id: americana-restaurants
+  name: an Americana restaurant
+  kind: group
+  lat: 34.1441
+  lng: -118.257
+  parentId: americana-at-brand
+  activities:
+  - dining

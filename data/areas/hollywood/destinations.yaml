@@ -1,0 +1,35 @@
+- id: ovation-hollywood
+  name: Ovation Hollywood
+  kind: place
+  lat: 34.1025
+  lng: -118.3404
+  aliases:
+  - hollywood and highland
+  - ovation
+- id: tcl-chinese
+  name: TCL Chinese 6 Theatres
+  kind: merchant
+  lat: 34.1022
+  lng: -118.34
+  aliases:
+  - tcl chinese theatre
+  parentId: ovation-hollywood
+  activities:
+  - movie
+- id: ovation-entertainment
+  name: Dave & Buster's, Lucky Strike, Hard Rock Cafe or JAPAN HOUSE
+  kind: group
+  lat: 34.1025
+  lng: -118.3404
+  parentId: ovation-hollywood
+  activities:
+  - entertainment
+- id: ovation-shops
+  name: a participating shop or restaurant
+  kind: group
+  lat: 34.1025
+  lng: -118.3404
+  parentId: ovation-hollywood
+  activities:
+  - shopping
+  - dining

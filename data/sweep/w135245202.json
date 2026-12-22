@@ -1,0 +1,54 @@
+{
+ "place": {
+  "id": "w135245202",
+  "name": "USAF Plant 42 / Palmdale Regional Airport",
+  "kind": "airport",
+  "city": "Palmdale",
+  "lat": 34.62673,
+  "lng": -118.08877
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "Three searches turned up no official page with current visitor parking rules for Plant 42 or Palmdale Regional Airport. Search summaries indicated there is no scheduled passenger service and that Plant 42 is a secure military site, but I did not open those pages to confirm either point. An older mention of terminal-area parking could not be treated as current. Parking claims about the nearby Joe Davies Heritage Airpark concern a different site and were left out.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 5567,
+  "cache_read_input_tokens": 9749,
+  "output_tokens": 664,
+  "output_tokens_details": {
+   "thinking_tokens": 183
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5567,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 231,
+    "cache_read_input_tokens": 5778,
+    "cache_creation_input_tokens": 1435,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1435
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 4,
+ "ms": 15382,
+ "listUsd": 0.0654872
+}

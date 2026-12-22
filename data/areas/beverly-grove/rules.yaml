@@ -1,0 +1,33 @@
+rates:
+- id: beverly-center-rate
+  facilityId: beverly-center-garage
+  days:
+  - sun
+  - mon
+  - tue
+  - wed
+  - thu
+  - fri
+  - sat
+  segments:
+  - kind: flat
+    throughMinutes: 60
+    totalCents: 100
+  - kind: flat
+    throughMinutes: 120
+    totalCents: 200
+  - kind: flat
+    throughMinutes: 180
+    totalCents: 300
+  - kind: flat
+    throughMinutes: 240
+    totalCents: 400
+  - kind: increment
+    everyMinutes: 60
+    addCents: 200
+    throughMinutes: 1440
+  dailyMaxCents: 1800
+  evidenceIds:
+  - beverly-official
+validations: []
+limits: []

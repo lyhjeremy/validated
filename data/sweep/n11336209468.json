@@ -1,0 +1,62 @@
+{
+ "place": {
+  "id": "n11336209468",
+  "name": "Target",
+  "kind": "department_store",
+  "city": "Huntington Park",
+  "lat": 33.9904,
+  "lng": -118.21748,
+  "address": "5731 Bickett St,",
+  "website": "https://www.target.com/sl/la-huntington-park/3406"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no page stating a parking price, time limit, validation or free-parking rule for the Target at 5731 Bickett St. The official Target store page confirms the address, but the page reading showed no mention of parking. Two searches surfaced only unrelated or general material, such as city street-parking code and generic articles about Target towing, none of which gives a rule for this store's lot. This does not mean parking is free, so check the signs posted at the lot.",
+  "sources": [
+   {
+    "url": "https://www.target.com/sl/la-huntington-park/3406",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3671,
+  "cache_read_input_tokens": 8074,
+  "output_tokens": 576,
+  "output_tokens_details": {
+   "thinking_tokens": 58
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3671,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 240,
+    "cache_read_input_tokens": 4082,
+    "cache_creation_input_tokens": 1235,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1235
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 4,
+ "ms": 14086,
+ "listUsd": 0.0460983
+}

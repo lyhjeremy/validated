@@ -1,0 +1,11 @@
+id: grove-fairfax
+name: The Grove and Farmers Market
+city: Los Angeles
+center:
+  lat: 34.072
+  lng: -118.3581
+bounds:
+  south: 34.064
+  west: -118.3681
+  north: 34.08
+  east: -118.3481

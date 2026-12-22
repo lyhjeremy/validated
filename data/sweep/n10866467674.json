@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n10866467674",
+  "name": "College Medical Center Hawthorne Campus",
+  "kind": "hospital",
+  "city": "Hawthorne",
+  "lat": 33.91173,
+  "lng": -118.35204,
+  "address": "13300 Hawthorne Boulevard",
+  "website": "https://www.collegemedicalcenter.com"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No page I read states any visitor parking rule for the Hawthorne campus, including cost, validation or time limits. I read the official home page, the Hawthorne campus page and the Patients and Visitors page. The campus page gives visiting hours, but the page reader found no parking information on any of the three. My searches also turned up no parking rule specific to this address. This does not mean parking is free. Contact the hospital to confirm: the official site lists 562-997-2000, and the 211 LA search result lists (424) 365-3000 for the campus.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 6392,
+  "cache_read_input_tokens": 22041,
+  "output_tokens": 975,
+  "output_tokens_details": {
+   "thinking_tokens": 78
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6392,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 247,
+    "cache_read_input_tokens": 6604,
+    "cache_creation_input_tokens": 1434,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1434
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 23914,
+ "listUsd": 0.07398869999999999
+}

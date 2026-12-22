@@ -1,0 +1,50 @@
+- id: the-grove
+  name: The Grove
+  kind: place
+  lat: 34.0719
+  lng: -118.3566
+  aliases:
+  - grove
+  - the grove la
+- id: farmers-market
+  name: Original Farmers Market
+  kind: place
+  lat: 34.072
+  lng: -118.3602
+  aliases:
+  - farmers market
+  - third and fairfax
+- id: amc-the-grove
+  name: AMC The Grove 14
+  kind: merchant
+  lat: 34.0716
+  lng: -118.3584
+  aliases:
+  - amc grove
+  parentId: the-grove
+  activities:
+  - movie
+- id: farmers-market-merchants
+  name: a Farmers Market merchant
+  kind: group
+  lat: 34.072
+  lng: -118.3602
+  parentId: farmers-market
+  activities:
+  - shopping
+  - dining
+- id: farmers-market-grocers
+  name: a Farmers Market grocer
+  kind: group
+  lat: 34.072
+  lng: -118.3602
+  parentId: farmers-market
+  activities:
+  - groceries
+- id: ross-third-street
+  name: Ross, 6298 W 3rd St
+  kind: place
+  lat: 34.0711
+  lng: -118.3589
+  aliases:
+  - ross

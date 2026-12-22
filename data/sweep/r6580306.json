@@ -1,0 +1,54 @@
+{
+ "place": {
+  "id": "r6580306",
+  "name": "Hermosa City Beach",
+  "kind": "beach",
+  "city": "Hermosa Beach",
+  "lat": 33.86393,
+  "lng": -118.40371
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I couldn't read any page that states a parking rule, so nothing can be quoted. Three official City of Hermosa Beach pages returned HTTP 403: the public parking lots and meters page, the public parking page and a city news release. The Easy Reader article returned only its headline. That used all 4 page reads.\n\nUnverified leads from search-result summaries, not from pages I read: the City Council reportedly approved $3.50 per hour for beach lots A, B and C and $3.00 per hour for meters, charged 10 a.m. to 2 a.m., with no charge from 2 a.m. to 10 a.m. The reported start date was either November 1 or November 15, 2025. Check the city's lots and meters page or the posted signs before relying on any of this: https://hermosabeach.gov/our-government/city-departments/finance/finance-cashier/public-parking-lots-meters",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 5275,
+  "cache_read_input_tokens": 14301,
+  "output_tokens": 1268,
+  "output_tokens_details": {
+   "thinking_tokens": 208
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5275,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 421,
+    "cache_read_input_tokens": 6296,
+    "cache_creation_input_tokens": 625,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 625
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 23010,
+ "listUsd": 0.05930560000000001
+}

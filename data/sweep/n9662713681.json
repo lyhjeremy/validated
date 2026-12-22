@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n9662713681",
+  "name": "Studio City Shopping Mall",
+  "kind": "mall",
+  "city": "Los Angeles",
+  "lat": 34.14116,
+  "lng": -118.37592,
+  "address": "11271 Ventura Boulevard",
+  "website": "https://mrdjservices.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No page I found states a parking rule for a \"Studio City Shopping Mall\" at 11271 Ventura Boulevard. The listed website, mrdjservices.com, belongs to a DJ services company at 11239 Ventura Blvd and says nothing about parking. Search results pointed to the nearby Studio City Place (11211-11239 Ventura Blvd), where leasing listings reportedly mention free parking. I could not confirm that it is the same property as 11271, and the brochure, LoopNet and Crexi pages all returned HTTP 403, so no rule or quote could be verified.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 6238,
+  "cache_read_input_tokens": 20434,
+  "output_tokens": 1301,
+  "output_tokens_details": {
+   "thinking_tokens": 295
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6238,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 303,
+    "cache_read_input_tokens": 7322,
+    "cache_creation_input_tokens": 562,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 562
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 23136,
+ "listUsd": 0.0773084
+}

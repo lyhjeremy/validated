@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n13685183209",
+  "name": "Alhambra Medical University",
+  "kind": "campus",
+  "city": "Alhambra",
+  "lat": 34.08019,
+  "lng": -118.14878,
+  "address": "2215 West Mission Road",
+  "website": "https://www.amu.edu/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No page I read stated any visitor parking rule for Alhambra Medical University. The official home and contact pages (https://www.amu.edu/ and https://www.amu.edu/contact) give the address as 1409 Walnut Grove Ave, Building AD201, Rosemead, CA 91770, not 2215 West Mission Road in Alhambra. A search result summary still showed the Mission Road address, and I saw no relocation notice, so the place record may be out of date and should be checked. The school's listed phone number is (626) 438-8980. Two searches found no parking information for either address.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3909,
+  "cache_read_input_tokens": 8125,
+  "output_tokens": 720,
+  "output_tokens_details": {
+   "thinking_tokens": 102
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3909,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 279,
+    "cache_read_input_tokens": 4138,
+    "cache_creation_input_tokens": 1417,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1417
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 13264,
+ "listUsd": 0.04831439999999999
+}

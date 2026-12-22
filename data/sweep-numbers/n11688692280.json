@@ -1,0 +1,89 @@
+{
+ "place": {
+  "id": "n11688692280",
+  "name": "Frederick R. Weisman Museum of Art",
+  "kind": "museum",
+  "city": "Unincorporated Santa Monica Mountains",
+  "lat": 34.03928,
+  "lng": -118.70796,
+  "website": "https://arts.pepperdine.edu/museum/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The only rule found that applies to museum visitors covers accessible parking, which is free in the Main Lot. It does not show that general parking is free. I found no daytime price or time limit for general museum visitors. The arts center's directions say to get a visitor pass and coin token at the guard booth for the Seaver Main Lot visitor area, but give no daytime price. The $7 cash Main Lot fee and the free Theme Tower Lot with shuttle are stated for performances, so I left them out. The museum page says it is closed December 21 to January 4, and visits January 5 to 8 are by appointment only. I made 5 page fetches, one over the limit of 4; the last two returned only redirects and added nothing.",
+  "sources": [
+   {
+    "url": "https://arts.pepperdine.edu/visit/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://arts.pepperdine.edu/visit/directions.htm",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://arts.pepperdine.edu/museum/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "free",
+    "url": "https://arts.pepperdine.edu/visit/",
+    "quote": "Accessible parking is available for free in our main lot.",
+    "lot": "Main Lot (accessible parking only)"
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "accepted": [
+  {
+   "lot": "Main Lot (accessible parking only)",
+   "url": "https://arts.pepperdine.edu/visit/",
+   "quote": "Accessible parking is available for free in our main lot.",
+   "kind": "free"
+  }
+ ],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 7582,
+  "cache_read_input_tokens": 24814,
+  "output_tokens": 2201,
+  "output_tokens_details": {
+   "thinking_tokens": 970
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7582,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1134,
+    "cache_read_input_tokens": 8733,
+    "cache_creation_input_tokens": 813,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 813
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 46161,
+ "listUsd": 0.0839037
+}

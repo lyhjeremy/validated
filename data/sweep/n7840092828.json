@@ -1,0 +1,109 @@
+{
+ "place": {
+  "id": "n7840092828",
+  "name": "Claremont Lincoln University",
+  "kind": "campus",
+  "city": "Claremont",
+  "lat": 34.09436,
+  "lng": -117.71559,
+  "address": "150 W. First Street",
+  "website": "https://www.claremontlincoln.edu/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The City of Claremont's official pages give Village public parking and overnight street rules that apply to the area around the university's listed office, 150 West First Street. These are city rules, not university visitor parking rules, and the Village page does not name the university or that address. I found no university-specific visitor parking rule. The university disclosures page was only partly read, and no parking text appeared in that part.",
+  "sources": [
+   {
+    "url": "https://www.claremontca.gov/City-Services/Parking/Village-Parking",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://claremontca.gov/City-Services/Parking/Overnight-Parking",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://claremontlincoln.edu/disclosures-policies-and-legal-notices/",
+    "sourceType": "official",
+    "date": "2026-12-11"
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Six Village lots offer three-hour parking. The city page also lists a parking structure at College Avenue and First Street with three-hour spaces.",
+    "kind": "limit",
+    "url": "https://www.claremontca.gov/City-Services/Parking/Village-Parking",
+    "quote": "Three-hour parking is available in six lots throughout the Village"
+   },
+   {
+    "summary": "Most on-street parking near Village storefronts is limited to two hours.",
+    "kind": "limit",
+    "url": "https://www.claremontca.gov/City-Services/Parking/Village-Parking",
+    "quote": "Most on-street parking near storefronts is two-hour parking."
+   },
+   {
+    "summary": "All-day parking is available in public lots west of Indian Hill at First Street. The page also lists the Metrolink lot east of College Avenue and some streets. It does not say here whether these are free.",
+    "kind": "limit",
+    "url": "https://www.claremontca.gov/City-Services/Parking/Village-Parking",
+    "quote": "All-day parking is available at the public parking lots located: west of Indian Hill at First Street;"
+   },
+   {
+    "summary": "Village time limits are strictly enforced, and fines rise with repeat violations.",
+    "kind": "limit",
+    "url": "https://www.claremontca.gov/City-Services/Parking/Village-Parking",
+    "quote": "Time limits are strictly enforced."
+   },
+   {
+    "summary": "Overnight parking on Claremont city streets is prohibited.",
+    "kind": "limit",
+    "url": "https://claremontca.gov/City-Services/Parking/Overnight-Parking",
+    "quote": "Parking Overnight on Claremont Streets Is Prohibited"
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 6336,
+  "cache_read_input_tokens": 23219,
+  "output_tokens": 2009,
+  "output_tokens_details": {
+   "thinking_tokens": 343
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6336,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 830,
+    "cache_read_input_tokens": 7612,
+    "cache_creation_input_tokens": 370,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 370
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 62313,
+ "listUsd": 0.0948284
+}

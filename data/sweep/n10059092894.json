@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n10059092894",
+  "name": "Whole Foods Market",
+  "kind": "supermarket",
+  "city": "Santa Monica",
+  "lat": 34.02219,
+  "lng": -118.46559,
+  "address": "2121 Cloverfield Boulevard",
+  "website": "https://www.wholefoodsmarket.com/stores/santamonicapico"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no parking rule I could confirm on a page I read. The official Whole Foods store page has no text about parking, rates, validation or time limits. The santamonica.com listing returned HTTP 403. The SpotAngels page I read doesn't mention 2121 Cloverfield, and the 2017 Santa Monica Next article says nothing about parking. Search summaries suggested free on-site parking (a 2017 blog post) and a restricted surface lot (ParkMe). I did not open either page, having used all 4 page reads, so neither is reported as a rule. Check posted signs or ask the store.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 6372,
+  "cache_read_input_tokens": 14647,
+  "output_tokens": 1179,
+  "output_tokens_details": {
+   "thinking_tokens": 165
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6372,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 375,
+    "cache_read_input_tokens": 6412,
+    "cache_creation_input_tokens": 1606,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1606
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 26700,
+ "listUsd": 0.0770928
+}

@@ -1,0 +1,79 @@
+{
+ "place": {
+  "id": "n10832935120",
+  "name": "Huntington Library Exhibition Hall",
+  "kind": "museum",
+  "city": "San Marino",
+  "lat": 34.12756,
+  "lng": -118.11216,
+  "website": "https://huntington.org/library-exhibition-hall"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The Huntington's own research guide says parking is free. The exhibition hall and directions pages on huntington.org returned HTTP 429, so they could not be read. A search summary said the lot may fill on weekends, holidays and peak seasons.",
+  "sources": [
+   {
+    "url": "https://researchguides.huntington.org/usingthelibrary/before",
+    "sourceType": "official",
+    "date": "2026-12-18"
+   }
+  ],
+  "rules": [
+   {
+    "kind": "free",
+    "url": "https://researchguides.huntington.org/usingthelibrary/before",
+    "quote": "Parking at the Huntington is free.",
+    "lot": "The Huntington parking lot"
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "accepted": [
+  {
+   "lot": "The Huntington parking lot",
+   "url": "https://researchguides.huntington.org/usingthelibrary/before",
+   "quote": "Parking at the Huntington is free.",
+   "kind": "free"
+  }
+ ],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 3457,
+  "cache_read_input_tokens": 14163,
+  "output_tokens": 863,
+  "output_tokens_details": {
+   "thinking_tokens": 143
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3457,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 332,
+    "cache_read_input_tokens": 4866,
+    "cache_creation_input_tokens": 555,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 555
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 19183,
+ "listUsd": 0.03633270000000001
+}

@@ -1,0 +1,80 @@
+{
+ "place": {
+  "id": "n10281238009",
+  "name": "The Road Theatre Company",
+  "kind": "theatre",
+  "city": "Los Angeles",
+  "lat": 34.16511,
+  "lng": -118.36496,
+  "address": "10747 Magnolia Boulevard",
+  "website": "https://roadtheatre.org"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The theatre's own locations page says patrons have limited free parking in the garage entered from Riverton Ave. It also mentions street parking on Magnolia Blvd. and Riverton Ave. but gives no price or time limit for it, so there is no rule for the street. The page states no hours or maximum stay for the garage. It notes that after hours you must re-enter the garage directly from the building, and the gate lifts automatically for cars leaving.",
+  "sources": [
+   {
+    "url": "https://roadtheatre.org/locations/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "free",
+    "url": "https://roadtheatre.org/locations/",
+    "quote": "Limited free patron parking available in the garage, access off Riverton Ave.",
+    "lot": "Garage off Riverton Ave. (limited patron parking)"
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "accepted": [
+  {
+   "lot": "Garage off Riverton Ave. (limited patron parking)",
+   "url": "https://roadtheatre.org/locations/",
+   "quote": "Limited free patron parking available in the garage, access off Riverton Ave.",
+   "kind": "free"
+  }
+ ],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3106,
+  "cache_read_input_tokens": 9000,
+  "output_tokens": 905,
+  "output_tokens_details": {
+   "thinking_tokens": 81
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3106,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 364,
+    "cache_read_input_tokens": 4370,
+    "cache_creation_input_tokens": 700,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 700
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 19107,
+ "listUsd": 0.0360869
+}

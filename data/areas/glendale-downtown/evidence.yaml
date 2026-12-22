@@ -1,0 +1,58 @@
+- id: galleria-official
+  sourceType: official
+  title: Glendale Galleria visit page
+  url: https://www.glendalegalleria.com/en/visit/
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Parking is free; only the Office Tower is paid.
+- id: glendale-city-official
+  sourceType: official
+  title: City of Glendale public parking
+  url: https://www.glendaleca.gov/government/departments/public-works/engineering/parking-services/public-parking
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: 90 minutes free, then $3 an hour, $15 daily maximum.
+- id: americana-parkopedia
+  sourceType: directory
+  title: Parkopedia
+  url: https://en.parkopedia.com/parking/garage/the_americana_at_brand/91210/glendale/
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: $5 for 1 hour, $13 for 2.
+  undated: true
+- id: americana-review-14
+  sourceType: forum
+  title: Tripadvisor review
+  url: https://www.tripadvisor.com/ShowUserReviews-g32431-d1143575-r1068594931-The_Americana_At_Brand-Glendale_California.html
+  observedOn: '2026-07-15'
+  checkedOn: '2026-12-21'
+  supports: false
+  summary: Paid $14 for just over 2 hours.
+- id: americana-review-14-claim
+  sourceType: forum
+  title: Tripadvisor review
+  url: https://www.tripadvisor.com/ShowUserReviews-g32431-d1143575-r1068594931-The_Americana_At_Brand-Glendale_California.html
+  observedOn: '2026-07-15'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Paid $14 for just over 2 hours.
+- id: americana-void-yelp
+  sourceType: forum
+  title: Yelp reviews of the parking operator
+  url: https://m.yelp.com/biz/laz-parking-glendale-2
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Restaurant validation covers 2 hours and is void past that.
+  undated: true
+- id: americana-void-review
+  sourceType: forum
+  title: Tripadvisor review
+  url: https://www.tripadvisor.com/ShowUserReviews-g32431-d1143575-r1068594931-The_Americana_At_Brand-Glendale_California.html
+  observedOn: '2026-07-15'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: 2-hour validation is void if exceeded.

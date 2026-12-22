@@ -1,0 +1,55 @@
+{
+ "place": {
+  "id": "n4006092876",
+  "name": "Europa Ceramica USA",
+  "kind": "hardware",
+  "city": "Glendale",
+  "lat": 34.12997,
+  "lng": -118.25761,
+  "website": "http://www.asperix.com"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no page stating parking rules for Europa Ceramica USA. The listed website, asperix.com, now redirects to a domain-sales page on HugeDomains. A search result showed a MapQuest listing for Europa Ceramica at 1264 S Central Ave, Glendale, CA 91204, but the page came back empty when opened, so the address is unconfirmed. Searches on that address turned up only nearby properties and general Glendale parking pages, none tied to this business. This does not show whether parking there is free, paid or available at all.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 5267,
+  "cache_read_input_tokens": 18413,
+  "output_tokens": 724,
+  "output_tokens_details": {
+   "thinking_tokens": 49
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5267,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 215,
+    "cache_read_input_tokens": 5302,
+    "cache_creation_input_tokens": 1611,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1611
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 18876,
+ "listUsd": 0.0650567
+}

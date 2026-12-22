@@ -1,0 +1,72 @@
+rates:
+- id: cc-rate
+  facilityId: cc-garage
+  days: &id001
+  - sun
+  - mon
+  - tue
+  - wed
+  - thu
+  - fri
+  - sat
+  segments:
+  - kind: flat
+    throughMinutes: 60
+    totalCents: 0
+  - kind: flat
+    throughMinutes: 80
+    totalCents: 400
+  - kind: increment
+    everyMinutes: 20
+    addCents: 200
+    throughMinutes: 1440
+  dailyMaxCents: 3200
+  claimKey: cc-self
+  evidenceIds:
+  - cc-yelp-table
+  - cc-timeout-max
+  - cc-threads-19
+- id: cc-rate-19
+  facilityId: cc-garage
+  days: *id001
+  segments:
+  - kind: flat
+    throughMinutes: 60
+    totalCents: 0
+  - kind: flat
+    throughMinutes: 180
+    totalCents: 1900
+  claimKey: cc-self
+  evidenceIds:
+  - cc-threads-19-claim
+validations:
+- id: cc-amc
+  facilityId: cc-garage
+  merchantId: amc-century-city
+  requirement:
+    kind: ticket
+  coveredMinutes: 180
+  coveredTotalCents: 0
+  overstay: void
+  stackable: false
+  howTo: Self-service validation on the theater's second floor.
+  evidenceIds:
+  - cc-amc-yelp
+  - cc-amc-guide
+- id: cc-gelsons
+  facilityId: cc-garage
+  merchantId: gelsons-century-city
+  requirement:
+    kind: purchase
+    minSpendCents: 1000
+  coveredMinutes: 180
+  coveredTotalCents: 0
+  overstay: void
+  stackable: false
+  howTo: Spend $10 or more, then validate at Gelson's.
+  evidenceIds:
+  - cc-gelsons-yelp
+  - cc-gelsons-guide
+  - cc-gelsons-threads
+  - cc-gelsons-17
+limits: []

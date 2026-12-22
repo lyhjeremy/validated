@@ -1,0 +1,11 @@
+id: santa-monica-downtown
+name: Downtown Santa Monica
+city: Santa Monica
+center:
+  lat: 34.0165
+  lng: -118.495
+bounds:
+  south: 34.0085
+  west: -118.505
+  north: 34.0245
+  east: -118.485

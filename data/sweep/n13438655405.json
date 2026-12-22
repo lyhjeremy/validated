@@ -1,0 +1,62 @@
+{
+ "place": {
+  "id": "n13438655405",
+  "name": "The Home Depot",
+  "kind": "hardware",
+  "city": "Alhambra",
+  "lat": 34.08508,
+  "lng": -118.14073,
+  "address": "500 South Marengo Avenue",
+  "website": "https://www.homedepot.com/l/Alhambra/CA/Alhambra/91803/6610"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No page I found states a parking rule for this store. The official Home Depot store page returned HTTP 403, so I couldn't read it. The Dyrt's Alhambra listing only says that Home Depot stores typically allow overnight parking and to check with the manager. That is a general note, not a confirmed rule for this lot, and no second independent page supports it. The searches showed no time limit, rate or validation rule for this address. This does not establish that parking is free or unrestricted, so check posted signs or ask the store.",
+  "sources": [
+   {
+    "url": "https://thedyrt.com/camping/california/the-home-depot-alhambra",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 4334,
+  "cache_read_input_tokens": 7977,
+  "output_tokens": 726,
+  "output_tokens_details": {
+   "thinking_tokens": 56
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4334,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 294,
+    "cache_read_input_tokens": 3967,
+    "cache_creation_input_tokens": 2013,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2013
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 14370,
+ "listUsd": 0.0500181
+}

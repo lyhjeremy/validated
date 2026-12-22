@@ -1,0 +1,62 @@
+{
+ "place": {
+  "id": "n10278999398",
+  "name": "Laugh Factory",
+  "kind": "theatre",
+  "city": "Long Beach",
+  "lat": 33.76391,
+  "lng": -118.19281,
+  "address": "151 South Pine Avenue",
+  "website": "https://www.laughfactory.com/long-beach"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no page I read that states a parking rule for Laugh Factory Long Beach. The official venue page showed no parking details, my two guesses at FAQ and venue-info addresses returned 404, and the one Eventbrite event page I read said nothing about parking. Search summaries mentioned after-show validation (attributed to a Yelp Q&A, which I did not open) and nearby street and paid garage parking (attributed to Eventbrite listings I did not read), so neither is verified. A search summary also described a City of Long Beach memo with Pike garage rates taking effect January 1, 2027. I did not read it, and nothing I found ties that garage to this venue. Ask the club directly about parking and validation.",
+  "sources": [
+   {
+    "url": "https://www.laughfactory.com/long-beach",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 8612,
+  "cache_read_input_tokens": 22818,
+  "output_tokens": 1605,
+  "output_tokens_details": {
+   "thinking_tokens": 444
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8612,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 379,
+    "cache_read_input_tokens": 8242,
+    "cache_creation_input_tokens": 2016,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2016
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 31830,
+ "listUsd": 0.1020879
+}

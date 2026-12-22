@@ -1,0 +1,258 @@
+{
+ "source": "https://data.lacity.org/d/s49e-q6j2",
+ "checkedOn": "2026-12-21",
+ "meters": [
+  {
+   "id": "meter-century-city-10201-santa-monica-blvd",
+   "block": "10201 SANTA MONICA BLVD",
+   "lat": 34.060794,
+   "lng": -118.419642,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10215-santa-monica-blvd",
+   "block": "10215 SANTA MONICA BLVD",
+   "lat": 34.060397,
+   "lng": -118.420188,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 6,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10265-santa-monica-blvd",
+   "block": "10265 SANTA MONICA BLVD",
+   "lat": 34.059832,
+   "lng": -118.421013,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10305-santa-monica-blvd",
+   "block": "10305 SANTA MONICA BLVD",
+   "lat": 34.059325,
+   "lng": -118.42175,
+   "centsPerHour": 150,
+   "limitMinutes": 30,
+   "spaces": 4,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10316-santa-monica-blvd",
+   "block": "10316 SANTA MONICA BLVD",
+   "lat": 34.058494,
+   "lng": -118.422143,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10323-santa-monica-blvd",
+   "block": "10323 SANTA MONICA BLVD",
+   "lat": 34.059111,
+   "lng": -118.422063,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10330-santa-monica-blvd",
+   "block": "10330 SANTA MONICA BLVD",
+   "lat": 34.058292,
+   "lng": -118.422425,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10349-santa-monica-blvd",
+   "block": "10349 SANTA MONICA BLVD",
+   "lat": 34.058682,
+   "lng": -118.42269,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10351-santa-monica-blvd",
+   "block": "10351 SANTA MONICA BLVD",
+   "lat": 34.058281,
+   "lng": -118.423264,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10365-santa-monica-blvd",
+   "block": "10365 SANTA MONICA BLVD",
+   "lat": 34.057978,
+   "lng": -118.422862,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 6,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10400-santa-monica-blvd",
+   "block": "10400 SANTA MONICA BLVD",
+   "lat": 34.057685,
+   "lng": -118.423296,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10410-santa-monica-blvd",
+   "block": "10410 SANTA MONICA BLVD",
+   "lat": 34.056943,
+   "lng": -118.424354,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10423-santa-monica-blvd",
+   "block": "10423 SANTA MONICA BLVD",
+   "lat": 34.057112,
+   "lng": -118.42498,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-10448-santa-monica-blvd",
+   "block": "10448 SANTA MONICA BLVD",
+   "lat": 34.056518,
+   "lng": -118.425156,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 1,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-1600-pandora-ave",
+   "block": "1600 PANDORA AVE",
+   "lat": 34.057117,
+   "lng": -118.42536,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 1,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-1700-ensley-ave",
+   "block": "1700 ENSLEY AVE",
+   "lat": 34.060399,
+   "lng": -118.42072,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-1700-warnall-ave",
+   "block": "1700 WARNALL AVE",
+   "lat": 34.059788,
+   "lng": -118.421553,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-1701-comstock-ave",
+   "block": "1701 COMSTOCK AVE",
+   "lat": 34.058647,
+   "lng": -118.423179,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-1701-ensley-ave",
+   "block": "1701 ENSLEY AVE",
+   "lat": 34.060288,
+   "lng": -118.420797,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-1701-warnall-ave",
+   "block": "1701 WARNALL AVE",
+   "lat": 34.059713,
+   "lng": -118.42165,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "westfield-century-city"
+   ]
+  },
+  {
+   "id": "meter-century-city-1800-fox-hills-dr",
+   "block": "1800 FOX HILLS DR",
+   "lat": 34.05855,
+   "lng": -118.421579,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "westfield-century-city"
+   ]
+  }
+ ]
+}

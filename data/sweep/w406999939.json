@@ -1,0 +1,55 @@
+{
+ "place": {
+  "id": "w406999939",
+  "name": "Quail Lake",
+  "kind": "public_parking",
+  "city": "Unincorporated",
+  "lat": 34.77244,
+  "lng": -118.75964,
+  "website": "https://www.water.ca.gov/recreation/locations/quail/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no readable page that states a parking fee, hours or time limit for Quail Lake. The official California DWR recreation page and its Southern facilities page both returned HTTP 403. A DWR fishing guide hosted on calsport.org came through as an unreadable PDF. The Islands article I read (dated 2026-07-19) mentions a parking lot but gives no parking cost or rules. Search summaries mentioned a small lot on the western end along Highway 138 and no entrance fee, but I did not verify either on a page, and an entrance fee is not the same as a parking rule. This does not show that parking is free.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 4962,
+  "cache_read_input_tokens": 19699,
+  "output_tokens": 1124,
+  "output_tokens_details": {
+   "thinking_tokens": 156
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4962,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 247,
+    "cache_read_input_tokens": 6148,
+    "cache_creation_input_tokens": 460,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 460
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 27488,
+ "listUsd": 0.0654269
+}

@@ -1,0 +1,14 @@
+- id: figat7th-garage
+  areaId: downtown-la
+  name: 945 W 8th St garage, levels L1 to L3
+  kind: garage
+  access: public
+  serves:
+  - figat7th
+  entrances:
+  - name: 8th Street
+    lat: 34.0494
+    lng: -118.2626
+    address: 945 W 8th St
+  walkMinutes:
+    figat7th: 3

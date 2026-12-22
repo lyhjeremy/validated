@@ -1,0 +1,50 @@
+rates:
+- id: smo-weekday
+  facilityId: smo-structures
+  days:
+  - mon
+  - tue
+  - wed
+  - thu
+  - fri
+  segments:
+  - kind: flat
+    throughMinutes: 90
+    totalCents: 100
+  - kind: flat
+    throughMinutes: 180
+    totalCents: 300
+  - kind: flat
+    throughMinutes: 300
+    totalCents: 1000
+  - kind: flat
+    throughMinutes: 1440
+    totalCents: 2000
+  dailyMaxCents: 2000
+  evidenceIds:
+  - smo-table
+  - smo-press
+  - smo-guide
+- id: smo-weekend
+  facilityId: smo-structures
+  days:
+  - sat
+  - sun
+  segments:
+  - kind: flat
+    throughMinutes: 90
+    totalCents: 100
+  - kind: flat
+    throughMinutes: 180
+    totalCents: 400
+  - kind: flat
+    throughMinutes: 300
+    totalCents: 1200
+  - kind: flat
+    throughMinutes: 1440
+    totalCents: 2200
+  dailyMaxCents: 2200
+  evidenceIds:
+  - smo-table-weekend
+validations: []
+limits: []

@@ -1,0 +1,73 @@
+{
+ "place": {
+  "id": "w107761777",
+  "name": "Dignity Health Tennis Center",
+  "kind": "stadium",
+  "city": "Carson",
+  "lat": 33.86252,
+  "lng": -118.2611,
+  "website": "https://www.dignityhealthsportspark.com/about/venues/tennis-stadium"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no published parking price, validation, free-parking rule or time limit that applies to the tennis stadium in general. The official parking page gives $30 general admission parking, but only for 2026 LA Galaxy matches, so I did not apply it to tennis stadium events. It also says overnight parking is not allowed, but gives no maximum stay in minutes. A search summary mentioned free parking for a Cal State Dominguez Hills graduation at the tennis stadium; I did not open that page, and it concerns a single event. Check the specific event's ticket page or call the venue's parking line, listed in search results as (310) 630-2060.",
+  "sources": [
+   {
+    "url": "https://www.dignityhealthsportspark.com/plan-your-visit/directions-parking",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.dignityhealthsportspark.com/general-parking-information",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.dignityhealthsportspark.com/about/venues/tennis-stadium",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "accepted": [],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 7258,
+  "cache_read_input_tokens": 26420,
+  "output_tokens": 1403,
+  "output_tokens_details": {
+   "thinking_tokens": 236
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7258,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 422,
+    "cache_read_input_tokens": 8546,
+    "cache_creation_input_tokens": 676,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 676
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 34389,
+ "listUsd": 0.08520610000000002
+}

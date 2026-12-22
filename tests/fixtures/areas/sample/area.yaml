@@ -1,0 +1,5 @@
+id: sample
+name: Sample
+city: Los Angeles
+center: { lat: 34.05, lng: -118.4 }
+bounds: { south: 34.0, west: -118.5, north: 34.1, east: -118.3 }

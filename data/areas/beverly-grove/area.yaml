@@ -1,0 +1,11 @@
+id: beverly-grove
+name: Beverly Grove
+city: Los Angeles
+center:
+  lat: 34.0752
+  lng: -118.3773
+bounds:
+  south: 34.0672
+  west: -118.3873
+  north: 34.0832
+  east: -118.3673

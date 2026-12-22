@@ -1,0 +1,117 @@
+{
+ "place": {
+  "id": "n10733382205",
+  "name": "VSP Parking",
+  "kind": "public_parking",
+  "city": "Burbank",
+  "lat": 34.19626,
+  "lng": -118.34855,
+  "website": "https://vspparking.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "VSP Parking's official site lists paid rates for rooftop, surface and covered parking. The rates page shows no effective date. The discounts page says no coupons are currently available. The pages read state no free parking or validation.",
+  "sources": [
+   {
+    "url": "https://vspparking.com/rates/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://vspparking.com/discounts/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Outside rooftop parking costs $27 per 24 hours.",
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "$27 per 24 Hours"
+   },
+   {
+    "summary": "Outside surface parking costs $28 per 24 hours.",
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "$28 per 24 Hours"
+   },
+   {
+    "summary": "Covered parking costs $35 per 24 hours.",
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "$35 per 24 Hours"
+   },
+   {
+    "summary": "Partial days on the rooftop cost $7 up to 1 hour, $14 up to 2 hours and $21 up to 3 hours.",
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "$7 up to 1 Hour, $14 up to 2 Hours, $21 up to 3 Hours"
+   },
+   {
+    "summary": "Partial days on the surface lot cost $8 up to 1 hour, $16 up to 2 hours and $24 up to 3 hours.",
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "$8 up to 1 Hour, $16 up to 2 Hours, $24 up to 3 Hours"
+   },
+   {
+    "summary": "Partial days in covered parking cost $9 up to 1 hour, $18 up to 2 hours and $27 up to 3 hours.",
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "$9 up to 1 Hour, $18 up to 2 Hours, $27 up to 3 Hours"
+   },
+   {
+    "summary": "Charges start at entry, and each additional day's charge starts at the same time of day.",
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "Parking charges begin at time of entry, and additional day's charges start at that same time each day."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "missing"
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3521,
+  "cache_read_input_tokens": 8390,
+  "output_tokens": 1265,
+  "output_tokens_details": {
+   "thinking_tokens": 65
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3521,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 850,
+    "cache_read_input_tokens": 4421,
+    "cache_creation_input_tokens": 746,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 746
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 64415,
+ "listUsd": 0.041684399999999996
+}

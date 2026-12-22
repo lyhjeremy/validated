@@ -1,0 +1,14 @@
+- id: fashion-square-garage
+  areaId: sherman-oaks
+  name: Fashion Square self-parking
+  kind: garage
+  access: public
+  serves:
+  - fashion-square
+  entrances:
+  - name: Riverside Dr
+    lat: 34.157
+    lng: -118.4345
+    address: 14006 Riverside Dr
+  walkMinutes:
+    fashion-square: 3

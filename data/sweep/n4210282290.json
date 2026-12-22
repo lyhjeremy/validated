@@ -1,0 +1,71 @@
+{
+ "place": {
+  "id": "n4210282290",
+  "name": "Citadel Outlets",
+  "kind": "attraction",
+  "city": "Commerce",
+  "lat": 34.00755,
+  "lng": -118.15267,
+  "address": "100 Citadel Drive",
+  "website": "https://citadeloutlets.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The official Citadel Outlets transportation page says parking in its two structures is free. It shows no date and states no time limit or validation requirement. A search summary of the outlet's landing pages showed conflicting valet prices ($8 and $10); I did not open those pages, so valet is left out.",
+  "sources": [
+   {
+    "url": "https://www.citadeloutlets.com/transportation",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Parking is free in the center's two parking structures.",
+    "kind": "free",
+    "url": "https://www.citadeloutlets.com/transportation",
+    "quote": "Enjoy FREE PARKING in our two state of the art parking structures."
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4036,
+  "cache_read_input_tokens": 13089,
+  "output_tokens": 886,
+  "output_tokens_details": {
+   "thinking_tokens": 73
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4036,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 302,
+    "cache_read_input_tokens": 5169,
+    "cache_creation_input_tokens": 513,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 513
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 25551,
+ "listUsd": 0.051298199999999995
+}

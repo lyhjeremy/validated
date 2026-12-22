@@ -1,0 +1,71 @@
+{
+ "place": {
+  "id": "n10608763278",
+  "name": "Fanatic Salon Theater",
+  "kind": "theatre",
+  "city": "Culver City",
+  "lat": 34.01101,
+  "lng": -118.41959,
+  "address": "3815 Sawtelle Boulevard",
+  "website": "https://fanaticsalon.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The venue's own event page for its September 26, 2026 Saturday Night Comedy Club advertises free parking. This is an event listing, not a general parking policy, so it may not apply to every show. The page doesn't say where the free parking is or whether spaces are limited. The home and contact pages gave no parking information.",
+  "sources": [
+   {
+    "url": "https://fanaticsalon.com/event/saturday-night-comedy-club-092626/",
+    "sourceType": "official",
+    "date": "2026-09-26"
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Free parking was advertised for the September 26, 2026 Saturday Night Comedy Club show. The location and number of spaces are not stated.",
+    "kind": "free",
+    "url": "https://fanaticsalon.com/event/saturday-night-comedy-club-092626/",
+    "quote": "Free parking, free wine and snacks, Party on the patio!"
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4633,
+  "cache_read_input_tokens": 14136,
+  "output_tokens": 1038,
+  "output_tokens_details": {
+   "thinking_tokens": 75
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4633,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 360,
+    "cache_read_input_tokens": 6096,
+    "cache_creation_input_tokens": 183,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 183
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 29576,
+ "listUsd": 0.0554569
+}

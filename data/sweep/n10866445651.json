@@ -1,0 +1,62 @@
+{
+ "place": {
+  "id": "n10866445651",
+  "name": "Kindred Hospital - Los Angeles",
+  "kind": "hospital",
+  "city": "Unincorporated",
+  "lat": 33.99013,
+  "lng": -118.37845,
+  "address": "5525 West Slauson Avenue",
+  "website": "https://www.kindredhospitals.com/locations/ltac/kindred-hospital-los-angeles"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No page I read states whether visitor parking is free or paid, or gives a rate, validation or time limit. Kindred's Los Angeles visitor info page (https://kindredhospitals.com/locations/california/los-angeles/visitor-info) says \"Parking is available in front of the hospital.\" That gives a location only, not a parking rule, and the text I retrieved does not show the hospital's street address. A search summary also mentioned designated visitor and accessible spaces, but I did not verify that on a page. Confirm cost and limits with the hospital by phone before visiting.",
+  "sources": [
+   {
+    "url": "https://kindredhospitals.com/locations/california/los-angeles/visitor-info",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 3830,
+  "cache_read_input_tokens": 13440,
+  "output_tokens": 1224,
+  "output_tokens_details": {
+   "thinking_tokens": 364
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3830,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 587,
+    "cache_read_input_tokens": 5020,
+    "cache_creation_input_tokens": 456,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 456
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 27818,
+ "listUsd": 0.0446707
+}

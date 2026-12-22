@@ -1,0 +1,90 @@
+{
+ "place": {
+  "id": "n12054096583",
+  "name": "Vidiots",
+  "kind": "cinema",
+  "city": "Los Angeles",
+  "lat": 34.13489,
+  "lng": -118.21509,
+  "address": "4884 Eagle Rock Boulevard",
+  "website": "https://vidiotsfoundation.org/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "Vidiots' official parking FAQ points visitors to street parking and a public lot on Caspar Ave, and warns against parking in nearby businesses' lots. The pages I read give no price or time limit for the lot or the streets, so neither should be assumed free. The pages show no publication date, only a 2026 copyright notice.",
+  "sources": [
+   {
+    "url": "https://vidiotsfoundation.org/faq/parking/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://vidiotsfoundation.org/about-us/parking",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Street parking is available around Vidiots, and there is a 29-car public lot at 5065 Caspar Ave, about a 6-minute walk away. No price is stated.",
+    "kind": "limit",
+    "url": "https://vidiotsfoundation.org/about-us/parking",
+    "quote": "There is ample street parking in Eagle Rock all around Vidiots,"
+   },
+   {
+    "summary": "Do not park in nearby businesses' lots, as they may tow.",
+    "kind": "limit",
+    "url": "https://vidiotsfoundation.org/about-us/parking",
+    "quote": "Please also DO NOT park in the lots of nearby businesses, they may tow, and will be doing so legally."
+   },
+   {
+    "summary": "On residential streets, do not block driveways, as some neighbors will tow.",
+    "kind": "limit",
+    "url": "https://vidiotsfoundation.org/about-us/parking",
+    "quote": "When parking on residential streets, please be absolutely sure to check your parking to avoid blocking driveways"
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3431,
+  "cache_read_input_tokens": 8113,
+  "output_tokens": 978,
+  "output_tokens_details": {
+   "thinking_tokens": 38
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3431,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 563,
+    "cache_read_input_tokens": 4118,
+    "cache_creation_input_tokens": 959,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 959
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 33237,
+ "listUsd": 0.038775000000000004
+}

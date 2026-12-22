@@ -1,0 +1,110 @@
+{
+ "place": {
+  "id": "n11688692280",
+  "name": "Frederick R. Weisman Museum of Art",
+  "kind": "museum",
+  "city": "Unincorporated Santa Monica Mountains",
+  "lat": 34.03928,
+  "lng": -118.70796,
+  "website": "https://arts.pepperdine.edu/museum/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "Pepperdine's official arts pages give daytime/weekday parking steps for the museum and say accessible parking in the main lot is free. They state no general daytime price, so don't assume regular parking is free. The directions page also lists a $7 cash fee and free shuttle parking, but only for evening/weekend Smothers Theatre events, so those are not applied to museum visits. No separate weekend daytime rule for the museum was found.",
+  "sources": [
+   {
+    "url": "https://arts.pepperdine.edu/visit/directions.htm",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://arts.pepperdine.edu/museum/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Accessible parking is free in the main lot.",
+    "kind": "free",
+    "url": "https://arts.pepperdine.edu/museum/",
+    "quote": "Accessible parking is available for free in our main lot."
+   },
+   {
+    "summary": "Daytime/weekday visitors should stop at the guard booth for a visitor parking pass and coin token.",
+    "kind": "limit",
+    "url": "https://arts.pepperdine.edu/visit/directions.htm",
+    "quote": "Upon arriving to campus, please stop at the guard booth to request a visitor parking pass and a coin token."
+   },
+   {
+    "summary": "On weekdays, use the coin token to enter the visitor lot in Seaver Main Lot. The museum is next to Smothers Theatre.",
+    "kind": "limit",
+    "url": "https://arts.pepperdine.edu/visit/directions.htm",
+    "quote": "Turn left at the parking booth; use the coin token to access the visitor's lot in Seaver Main Lot."
+   },
+   {
+    "summary": "Daytime/weekday parking near the arts center is very limited when Seaver College classes are in session.",
+    "kind": "limit",
+    "url": "https://arts.pepperdine.edu/visit/directions.htm",
+    "quote": "Please note that daytime/weekday parking close to the Lisa Smith Wengler Center for the Arts is very limited"
+   },
+   {
+    "summary": "If Seaver Main Lot has no visitor spots, overflow options include Banowsky Blvd or Seaver Drive, and other campus lots listed on the page. Some of the farther lots require the shuttle.",
+    "kind": "limit",
+    "url": "https://arts.pepperdine.edu/visit/directions.htm",
+    "quote": "In the event that there are no visitor spots available in Seaver Main Lot, visitors may also park in the following areas:"
+   },
+   {
+    "summary": "Groups attending daytime/weekday events should give at least one week's notice so parking can be reserved.",
+    "kind": "limit",
+    "url": "https://arts.pepperdine.edu/visit/directions.htm",
+    "quote": "Please provide us with least one (1) week's advance notice so parking space reservations can be made."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 4043,
+  "cache_read_input_tokens": 8058,
+  "output_tokens": 1393,
+  "output_tokens_details": {
+   "thinking_tokens": 150
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4043,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1067,
+    "cache_read_input_tokens": 4060,
+    "cache_creation_input_tokens": 1629,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1629
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 4,
+ "ms": 58228,
+ "listUsd": 0.0464428
+}

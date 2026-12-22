@@ -1,0 +1,90 @@
+{
+ "place": {
+  "id": "w1223387931",
+  "name": "Santa Anita Park",
+  "kind": "stadium",
+  "city": "Arcadia",
+  "lat": 34.13895,
+  "lng": -118.04548,
+  "address": "285 West Huntington Drive",
+  "website": "https://www.santaanita.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "Santa Anita's official pages publish parking terms. The Opening Day prices apply to December 26, 2026 and may not apply on other days. The general visit page is undated. It also says \"Parking and admission are free\", but the text I retrieved didn't make clear what that covers, so I did not treat it as a venue-wide rule. Special events and third-party events may charge differently.",
+  "sources": [
+   {
+    "url": "https://www.santaanita.com/discover",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.santaanita.com/event/entertainment/opening-day/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Free parking is available through Gate 8, the patron entrance off Baldwin Avenue.",
+    "kind": "free",
+    "url": "https://www.santaanita.com/discover",
+    "quote": "Free parking is available through Gate 8 off Baldwin Avenue."
+   },
+   {
+    "summary": "On Opening Day (Saturday, December 26, 2026), free parking is at Gate 3, off Huntington Drive.",
+    "kind": "free",
+    "url": "https://www.santaanita.com/event/entertainment/opening-day/",
+    "quote": "FREE Parking: Gate 3 (off Huntington Drive)"
+   },
+   {
+    "summary": "On Opening Day (December 26, 2026), preferred parking is $20 and valet is $40.",
+    "kind": "rate",
+    "url": "https://www.santaanita.com/event/entertainment/opening-day/",
+    "quote": "Preferred Parking: $20 | Valet Parking: $40"
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 5079,
+  "cache_read_input_tokens": 14246,
+  "output_tokens": 1295,
+  "output_tokens_details": {
+   "thinking_tokens": 112
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5079,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 631,
+    "cache_read_input_tokens": 6154,
+    "cache_creation_input_tokens": 571,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 571
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 41800,
+ "listUsd": 0.06466780000000001
+}

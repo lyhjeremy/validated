@@ -1,0 +1,222 @@
+{
+ "source": "https://data.lacity.org/d/s49e-q6j2",
+ "checkedOn": "2026-12-21",
+ "meters": [
+  {
+   "id": "meter-hollywood-1400-highland-ave",
+   "block": "1400 HIGHLAND AVE",
+   "lat": 34.097304,
+   "lng": -118.338531,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-1401-highland-ave",
+   "block": "1401 HIGHLAND AVE",
+   "lat": 34.097331,
+   "lng": -118.338775,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-1401-mansfield-ave",
+   "block": "1401 MANSFIELD AVE",
+   "lat": 34.097505,
+   "lng": -118.34055,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 7,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-1401-sycamore-ave",
+   "block": "1401 SYCAMORE AVE",
+   "lat": 34.097605,
+   "lng": -118.34255,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-1500-highland-ave",
+   "block": "1500 HIGHLAND AVE",
+   "lat": 34.099047,
+   "lng": -118.338551,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 11,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-1500-las-palmas-ave",
+   "block": "1500 LAS PALMAS AVE",
+   "lat": 34.099001,
+   "lng": -118.336254,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 13,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-1501-la-brea-ave",
+   "block": "1501 LA BREA AVE",
+   "lat": 34.099156,
+   "lng": -118.344589,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 6,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-1501-las-palmas-ave",
+   "block": "1501 LAS PALMAS AVE",
+   "lat": 34.098374,
+   "lng": -118.336378,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-1700-mccadden-pl",
+   "block": "1700 MCCADDEN PL",
+   "lat": 34.101826,
+   "lng": -118.337362,
+   "centsPerHour": 200,
+   "limitMinutes": 15,
+   "spaces": 3,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-6700-sunset-blvd",
+   "block": "6700 SUNSET BLVD",
+   "lat": 34.097876,
+   "lng": -118.337373,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 6,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-6701-hollywood-blvd",
+   "block": "6701 HOLLYWOOD BLVD",
+   "lat": 34.101661,
+   "lng": -118.336569,
+   "centsPerHour": 200,
+   "limitMinutes": 15,
+   "spaces": 2,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-6701-sunset-blvd",
+   "block": "6701 SUNSET BLVD",
+   "lat": 34.09808,
+   "lng": -118.337063,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 7,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-6800-sunset-blvd",
+   "block": "6800 SUNSET BLVD",
+   "lat": 34.097873,
+   "lng": -118.339989,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-6900-sunset-blvd",
+   "block": "6900 SUNSET BLVD",
+   "lat": 34.097871,
+   "lng": -118.340975,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-7000-sunset-blvd",
+   "block": "7000 SUNSET BLVD",
+   "lat": 34.097869,
+   "lng": -118.342197,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-7001-sunset-blvd",
+   "block": "7001 SUNSET BLVD",
+   "lat": 34.098071,
+   "lng": -118.342717,
+   "centsPerHour": 100,
+   "limitMinutes": 120,
+   "spaces": 13,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-7083-hollywood-blvd",
+   "block": "7083 HOLLYWOOD BLVD",
+   "lat": 34.101626,
+   "lng": -118.344018,
+   "centsPerHour": 50,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  },
+  {
+   "id": "meter-hollywood-7100-hawthorn-ave",
+   "block": "7100 HAWTHORN AVE",
+   "lat": 34.099734,
+   "lng": -118.345074,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 1,
+   "serves": [
+    "ovation-hollywood"
+   ]
+  }
+ ]
+}

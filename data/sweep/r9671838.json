@@ -1,0 +1,89 @@
+{
+ "place": {
+  "id": "r9671838",
+  "name": "Manhattan Village Mall",
+  "kind": "mall",
+  "city": "Manhattan Beach",
+  "lat": 33.89952,
+  "lng": -118.39411,
+  "website": "https://www.shopmanhattanvillage.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The mall's official amenities page says self-parking is free in its garages. No time limit or validation rule appeared on the official pages read. The two official pages give different South Garage valet prices ($20 and $15), so confirm the valet rate with the center.",
+  "sources": [
+   {
+    "url": "https://www.shopmanhattanvillage.com/amenities/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.shopmanhattanvillage.com/stores/everpark-valet/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Self-parking is free in the mall's three multi-level garages.",
+    "kind": "free",
+    "url": "https://www.shopmanhattanvillage.com/amenities/",
+    "quote": "There is no charge to use self-parking."
+   },
+   {
+    "summary": "South Garage valet is listed at $20 during select Friday and Saturday afternoon and evening hours. This conflicts with the $15 on the valet page.",
+    "kind": "rate",
+    "url": "https://www.shopmanhattanvillage.com/amenities/",
+    "quote": "Valet parking is available at the South Garage for $20 select afternoon/evening hours Friday and Saturday."
+   },
+   {
+    "summary": "The valet page lists South Garage valet on Friday and Saturday, 5–10 pm, at $15 per vehicle. This conflicts with the $20 on the amenities page.",
+    "kind": "rate",
+    "url": "https://www.shopmanhattanvillage.com/stores/everpark-valet/",
+    "quote": "Located in the South Garage, Friday & Saturday 5 pm – 10 pm. $15 per vehicle."
+   }
+  ]
+ },
+ "checks": [
+  "missing",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 5667,
+  "cache_read_input_tokens": 14937,
+  "output_tokens": 1578,
+  "output_tokens_details": {
+   "thinking_tokens": 220
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5667,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 661,
+    "cache_read_input_tokens": 6462,
+    "cache_creation_input_tokens": 851,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 851
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 40503,
+ "listUsd": 0.06669420000000001
+}

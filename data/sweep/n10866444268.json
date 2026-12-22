@@ -1,0 +1,55 @@
+{
+ "place": {
+  "id": "n10866444268",
+  "name": "Bellflower Behavioral Health Hospital",
+  "kind": "hospital",
+  "city": "Bellflower",
+  "lat": 33.87431,
+  "lng": -118.12973,
+  "website": "https://www.lach-bellflower.com"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "None of the pages I read on the official site (home, Visitors, Contact Us and Visiting Guidelines) mentions visitor parking, its cost, validation or time limits. Two web searches also showed no parking information for the hospital at 9542 Artesia Blvd. The hospital's phone number is (562) 273-1800 if you want to ask directly.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4733,
+  "cache_read_input_tokens": 12820,
+  "output_tokens": 824,
+  "output_tokens_details": {
+   "thinking_tokens": 38
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4733,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 162,
+    "cache_read_input_tokens": 4714,
+    "cache_creation_input_tokens": 1665,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1665
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 16976,
+ "listUsd": 0.053399399999999986
+}

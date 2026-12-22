@@ -1,0 +1,85 @@
+{
+ "place": {
+  "id": "n10866240304",
+  "name": "Aurora Charter Oak",
+  "kind": "hospital",
+  "city": "Covina",
+  "lat": 34.1,
+  "lng": -117.86643,
+  "address": "1161 East Covina Boulevard",
+  "website": "https://www.charteroakhospital.com"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The hospital's official Map & Parking page says where visitors and people arriving for treatment should park. The text I read from it states no fee, rate, validation or time limit, and does not say parking is free.",
+  "sources": [
+   {
+    "url": "https://www.charteroakhospital.com/resources/map-parking/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Visitors seeing a patient or staff member are asked to park in the main lot or on Covina Blvd.",
+    "kind": "limit",
+    "url": "https://www.charteroakhospital.com/resources/map-parking/",
+    "quote": "When visiting Charter Oak to see a patient or staff member, please park in our main lot or on Covina Blvd."
+   },
+   {
+    "summary": "Do not use stalls marked for Medical Staff or Doctor parking.",
+    "kind": "limit",
+    "url": "https://www.charteroakhospital.com/resources/map-parking/",
+    "quote": "Please park in any stall available that is not marked as Medical Staff or Doctor parking."
+   },
+   {
+    "summary": "People driving themselves in for treatment should park in the main lot and walk to the assessment center.",
+    "kind": "limit",
+    "url": "https://www.charteroakhospital.com/resources/map-parking/",
+    "quote": "For patients driving themselves, please park your car in the main lot and walk to the assessment center."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4252,
+  "cache_read_input_tokens": 13834,
+  "output_tokens": 1072,
+  "output_tokens_details": {
+   "thinking_tokens": 86
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4252,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 488,
+    "cache_read_input_tokens": 5256,
+    "cache_creation_input_tokens": 642,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 642
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 37838,
+ "listUsd": 0.0460729
+}

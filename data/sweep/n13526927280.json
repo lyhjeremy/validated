@@ -1,0 +1,71 @@
+{
+ "place": {
+  "id": "n13526927280",
+  "name": "Rodeo 72",
+  "kind": "marketplace",
+  "city": "Whittier",
+  "lat": 33.97689,
+  "lng": -118.0494,
+  "address": "7012 Walnut Grove Drive",
+  "website": "https://www.rodeopublicmarket.com/rodeo-72"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The official Rodeo 72 page says self-parking in the lot is available 7 days a week and reserves seven stalls for short-term use. The parking text I read does not say whether the lot is free or paid, and mentions no rate, validation or time limit in minutes.",
+  "sources": [
+   {
+    "url": "https://www.rodeopublicmarket.com/rodeo-72",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Seven marked stalls next to the marketplace are reserved for short-term use: rideshare pickup and drop-off, food delivery drivers, and takeout or to-go orders. No maximum number of minutes is stated.",
+    "kind": "limit",
+    "url": "https://www.rodeopublicmarket.com/rodeo-72",
+    "quote": "Seven clearly marked parking stalls are reserved for short-term use, located directly adjacent to the marketplace as shown on the map."
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3299,
+  "cache_read_input_tokens": 8333,
+  "output_tokens": 881,
+  "output_tokens_details": {
+   "thinking_tokens": 225
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3299,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 436,
+    "cache_read_input_tokens": 4331,
+    "cache_creation_input_tokens": 614,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 614
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 4,
+ "ms": 23657,
+ "listUsd": 0.037121600000000005
+}

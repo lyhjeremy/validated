@@ -1,0 +1,89 @@
+{
+ "place": {
+  "id": "w27275328",
+  "name": "City Place B",
+  "kind": "public_parking",
+  "city": "Long Beach",
+  "lat": 33.77236,
+  "lng": -118.19168,
+  "address": "50 East 5th Street",
+  "website": "https://www.parklb.com/parking-lotsgarages/downtown-parking/city-place-b-50-e-5th-st/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The official ParkLB page states that from October 1, 2026 the first 90 minutes are free, then $2.00 every 30 minutes up to a $12.00 daily maximum. The rule follows that sentence. The same page's hourly table conflicts with it: the table charges $2.00 up to 2 hours 30 minutes and reaches $12.00 at 5 hours, while the sentence implies $4.00 at 2 hours 30 minutes and $12.00 at 4 hours 30 minutes. The table may therefore mean a lower charge than this rule for some stays. The page also lists day, night and 24-hour passes under a monthly rate heading; these are not included. No current merchant validation terms were found.",
+  "sources": [
+   {
+    "url": "https://www.parklb.com/parking-lotsgarages/downtown-parking/city-place-b-50-e-5th-st/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "rate",
+    "url": "https://www.parklb.com/parking-lotsgarages/downtown-parking/city-place-b-50-e-5th-st/",
+    "quote": "After 90 minutes, parking remains $2.00 every 30 minutes, with a $12.00 daily maximum.",
+    "lot": "City Place B",
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 90,
+      "totalCents": 0
+     },
+     {
+      "kind": "increment",
+      "everyMinutes": 30,
+      "addCents": 200,
+      "throughMinutes": 1440
+     }
+    ],
+    "dailyMaxCents": 1200
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "accepted": [],
+ "dropped": [
+  "not in quote: totalCents"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 5750,
+  "cache_read_input_tokens": 22440,
+  "output_tokens": 2588,
+  "output_tokens_details": {
+   "thinking_tokens": 1321
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5750,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 887,
+    "cache_read_input_tokens": 6670,
+    "cache_creation_input_tokens": 1044,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1044
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 41048,
+ "listUsd": 0.07323969999999999
+}

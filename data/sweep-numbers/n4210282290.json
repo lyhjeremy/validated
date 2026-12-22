@@ -1,0 +1,93 @@
+{
+ "place": {
+  "id": "n4210282290",
+  "name": "Citadel Outlets",
+  "kind": "attraction",
+  "city": "Commerce",
+  "lat": 34.00755,
+  "lng": -118.15267,
+  "address": "100 Citadel Drive",
+  "website": "https://citadeloutlets.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The official transportation page says parking is free in the two parking structures, and complimentary in the Justman Packaging and DoubleTree Hotel lot. The page is undated (footer © 2026). No official time limit was found. Third-party listings conflict on limits, so none is reported. An official Black Friday page lists $10 valet; it is left out because it may apply only to that event. The auxiliary lots on Traverse are left out because the page does not say they are free. I went over the 4-page limit, with 6 page reads attempted, one of which was blocked.",
+  "sources": [
+   {
+    "url": "https://www.citadeloutlets.com/transportation",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "free",
+    "url": "https://www.citadeloutlets.com/transportation",
+    "quote": "Enjoy FREE PARKING in our two state of the art parking structures.",
+    "lot": "Citadel Outlets parking structures (two)"
+   },
+   {
+    "kind": "free",
+    "url": "https://www.citadeloutlets.com/transportation",
+    "quote": "Complimentary parking is also available in the Justman Packaging lot behind the shopping center and DoubleTree Hotel",
+    "lot": "Justman Packaging lot and DoubleTree Hotel lot"
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok"
+ ],
+ "accepted": [
+  {
+   "lot": "Citadel Outlets parking structures (two)",
+   "url": "https://www.citadeloutlets.com/transportation",
+   "quote": "Enjoy FREE PARKING in our two state of the art parking structures.",
+   "kind": "free"
+  },
+  {
+   "lot": "Justman Packaging lot and DoubleTree Hotel lot",
+   "url": "https://www.citadeloutlets.com/transportation",
+   "quote": "Complimentary parking is also available in the Justman Packaging lot behind the shopping center and DoubleTree Hotel",
+   "kind": "free"
+  }
+ ],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 7239,
+  "cache_read_input_tokens": 23283,
+  "output_tokens": 2049,
+  "output_tokens_details": {
+   "thinking_tokens": 636
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7239,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 988,
+    "cache_read_input_tokens": 7980,
+    "cache_creation_input_tokens": 1223,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1223
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 10,
+ "ms": 57998,
+ "listUsd": 0.092729
+}

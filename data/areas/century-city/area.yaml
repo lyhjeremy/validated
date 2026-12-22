@@ -1,0 +1,11 @@
+id: century-city
+name: Century City
+city: Los Angeles
+center:
+  lat: 34.0586
+  lng: -118.419
+bounds:
+  south: 34.0506
+  west: -118.429
+  north: 34.0666
+  east: -118.409

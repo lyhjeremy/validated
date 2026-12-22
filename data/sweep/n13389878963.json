@@ -1,0 +1,77 @@
+{
+ "place": {
+  "id": "n13389878963",
+  "name": "LAX Valet Service",
+  "kind": "public_parking",
+  "city": "Los Angeles",
+  "lat": 33.95514,
+  "lng": -118.39669,
+  "address": "8929 Sepulveda Boulevard",
+  "website": "https://laxvaletservice.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "The official home and services-rates pages (https://laxvaletservice.com/ and /services-rates) returned no rates, fees or limits in the text I could read. The Airport Parking Reservations listing for 8929 S. Sepulveda Blvd. shows no price, only unfilled placeholders. It does say the lot does not allow in/out privileges and has no airport shuttle, but it is a single directory page with no official or independent confirmation. The Way.com page showed no price or limit. No rate or free-parking offer could be verified, so check with the operator before booking.",
+  "sources": [
+   {
+    "url": "https://laxvaletservice.com/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://laxvaletservice.com/services-rates",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://airportparkingreservations.com/lot_lax_valet_service_lax",
+    "sourceType": "directory",
+    "date": null
+   },
+   {
+    "url": "https://www.way.com/parking/airport/lax/lot/6438849/lax-valet-service",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 3517,
+  "cache_read_input_tokens": 12685,
+  "output_tokens": 1102,
+  "output_tokens_details": {
+   "thinking_tokens": 134
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3517,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 485,
+    "cache_read_input_tokens": 4469,
+    "cache_creation_input_tokens": 694,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 694
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 25742,
+ "listUsd": 0.0429796
+}

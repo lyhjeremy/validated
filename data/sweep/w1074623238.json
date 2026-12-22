@@ -1,0 +1,72 @@
+{
+ "place": {
+  "id": "w1074623238",
+  "name": "The Park at Cross Creek",
+  "kind": "shopping_area",
+  "city": "Malibu",
+  "lat": 34.03796,
+  "lng": -118.68612,
+  "address": "23401 Civic Center Way",
+  "website": "https://www.malibuparkatcrosscreek.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No page I read or search summary I got back states a fee, free-parking policy, validation or time limit for The Park at Cross Creek's lot. The official About page only mentions \"ample parking\", which does not say whether it is free or limited. The official home page and the May 2019 news article I read gave no parking terms. A Malibu Times article surfaced in search about a three-hour limit on Cross Creek Road concerns street spaces, not this center's lot, so I left it out.",
+  "sources": [
+   {
+    "url": "https://www.malibuparkatcrosscreek.com/about",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.malibuparkatcrosscreek.com/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.malibuparkatcrosscreek.com/news/whole-foods-to-open-in-5-weeks-new-center-dazzles",
+    "sourceType": "official",
+    "date": "2019-05-09"
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 6094,
+  "cache_read_input_tokens": 14370,
+  "output_tokens": 1128,
+  "output_tokens_details": {
+   "thinking_tokens": 116
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6094,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 391,
+    "cache_read_input_tokens": 5905,
+    "cache_creation_input_tokens": 1835,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1835
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 21242,
+ "listUsd": 0.07361980000000001
+}

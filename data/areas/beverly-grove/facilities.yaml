@@ -1,0 +1,14 @@
+- id: beverly-center-garage
+  areaId: beverly-grove
+  name: Beverly Center self-parking
+  kind: garage
+  access: public
+  serves:
+  - beverly-center
+  entrances:
+  - name: La Cienega Blvd
+    lat: 34.0748
+    lng: -118.377
+    address: 8500 Beverly Blvd
+  walkMinutes:
+    beverly-center: 3

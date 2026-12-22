@@ -1,0 +1,654 @@
+{
+ "source": "https://data.lacity.org/d/s49e-q6j2",
+ "checkedOn": "2026-12-21",
+ "meters": [
+  {
+   "id": "meter-beverly-grove-100-croft-ave",
+   "block": "100 CROFT AVE",
+   "lat": 34.075004,
+   "lng": -118.374147,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-100-kings-road",
+   "block": "100 KINGS ROAD",
+   "lat": 34.075104,
+   "lng": -118.372051,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-100-orlando-ave",
+   "block": "100 ORLANDO AVE",
+   "lat": 34.075741,
+   "lng": -118.373095,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-100-robertson-blvd",
+   "block": "100 ROBERTSON BLVD",
+   "lat": 34.075057,
+   "lng": -118.38366,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 24,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-101-croft-ave",
+   "block": "101 CROFT AVE",
+   "lat": 34.074603,
+   "lng": -118.374261,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-101-flores-st",
+   "block": "101 FLORES ST",
+   "lat": 34.075737,
+   "lng": -118.37114,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-101-kings-road",
+   "block": "101 KINGS ROAD",
+   "lat": 34.074639,
+   "lng": -118.372196,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 7,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-101-orlando-ave",
+   "block": "101 ORLANDO AVE",
+   "lat": 34.075667,
+   "lng": -118.373205,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-101-robertson-blvd",
+   "block": "101 ROBERTSON BLVD",
+   "lat": 34.075014,
+   "lng": -118.383838,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 22,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-300-alfred-st",
+   "block": "300 ALFRED ST",
+   "lat": 34.076335,
+   "lng": -118.375272,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-300-arnaz-dr",
+   "block": "300 ARNAZ DR",
+   "lat": 34.073304,
+   "lng": -118.382638,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-300-croft-ave",
+   "block": "300 CROFT AVE",
+   "lat": 34.076409,
+   "lng": -118.374149,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-300-kings-road",
+   "block": "300 KINGS ROAD",
+   "lat": 34.07638,
+   "lng": -118.372069,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-300-la-cienega-blvd",
+   "block": "300 LA CIENEGA BLVD",
+   "lat": 34.077186,
+   "lng": -118.376478,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 14,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-300-orlando-ave",
+   "block": "300 ORLANDO AVE",
+   "lat": 34.076417,
+   "lng": -118.373096,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-300-robertson-blvd",
+   "block": "300 ROBERTSON BLVD",
+   "lat": 34.072903,
+   "lng": -118.38368,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 10,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-300-san-vicente-blvd",
+   "block": "300 SAN VICENTE BLVD",
+   "lat": 34.072843,
+   "lng": -118.377209,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 8,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-301-alfred-st",
+   "block": "301 ALFRED ST",
+   "lat": 34.076363,
+   "lng": -118.375383,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-301-croft-ave",
+   "block": "301 CROFT AVE",
+   "lat": 34.076296,
+   "lng": -118.374263,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-301-hamel-road",
+   "block": "301 HAMEL ROAD",
+   "lat": 34.073354,
+   "lng": -118.381711,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 1,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-301-holt-ave",
+   "block": "301 HOLT AVE",
+   "lat": 34.073255,
+   "lng": -118.378541,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-301-kings-road",
+   "block": "301 KINGS ROAD",
+   "lat": 34.076354,
+   "lng": -118.372181,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-301-la-cienega-blvd",
+   "block": "301 LA CIENEGA BLVD",
+   "lat": 34.077459,
+   "lng": -118.376716,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 12,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-301-orlando-ave",
+   "block": "301 ORLANDO AVE",
+   "lat": 34.072694,
+   "lng": -118.373273,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-301-robertson-blvd",
+   "block": "301 ROBERTSON BLVD",
+   "lat": 34.073079,
+   "lng": -118.383857,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-301-willaman-dr",
+   "block": "301 WILLAMAN DR",
+   "lat": 34.073362,
+   "lng": -118.380655,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 1,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-400-la-cienega-blvd",
+   "block": "400 LA CIENEGA BLVD",
+   "lat": 34.078887,
+   "lng": -118.376451,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 18,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-400-san-vicente-blvd",
+   "block": "400 SAN VICENTE BLVD",
+   "lat": 34.07073,
+   "lng": -118.375853,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-401-la-cienega-blvd",
+   "block": "401 LA CIENEGA BLVD",
+   "lat": 34.079467,
+   "lng": -118.376686,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 14,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-450-san-vicente-blvd",
+   "block": "450 SAN VICENTE BLVD",
+   "lat": 34.070197,
+   "lng": -118.375523,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-6700-colgate-ave",
+   "block": "6700 COLGATE AVE",
+   "lat": 34.070496,
+   "lng": -118.375475,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-6701-colgate-ave",
+   "block": "6701 COLGATE AVE",
+   "lat": 34.070561,
+   "lng": -118.375595,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 1,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-6701-drexel-ave",
+   "block": "6701 DREXEL AVE",
+   "lat": 34.069718,
+   "lng": -118.37496,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8300-3rd-st",
+   "block": "8300 3RD ST",
+   "lat": 34.072792,
+   "lng": -118.371908,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 11,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8300-beverly-blvd",
+   "block": "8300 BEVERLY BLVD",
+   "lat": 34.075956,
+   "lng": -118.372103,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 15,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8301-3rd-st",
+   "block": "8301 3RD ST",
+   "lat": 34.07299,
+   "lng": -118.372208,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 13,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8301-beverly-blvd",
+   "block": "8301 BEVERLY BLVD",
+   "lat": 34.076159,
+   "lng": -118.372105,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 9,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8400-3rd-st",
+   "block": "8400 3RD ST",
+   "lat": 34.073073,
+   "lng": -118.374447,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 18,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8400-beverly-blvd",
+   "block": "8400 BEVERLY BLVD",
+   "lat": 34.075937,
+   "lng": -118.374652,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 10,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8400-blackburn-ave",
+   "block": "8400 BLACKBURN AVE",
+   "lat": 34.07233,
+   "lng": -118.375891,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 7,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8400-oakwood-ave",
+   "block": "8400 OAKWOOD AVE",
+   "lat": 34.078082,
+   "lng": -118.376083,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8401-3rd-st",
+   "block": "8401 3RD ST",
+   "lat": 34.073187,
+   "lng": -118.373962,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 7,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8401-4th-st",
+   "block": "8401 4TH ST",
+   "lat": 34.071611,
+   "lng": -118.376078,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8401-beverly-blvd",
+   "block": "8401 BEVERLY BLVD",
+   "lat": 34.076151,
+   "lng": -118.374274,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 14,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8401-blackburn-ave",
+   "block": "8401 BLACKBURN AVE",
+   "lat": 34.072426,
+   "lng": -118.375791,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 9,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8401-oakwood-ave",
+   "block": "8401 OAKWOOD AVE",
+   "lat": 34.078176,
+   "lng": -118.376219,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8500-3rd-st",
+   "block": "8500 3RD ST",
+   "lat": 34.0735,
+   "lng": -118.378939,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 6,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8500-burton-way",
+   "block": "8500 BURTON WAY",
+   "lat": 34.071537,
+   "lng": -118.377134,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8501-beverly-blvd",
+   "block": "8501 BEVERLY BLVD",
+   "lat": 34.076208,
+   "lng": -118.378055,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 4,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8600-3rd-st",
+   "block": "8600 3RD ST",
+   "lat": 34.073505,
+   "lng": -118.380576,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 10,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8700-3rd-st",
+   "block": "8700 3RD ST",
+   "lat": 34.073507,
+   "lng": -118.382591,
+   "centsPerHour": 250,
+   "limitMinutes": 30,
+   "spaces": 4,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8700-alden-dr",
+   "block": "8700 ALDEN DR",
+   "lat": 34.075226,
+   "lng": -118.383399,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8701-3rd-st",
+   "block": "8701 3RD ST",
+   "lat": 34.073652,
+   "lng": -118.382513,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 17,
+   "serves": [
+    "beverly-center"
+   ]
+  },
+  {
+   "id": "meter-beverly-grove-8801-alden-dr",
+   "block": "8801 ALDEN DR",
+   "lat": 34.075335,
+   "lng": -118.384086,
+   "centsPerHour": 250,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "beverly-center"
+   ]
+  }
+ ]
+}

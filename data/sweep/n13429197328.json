@@ -1,0 +1,71 @@
+{
+ "place": {
+  "id": "n13429197328",
+  "name": "Pasadena Commons",
+  "kind": "mall",
+  "city": "Pasadena",
+  "lat": 34.14337,
+  "lng": -118.13203,
+  "address": "140 South Lake Avenue",
+  "website": "https://www.pasadenacommons.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "The Pasadena Commons home, contact and What's Here pages that I read show no parking rates, free period or validation policy. The only page I read that states a validation term is from one tenant, the Watch Buyers Group at 140 S Lake Ave, Suite 249. It covers that business's own 20-minute validation, not a mall-wide rule, and I found no second page I could use to confirm it. It isn't the mall's official site, so I labelled it 'directory', the closest of the available types. Search summaries mentioned rates and validation from other listings, but I didn't open or rely on them. To confirm current terms, call the property at 626-584-9306 or ask the business you're visiting.",
+  "sources": [
+   {
+    "url": "https://thewatchbuyersgroup.com/location/directions/",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "The Watch Buyers Group, a tenant, offers 20-minute validation for The Commons Parking Structure on Shoppers Lane, on the east side of the center. This doesn't show what other tenants offer or what parking costs.",
+    "kind": "validation",
+    "url": "https://thewatchbuyersgroup.com/location/directions/",
+    "quote": "We offer 20 minute validation for the parking for the dedicated, covered The Commons Parking Structure"
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 7980,
+  "cache_read_input_tokens": 20866,
+  "output_tokens": 1738,
+  "output_tokens_details": {
+   "thinking_tokens": 550
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7980,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 873,
+    "cache_read_input_tokens": 7712,
+    "cache_creation_input_tokens": 268,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 268
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 40159,
+ "listUsd": 0.08878289999999998
+}

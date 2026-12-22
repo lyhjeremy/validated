@@ -1,0 +1,62 @@
+{
+ "place": {
+  "id": "n13475219661",
+  "name": "The Home Depot",
+  "kind": "hardware",
+  "city": "Pasadena",
+  "lat": 34.14935,
+  "lng": -118.09024,
+  "address": "2881 East Walnut Street",
+  "website": "https://www.homedepot.com/l/Pasadena-CA/CA/Pasadena/91107/6037"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no page stating a visitor parking rule for this store, such as a fee, time limit or validation. The official Home Depot store page returned HTTP 403, so I couldn't read it. A Pasadena Now article (March 12, 2021) says the lot was full by mid-morning on opening day and mentions reconfiguring parking areas, but gives no visitor rule. This doesn't show whether parking is free or restricted.",
+  "sources": [
+   {
+    "url": "https://pasadenanow.com/main/new-home-depot-in-east-pasadena-sees-plenty-of-opening-day-customers",
+    "sourceType": "press",
+    "date": "2021-03-12"
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 5648,
+  "cache_read_input_tokens": 9012,
+  "output_tokens": 791,
+  "output_tokens_details": {
+   "thinking_tokens": 97
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5648,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 333,
+    "cache_read_input_tokens": 5000,
+    "cache_creation_input_tokens": 2294,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2294
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 15562,
+ "listUsd": 0.0673391
+}

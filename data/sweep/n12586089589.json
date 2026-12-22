@@ -1,0 +1,76 @@
+{
+ "place": {
+  "id": "n12586089589",
+  "name": "Glendale Community College Professional Development Center",
+  "kind": "campus",
+  "city": "Glendale",
+  "lat": 34.20592,
+  "lng": -118.22975,
+  "website": "https://www.pdcofgcc.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No page I read or search summary I got states a visitor parking cost, permit requirement, validation or time limit for the Professional Development Center. The PDC home and contact pages show no parking information. A Crescenta Valley Weekly article dated 2025-12-11 says \"The locations have parking on the sides of the buildings and in the back.\" That gives the location of parking, not its price or terms, so it does not show that parking is free. The contact page lists 1500 North Verdugo Road, but its directions link points to 2340 Honolulu Avenue, Montrose, so confirm which site you are visiting. The PDC phone number is (818) 957-0024. I made 5 page reads, one over the limit of 4; one of them returned a 404.",
+  "sources": [
+   {
+    "url": "https://www.pdcofgcc.com/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.pdcofgcc.com/contact-us/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.crescentavalleyweekly.com/news/12/11/2025/a-new-look-for-the-gcc-campus-in-montrose/",
+    "sourceType": "press",
+    "date": "2025-12-11"
+   },
+   {
+    "url": "https://www.crescentavalleyweekly.com/featured/01/29/2026/sparr-heights-residents-voice-concerns-about-gcc-proposal/",
+    "sourceType": "press",
+    "date": "2026-01-29"
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 6912,
+  "cache_read_input_tokens": 29542,
+  "output_tokens": 1746,
+  "output_tokens_details": {
+   "thinking_tokens": 298
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6912,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 636,
+    "cache_read_input_tokens": 7955,
+    "cache_creation_input_tokens": 603,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 603
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 41626,
+ "listUsd": 0.0883061
+}

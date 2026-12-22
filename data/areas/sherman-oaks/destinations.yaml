@@ -1,0 +1,8 @@
+- id: fashion-square
+  name: Westfield Fashion Square
+  kind: place
+  lat: 34.1565
+  lng: -118.4345
+  aliases:
+  - fashion square
+  - sherman oaks mall

@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n10866365486",
+  "name": "Star View Adolescent - PHF",
+  "kind": "hospital",
+  "city": "Torrance",
+  "lat": 33.82424,
+  "lng": -118.35611,
+  "address": "4025 West 226 Street",
+  "website": "https://www.starsinc.com/star-view-community-services/star-view-adolescent-center"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no published visitor parking rule for Star View Adolescent Center's PHF at 4025 West 226th Street. The operator's page, as read, had no information on parking, parking fees or visiting hours. Two web searches showed nothing about parking at this address in their results; the parking pages that came up were for a different hospital, Torrance Memorial. This does not mean parking is free. To confirm, call the center at (310) 373-4556.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3978,
+  "cache_read_input_tokens": 8124,
+  "output_tokens": 548,
+  "output_tokens_details": {
+   "thinking_tokens": 43
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3978,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 184,
+    "cache_read_input_tokens": 4115,
+    "cache_creation_input_tokens": 1509,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1509
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 4,
+ "ms": 15424,
+ "listUsd": 0.0465447
+}

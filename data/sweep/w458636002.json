@@ -1,0 +1,89 @@
+{
+ "place": {
+  "id": "w458636002",
+  "name": "Puente Hills Preserve Trail Parking",
+  "kind": "public_parking",
+  "city": "Whittier",
+  "lat": 33.96608,
+  "lng": -118.00067,
+  "website": "https://www.habitatauthority.org/wp-content/uploads/2017/09/map-Arroyo-Pescadero-Arroyo-San-Miguel-2017.pdf"
+ },
+ "report": {
+  "status": "published",
+  "reason": "I matched this place to the Arroyo Pescadero trailhead (7531 Colima Rd, Whittier) because the listed website is that trail's map. I did not confirm the match against the coordinates. The official Habitat Authority pages confirm onsite parking, sunrise-to-sunset hours and rain closures. None of the pages I read states a parking fee or says parking is free, so the cost is unconfirmed. Search summaries mentioned free parking from older third-party sources, but I did not open those pages and have not counted them. The map PDF was not readable.",
+  "sources": [
+   {
+    "url": "https://www.habitatauthority.org/trails/arroyo-pescadero/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://habitatauthority.org/explore",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "The Arroyo Pescadero trailhead has onsite parking. The page does not say what it costs.",
+    "kind": "limit",
+    "url": "https://www.habitatauthority.org/trails/arroyo-pescadero/",
+    "quote": "provides a restroom, onsite parking, Americans with Disabilities Act (ADA) access"
+   },
+   {
+    "summary": "The trail is open from sunrise to sunset, so plan to park only during those hours.",
+    "kind": "limit",
+    "url": "https://www.habitatauthority.org/trails/arroyo-pescadero/",
+    "quote": "Open sunrise to sunset. Trails close when the sun sets below the horizon."
+   },
+   {
+    "summary": "The Preserve closes after continuous rain.",
+    "kind": "limit",
+    "url": "https://habitatauthority.org/explore",
+    "quote": "The Preserve will close following continuous rain conditions"
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 6596,
+  "cache_read_input_tokens": 22758,
+  "output_tokens": 1862,
+  "output_tokens_details": {
+   "thinking_tokens": 541
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6596,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 933,
+    "cache_read_input_tokens": 7923,
+    "cache_creation_input_tokens": 319,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 319
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 64019,
+ "listUsd": 0.0839149
+}

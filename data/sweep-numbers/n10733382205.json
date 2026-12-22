@@ -1,0 +1,239 @@
+{
+ "place": {
+  "id": "n10733382205",
+  "name": "VSP Parking",
+  "kind": "public_parking",
+  "city": "Burbank",
+  "lat": 34.19626,
+  "lng": -118.34855,
+  "website": "https://vspparking.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The official VSP rates page lists prices for three parking types: rooftop, surface and covered. No effective date is shown. Each type has two rate entries because the daily price and the partial-day prices are quoted separately. The partial-day entries cover the first 3 hours. The flat 24-hour entries are the daily maximum, not the price of a short stay. The page also says charges are prorated hourly until the daily maximum is reached, and that rates include taxes and fees. The partial-day lines do not name a parking type, so they are matched to types using the page's hourly figures ($7 rooftop, $8 surface, $9 covered). No validation or free parking was found on the pages read. I used 5 page reads, one more than the limit of 4.",
+  "sources": [
+   {
+    "url": "https://vspparking.com/rates/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://vspparking.com/faqs/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "(Partial Days – $7 up to 1 Hour, $14 up to 2 Hours, $21 up to 3 Hours)",
+    "lot": "VSP Parking - Outside Rooftop",
+    "segments": [
+     {
+      "kind": "increment",
+      "everyMinutes": 60,
+      "addCents": 700,
+      "throughMinutes": 180
+     }
+    ]
+   },
+   {
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "Outside Rooftop – $27 per 24 Hours",
+    "lot": "VSP Parking - Outside Rooftop",
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 1440,
+      "totalCents": 2700
+     }
+    ]
+   },
+   {
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "(Partial Days – $8 up to 1 Hour, $16 up to 2 Hours, $24 up to 3 Hours)",
+    "lot": "VSP Parking - Outside Surface",
+    "segments": [
+     {
+      "kind": "increment",
+      "everyMinutes": 60,
+      "addCents": 800,
+      "throughMinutes": 180
+     }
+    ]
+   },
+   {
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "Outside Surface – $28 per 24 Hours",
+    "lot": "VSP Parking - Outside Surface",
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 1440,
+      "totalCents": 2800
+     }
+    ]
+   },
+   {
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "(Partial Days – $9 up to 1 Hour, $18 up to 2 Hours, $27 up to 3 Hours)",
+    "lot": "VSP Parking - Covered",
+    "segments": [
+     {
+      "kind": "increment",
+      "everyMinutes": 60,
+      "addCents": 900,
+      "throughMinutes": 180
+     }
+    ]
+   },
+   {
+    "kind": "rate",
+    "url": "https://vspparking.com/rates/",
+    "quote": "Covered Parking – $35 per 24 Hours",
+    "lot": "VSP Parking - Covered",
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 1440,
+      "totalCents": 3500
+     }
+    ]
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "accepted": [
+  {
+   "lot": "VSP Parking - Outside Rooftop",
+   "url": "https://vspparking.com/rates/",
+   "quote": "(Partial Days – $7 up to 1 Hour, $14 up to 2 Hours, $21 up to 3 Hours)",
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "increment",
+     "everyMinutes": 60,
+     "addCents": 700,
+     "throughMinutes": 180
+    }
+   ]
+  },
+  {
+   "lot": "VSP Parking - Outside Rooftop",
+   "url": "https://vspparking.com/rates/",
+   "quote": "Outside Rooftop – $27 per 24 Hours",
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "flat",
+     "throughMinutes": 1440,
+     "totalCents": 2700
+    }
+   ]
+  },
+  {
+   "lot": "VSP Parking - Outside Surface",
+   "url": "https://vspparking.com/rates/",
+   "quote": "(Partial Days – $8 up to 1 Hour, $16 up to 2 Hours, $24 up to 3 Hours)",
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "increment",
+     "everyMinutes": 60,
+     "addCents": 800,
+     "throughMinutes": 180
+    }
+   ]
+  },
+  {
+   "lot": "VSP Parking - Outside Surface",
+   "url": "https://vspparking.com/rates/",
+   "quote": "Outside Surface – $28 per 24 Hours",
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "flat",
+     "throughMinutes": 1440,
+     "totalCents": 2800
+    }
+   ]
+  },
+  {
+   "lot": "VSP Parking - Covered",
+   "url": "https://vspparking.com/rates/",
+   "quote": "(Partial Days – $9 up to 1 Hour, $18 up to 2 Hours, $27 up to 3 Hours)",
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "increment",
+     "everyMinutes": 60,
+     "addCents": 900,
+     "throughMinutes": 180
+    }
+   ]
+  },
+  {
+   "lot": "VSP Parking - Covered",
+   "url": "https://vspparking.com/rates/",
+   "quote": "Covered Parking – $35 per 24 Hours",
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "flat",
+     "throughMinutes": 1440,
+     "totalCents": 3500
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4709,
+  "cache_read_input_tokens": 15281,
+  "output_tokens": 2829,
+  "output_tokens_details": {
+   "thinking_tokens": 1122
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4709,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1860,
+    "cache_read_input_tokens": 5873,
+    "cache_creation_input_tokens": 800,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 800
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 72997,
+ "listUsd": 0.0640532
+}

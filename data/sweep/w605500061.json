@@ -1,0 +1,89 @@
+{
+ "place": {
+  "id": "w605500061",
+  "name": "Puente Hills Preserve Trail Parking",
+  "kind": "public_parking",
+  "city": "La Habra Heights",
+  "lat": 33.96421,
+  "lng": -117.92195,
+  "website": "https://habitatauthority.org/newsite/wp-content/uploads/2012/12/map-Powder-Canyon-2012.pdf"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The Habitat Authority's official pages show a site-wide banner saying the Powder Canyon parking lot is closed. The banner is undated, so I couldn't tell when the closure began or whether it still applies. I matched this place to Powder Canyon from the map link and location, and no page I read names it 'Puente Hills Preserve Trail Parking'. No page I read from the official site states a parking fee or says parking is free.",
+  "sources": [
+   {
+    "url": "https://www.habitatauthority.org/trails/powder-canyon/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.habitatauthority.org/?p=11326",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "The official site says the Powder Canyon parking lot is closed (undated notice; check before visiting).",
+    "kind": "limit",
+    "url": "https://www.habitatauthority.org/trails/powder-canyon/",
+    "quote": "Powder Canyon Parking lot is closed"
+   },
+   {
+    "summary": "The alternative Black Walnut Trailhead on Fullerton Road offers curbside parking.",
+    "kind": "limit",
+    "url": "https://www.habitatauthority.org/trails/powder-canyon/",
+    "quote": "Black Walnut Trailhead on Fullerton Road which offers curbside parking and informational kiosk."
+   },
+   {
+    "summary": "Powder Canyon trails are open from sunrise to sunset.",
+    "kind": "limit",
+    "url": "https://www.habitatauthority.org/?p=11326",
+    "quote": "Open sunrise to sunset. Trails close when the sun sets below the horizon."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 6946,
+  "cache_read_input_tokens": 22993,
+  "output_tokens": 1668,
+  "output_tokens_details": {
+   "thinking_tokens": 333
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6946,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 582,
+    "cache_read_input_tokens": 7677,
+    "cache_creation_input_tokens": 915,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 915
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 51496,
+ "listUsd": 0.0883662
+}

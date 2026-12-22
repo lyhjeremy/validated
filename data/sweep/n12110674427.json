@@ -1,0 +1,125 @@
+{
+ "place": {
+  "id": "n12110674427",
+  "name": "City National Plaza Marketplace",
+  "kind": "shopping_area",
+  "city": "Los Angeles",
+  "lat": 34.05118,
+  "lng": -118.2573,
+  "address": "505 South Flower Street",
+  "website": "https://www.cbre.com/properties/properties-for-lease/retail/details/US-SMPL-76713/city-national-plaza-retail-505-s-flower-st-los-angeles-ca-90071"
+ },
+ "report": {
+  "status": "published",
+  "reason": "Rates come from the pages of ABM Parking, which lists the two City National Plaza garages. I treated these as official operator pages; neither the CBRE retail listing nor any building page I read gives parking terms. The pages show no effective date (only a 2026 copyright line), so confirm the posted rates on arrival. Neither ABM page mentions validation, and I found no validation program for Marketplace shops or restaurants. That does not prove there is none. The listing address is 505 S Flower, while ABM gives 400 S Flower for self-parking and 515 S Flower for valet.",
+  "sources": [
+   {
+    "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://abmparking.com/facilities/city-national-plaza-valet-parking/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Garage at 400 S Flower: $4 per 10 minutes, any day.",
+    "kind": "rate",
+    "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+    "quote": "10 Mins (Mon - Sun) = $4.00"
+   },
+   {
+    "summary": "Garage at 400 S Flower: weekday all-day rate is $40.",
+    "kind": "rate",
+    "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+    "quote": "All Day (Mon - Fri) = $40.00"
+   },
+   {
+    "summary": "Garage at 400 S Flower: weekend rate is $15.",
+    "kind": "rate",
+    "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+    "quote": "Weekend (Sat - Sun) = $15.00"
+   },
+   {
+    "summary": "Garage at 400 S Flower: weekday after-hours rate (5 PM to 5 AM) is $15.",
+    "kind": "rate",
+    "url": "https://abmparking.com/facilities/city-national-plaza-garage/",
+    "quote": "After Hours (Mon - Fri, 5PM-5AM) = $15.00"
+   },
+   {
+    "summary": "Valet garage at 515 S Flower: $4.50 per 10 minutes, any day.",
+    "kind": "rate",
+    "url": "https://abmparking.com/facilities/city-national-plaza-valet-parking/",
+    "quote": "10 Mins (Mon - Sun) = $4.50"
+   },
+   {
+    "summary": "Valet garage at 515 S Flower: weekday all-day rate is $42.",
+    "kind": "rate",
+    "url": "https://abmparking.com/facilities/city-national-plaza-valet-parking/",
+    "quote": "All Day Rate (Mon - Fri) = $42.00"
+   },
+   {
+    "summary": "Valet garage at 515 S Flower: weekend rate is $15.",
+    "kind": "rate",
+    "url": "https://abmparking.com/facilities/city-national-plaza-valet-parking/",
+    "quote": "Weekend (Sat - Sun) = $15.00"
+   },
+   {
+    "summary": "Valet garage at 515 S Flower: weekday after-hours rate (5 PM to 5 AM) is $15.",
+    "kind": "rate",
+    "url": "https://abmparking.com/facilities/city-national-plaza-valet-parking/",
+    "quote": "After Hours (Mon - Fri, 5PM - 5 AM) = $15.00"
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 7024,
+  "cache_read_input_tokens": 17482,
+  "output_tokens": 2273,
+  "output_tokens_details": {
+   "thinking_tokens": 390
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7024,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1211,
+    "cache_read_input_tokens": 7908,
+    "cache_creation_input_tokens": 762,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 762
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 72096,
+ "listUsd": 0.0909011
+}

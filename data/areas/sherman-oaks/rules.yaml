@@ -1,0 +1,20 @@
+rates:
+- id: fashion-square-rate
+  facilityId: fashion-square-garage
+  days:
+  - sun
+  - mon
+  - tue
+  - wed
+  - thu
+  - fri
+  - sat
+  segments:
+  - kind: flat
+    throughMinutes: 720
+    totalCents: 0
+  evidenceIds:
+  - fashion-timeout
+  - fashion-review
+validations: []
+limits: []

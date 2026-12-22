@@ -1,0 +1,62 @@
+{
+ "place": {
+  "id": "w1227033768",
+  "name": "Honda World Downey",
+  "kind": "shopping_area",
+  "city": "Downey",
+  "lat": 33.93652,
+  "lng": -118.09761,
+  "address": "10645 Studebaker Road",
+  "website": "https://www.lahondaworld.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no parking rules (free, rate, validation or time limit) for Honda World Downey at 10645 Studebaker Road. The listed website, lahondaworld.com, redirects to precisionhonda.com. The Precision Honda page I read gives 11000 Florence Ave., Downey, as its address and says nothing about visitor or customer parking, so the listed Studebaker Road address may be out of date. A search summary mentioned a customer review saying there is lots of parking. I did not open or verify that review, and it states no parking rule.",
+  "sources": [
+   {
+    "url": "https://www.precisionhonda.com/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 4265,
+  "cache_read_input_tokens": 8104,
+  "output_tokens": 697,
+  "output_tokens_details": {
+   "thinking_tokens": 75
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4265,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 310,
+    "cache_read_input_tokens": 4115,
+    "cache_creation_input_tokens": 1796,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1796
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 13729,
+ "listUsd": 0.050748900000000007
+}

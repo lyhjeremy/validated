@@ -1,0 +1,85 @@
+{
+ "place": {
+  "id": "n13309605902",
+  "name": "Los Angeles College of Music",
+  "kind": "campus",
+  "city": "Pasadena",
+  "lat": 34.14034,
+  "lng": -118.15024,
+  "address": "300 South Fair Oaks Avenue",
+  "website": "https://lacm.edu/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "LACM's official catalog page on academic support has a Parking section covering paid lots nearby and free street parking. It gives no prices, visitor time limits or validation, and it doesn't say whether it is meant for visitors or students. It shows no date. LACM's parking options PDF (https://lacm.edu/wp-content/uploads/2025/08/PARKING-OPTIONS_LACM.pdf), uploaded under 2025/08, could not be read as text, so no rates or garage rules from it are included.",
+  "sources": [
+   {
+    "url": "https://lacm.edu/catalog-academic-support/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Monthly and daily parking is available for a fee at the Metro Gold Line Del Mar Station near LACM.",
+    "kind": "rate",
+    "url": "https://lacm.edu/catalog-academic-support/",
+    "quote": "Monthly and daily parking is available for a fee at the Metro Gold Line Del Mar Station located near LACM."
+   },
+   {
+    "summary": "Daily paid parking is available in a small lot across Fair Oaks Avenue.",
+    "kind": "rate",
+    "url": "https://lacm.edu/catalog-academic-support/",
+    "quote": "Daily parking is also available for a fee in the small lot on the opposite side of Fair Oaks Avenue."
+   },
+   {
+    "summary": "LACM says free street parking is available. Check posted signs for restrictions.",
+    "kind": "free",
+    "url": "https://lacm.edu/catalog-academic-support/",
+    "quote": "Free street parking is available to everyone, but be sure to observe posted parking laws."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 6951,
+  "cache_read_input_tokens": 23021,
+  "output_tokens": 1707,
+  "output_tokens_details": {
+   "thinking_tokens": 357
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6951,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 679,
+    "cache_read_input_tokens": 8114,
+    "cache_creation_input_tokens": 483,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 483
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 52533,
+ "listUsd": 0.102341
+}

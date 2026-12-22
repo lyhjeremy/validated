@@ -1,0 +1,104 @@
+{
+ "place": {
+  "id": "n13072815001",
+  "name": "Frank & Son Collectible Show",
+  "kind": "marketplace",
+  "city": "City of Industry",
+  "lat": 33.99584,
+  "lng": -117.91492,
+  "address": "17835 Gale Avenue",
+  "website": "https://www.frankandsonshow.net"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The official site says parking is free and has unlimited time in the show's own lot. It warns that 1-hour parking applies outside that lot and that cars left in other businesses' lots will be towed. The pages show no publication or update date (only a 2012 copyright footer), so how current this is can't be confirmed.",
+  "sources": [
+   {
+    "url": "https://www.frankandsonshow.net/faq/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.frankandsonshow.net",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Parking and admission are free.",
+    "kind": "free",
+    "url": "https://www.frankandsonshow.net/faq/",
+    "quote": "Yes, parking and admission is always free!"
+   },
+   {
+    "summary": "The home page advertises free admission and parking on show days: Wednesday, Saturday and Sunday.",
+    "kind": "free",
+    "url": "https://www.frankandsonshow.net",
+    "quote": "Free admission and Parking every Wednesday, Saturday & Sunday!!"
+   },
+   {
+    "summary": "Parking in the show's own lot has no time limit.",
+    "kind": "limit",
+    "url": "https://www.frankandsonshow.net/faq/",
+    "quote": "No. All of our parking is unlimited time."
+   },
+   {
+    "summary": "Parking outside the show's lot is limited to 1 hour, with signs marking the zones.",
+    "kind": "limit",
+    "url": "https://www.frankandsonshow.net/faq/",
+    "quote": "The only 1 hour parking is located outside of our parking lot."
+   },
+   {
+    "summary": "Cars in other businesses' lots are towed once the hour is up.",
+    "kind": "limit",
+    "url": "https://www.frankandsonshow.net/faq/",
+    "quote": "If you choose to park in in another businesses lot Cars will be towed 1 second after the hour"
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3581,
+  "cache_read_input_tokens": 8496,
+  "output_tokens": 1099,
+  "output_tokens_details": {
+   "thinking_tokens": 93
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3581,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 629,
+    "cache_read_input_tokens": 4500,
+    "cache_creation_input_tokens": 727,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 727
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 44549,
+ "listUsd": 0.0403655
+}

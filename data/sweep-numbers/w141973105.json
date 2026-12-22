@@ -1,0 +1,78 @@
+{
+ "place": {
+  "id": "w141973105",
+  "name": "Hawthorne Municipal Airport",
+  "kind": "airport",
+  "city": "Hawthorne",
+  "lat": 33.92269,
+  "lng": -118.33521
+ },
+ "report": {
+  "status": "published",
+  "reason": "One price was found, from an airline's destination guide rather than an official airport source: limited onsite parking \"published at $50 a day\". The guide does not say who published that price or name a specific lot. It says names were verified as of July 2026 but gives no publication date. Both City of Hawthorne pages I tried returned HTTP 403, so the price is not officially confirmed. Check it with the carrier or Jet Center Los Angeles before relying on it. No validation, free parking or time limit rules are reported.",
+  "sources": [
+   {
+    "url": "https://advancedairlines.com/destinations/hawthorne-los-angeles/",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "rate",
+    "url": "https://advancedairlines.com/destinations/hawthorne-los-angeles/",
+    "quote": "Onsite parking is limited and published at $50 a day.",
+    "lot": "Hawthorne Municipal Airport onsite parking",
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 1440,
+      "totalCents": 5000
+     }
+    ]
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "accepted": [],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 6469,
+  "cache_read_input_tokens": 25112,
+  "output_tokens": 1456,
+  "output_tokens_details": {
+   "thinking_tokens": 309
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6469,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 636,
+    "cache_read_input_tokens": 8003,
+    "cache_creation_input_tokens": 430,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 430
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 37780,
+ "listUsd": 0.0808247
+}

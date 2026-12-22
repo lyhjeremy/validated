@@ -1,0 +1,111 @@
+rates:
+- id: grove-rate
+  facilityId: grove-garage
+  days: &id001
+  - sun
+  - mon
+  - tue
+  - wed
+  - thu
+  - fri
+  - sat
+  segments:
+  - kind: flat
+    throughMinutes: 60
+    totalCents: 500
+  - kind: flat
+    throughMinutes: 120
+    totalCents: 1000
+  - kind: flat
+    throughMinutes: 180
+    totalCents: 1500
+  - kind: increment
+    everyMinutes: 30
+    addCents: 200
+    throughMinutes: 1440
+  dailyMaxCents: 3500
+  evidenceIds:
+  - grove-parkopedia
+  - grove-market-first-hour
+  - grove-review-16
+- id: fm-rate
+  facilityId: farmers-market-lot
+  days: *id001
+  segments:
+  - kind: increment
+    everyMinutes: 15
+    addCents: 350
+    throughMinutes: 1440
+  dailyMaxCents: 5600
+  evidenceIds:
+  - fm-official-base
+validations:
+- id: grove-amc
+  facilityId: grove-garage
+  merchantId: amc-the-grove
+  requirement:
+    kind: ticket
+  coveredMinutes: 240
+  coveredTotalCents: 500
+  overstay: void
+  stackable: false
+  howTo: Validate at the theater with a movie ticket.
+  claimKey: grove-amc
+  evidenceIds:
+  - grove-amc-yelp
+  - grove-amc-review
+  - grove-amc-reddit
+- id: grove-amc-6
+  facilityId: grove-garage
+  merchantId: amc-the-grove
+  requirement:
+    kind: ticket
+  coveredMinutes: 240
+  coveredTotalCents: 600
+  overstay: void
+  stackable: false
+  howTo: Validate at the theater.
+  claimKey: grove-amc
+  evidenceIds:
+  - grove-amc-tiktok
+- id: fm-merchant
+  facilityId: farmers-market-lot
+  merchantId: farmers-market-merchants
+  requirement:
+    kind: purchase
+  coveredMinutes: 90
+  coveredTotalCents: 0
+  overstay: own_schedule
+  stackable: false
+  howTo: Validate where you buy.
+  afterSegments:
+  - kind: flat
+    throughMinutes: 15
+    totalCents: 450
+  - kind: increment
+    everyMinutes: 15
+    addCents: 250
+    throughMinutes: 1440
+  afterMaxCents: 4700
+  evidenceIds:
+  - fm-official-validated
+- id: fm-grocer
+  facilityId: farmers-market-lot
+  merchantId: farmers-market-grocers
+  requirement:
+    kind: purchase
+  coveredMinutes: 120
+  coveredTotalCents: 0
+  overstay: unknown
+  stackable: false
+  howTo: Validate at a participating grocer.
+  evidenceIds:
+  - fm-official-grocer
+limits:
+- id: ross-limit
+  facilityId: ross-lot
+  kind: time_limit
+  days: *id001
+  maxMinutes: 90
+  evidenceIds:
+  - ross-owner

@@ -1,0 +1,16 @@
+- id: figat7th
+  name: FIGat7th
+  kind: place
+  lat: 34.049
+  lng: -118.2609
+  aliases:
+  - fig at 7th
+- id: figat7th-shops
+  name: a FIGat7th shop or restaurant
+  kind: group
+  lat: 34.049
+  lng: -118.2609
+  parentId: figat7th
+  activities:
+  - shopping
+  - dining

@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n11663888083",
+  "name": "Burlington",
+  "kind": "department_store",
+  "city": "Inglewood",
+  "lat": 33.93015,
+  "lng": -118.32787,
+  "address": "3150 West Imperial Highway",
+  "website": "https://stores.burlington.com/ca/inglewood/573"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no page stating parking rules for the Burlington at 3150 W Imperial Highway. The official store page (https://www.burlington.com/stores/ca/inglewood/573) showed no parking information in the portion I could read; the rest was truncated. Two searches turned up property listings and city code references, and their summaries gave no rule confirmed to apply to this store. A visitor-review remark about free parking at a nearby plaza is not a reliable policy, and I could not confirm that the plaza includes this store. This does not mean parking is free or paid; check the posted signs or call the store.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 4615,
+  "cache_read_input_tokens": 8584,
+  "output_tokens": 719,
+  "output_tokens_details": {
+   "thinking_tokens": 94
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4615,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 312,
+    "cache_read_input_tokens": 4590,
+    "cache_creation_input_tokens": 1671,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1671
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 16419,
+ "listUsd": 0.0510791
+}

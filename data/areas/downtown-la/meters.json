@@ -1,0 +1,534 @@
+{
+ "source": "https://data.lacity.org/d/s49e-q6j2",
+ "checkedOn": "2026-12-21",
+ "meters": [
+  {
+   "id": "meter-downtown-la-1000-ingraham-st",
+   "block": "1000 INGRAHAM ST",
+   "lat": 34.051415,
+   "lng": -118.262886,
+   "centsPerHour": 150,
+   "limitMinutes": 240,
+   "spaces": 11,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1000-wilshire-blvd",
+   "block": "1000 WILSHIRE BLVD",
+   "lat": 34.052005,
+   "lng": -118.262929,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 7,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1001-6th-st",
+   "block": "1001 6TH ST",
+   "lat": 34.053698,
+   "lng": -118.26101,
+   "centsPerHour": 150,
+   "limitMinutes": 240,
+   "spaces": 6,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1001-ingraham-st",
+   "block": "1001 INGRAHAM ST",
+   "lat": 34.051528,
+   "lng": -118.26284,
+   "centsPerHour": 150,
+   "limitMinutes": 240,
+   "spaces": 11,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1001-wilshire-blvd",
+   "block": "1001 WILSHIRE BLVD",
+   "lat": 34.051926,
+   "lng": -118.262273,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 5,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1100-ingraham-st",
+   "block": "1100 INGRAHAM ST",
+   "lat": 34.052041,
+   "lng": -118.264555,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 10,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1100-wilshire-blvd",
+   "block": "1100 WILSHIRE BLVD",
+   "lat": 34.052823,
+   "lng": -118.264672,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1101-6th-st",
+   "block": "1101 6TH ST",
+   "lat": 34.054276,
+   "lng": -118.262419,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 5,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1101-7th-st",
+   "block": "1101 7TH ST",
+   "lat": 34.051259,
+   "lng": -118.264992,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 3,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1101-ingraham-st",
+   "block": "1101 INGRAHAM ST",
+   "lat": 34.052216,
+   "lng": -118.264656,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1101-wilshire-blvd",
+   "block": "1101 WILSHIRE BLVD",
+   "lat": 34.05261,
+   "lng": -118.263698,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 4,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1200-7th-st",
+   "block": "1200 7TH ST",
+   "lat": 34.051735,
+   "lng": -118.26657,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 1,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1201-7th-st",
+   "block": "1201 7TH ST",
+   "lat": 34.051868,
+   "lng": -118.266457,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-1201-wilshire-blvd",
+   "block": "1201 WILSHIRE BLVD",
+   "lat": 34.053191,
+   "lng": -118.265091,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 3,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-400-8th-st",
+   "block": "400 8TH ST",
+   "lat": 34.044858,
+   "lng": -118.256525,
+   "centsPerHour": 400,
+   "limitMinutes": 240,
+   "spaces": 1,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-500-6th-st",
+   "block": "500 6TH ST",
+   "lat": 34.048237,
+   "lng": -118.254624,
+   "centsPerHour": 700,
+   "limitMinutes": 120,
+   "spaces": 1,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-500-bixel-st",
+   "block": "500 BIXEL ST",
+   "lat": 34.054461,
+   "lng": -118.261596,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 2,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-501-beaudry-ave",
+   "block": "501 BEAUDRY AVE",
+   "lat": 34.053556,
+   "lng": -118.259474,
+   "centsPerHour": 150,
+   "limitMinutes": 240,
+   "spaces": 9,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-600-9th-st",
+   "block": "600 9TH ST",
+   "lat": 34.045416,
+   "lng": -118.260984,
+   "centsPerHour": 500,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-600-bixel-st",
+   "block": "600 BIXEL ST",
+   "lat": 34.052154,
+   "lng": -118.263295,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 12,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-600-hope-st",
+   "block": "600 HOPE ST",
+   "lat": 34.04868,
+   "lng": -118.256932,
+   "centsPerHour": 800,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-600-lucas-ave",
+   "block": "600 LUCAS AVE",
+   "lat": 34.052374,
+   "lng": -118.26518,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 14,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-600-st-paul-ave",
+   "block": "600 ST PAUL AVE",
+   "lat": 34.052705,
+   "lng": -118.261283,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 13,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-600-wilshire-blvd",
+   "block": "600 WILSHIRE BLVD",
+   "lat": 34.048294,
+   "lng": -118.256639,
+   "centsPerHour": 700,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-601-beaudry-ave",
+   "block": "601 BEAUDRY AVE",
+   "lat": 34.051332,
+   "lng": -118.261912,
+   "centsPerHour": 150,
+   "limitMinutes": 30,
+   "spaces": 4,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-601-bixel-st",
+   "block": "601 BIXEL ST",
+   "lat": 34.053064,
+   "lng": -118.262917,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 15,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-601-grand-ave",
+   "block": "601 GRAND AVE",
+   "lat": 34.048201,
+   "lng": -118.25589,
+   "centsPerHour": 800,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-601-hope-st",
+   "block": "601 HOPE ST",
+   "lat": 34.049205,
+   "lng": -118.256699,
+   "centsPerHour": 700,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-601-st-paul-ave",
+   "block": "601 ST PAUL AVE",
+   "lat": 34.052551,
+   "lng": -118.261629,
+   "centsPerHour": 150,
+   "limitMinutes": 60,
+   "spaces": 18,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-601-wilshire-blvd",
+   "block": "601 WILSHIRE BLVD",
+   "lat": 34.048545,
+   "lng": -118.256708,
+   "centsPerHour": 700,
+   "limitMinutes": 120,
+   "spaces": 4,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-651-grand-ave",
+   "block": "651 GRAND AVE",
+   "lat": 34.047794,
+   "lng": -118.25631,
+   "centsPerHour": 700,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-651-lucas-ave",
+   "block": "651 LUCAS AVE",
+   "lat": 34.05194,
+   "lng": -118.265616,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-700-figueroa-st",
+   "block": "700 FIGUEROA ST",
+   "lat": 34.048681,
+   "lng": -118.260413,
+   "centsPerHour": 400,
+   "limitMinutes": 240,
+   "spaces": 3,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-700-flower-st",
+   "block": "700 FLOWER ST",
+   "lat": 34.048136,
+   "lng": -118.259162,
+   "centsPerHour": 500,
+   "limitMinutes": 120,
+   "spaces": 11,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-700-garland-ave",
+   "block": "700 GARLAND AVE",
+   "lat": 34.050928,
+   "lng": -118.266741,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 16,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-700-hope-st",
+   "block": "700 HOPE ST",
+   "lat": 34.047271,
+   "lng": -118.25824,
+   "centsPerHour": 700,
+   "limitMinutes": 120,
+   "spaces": 10,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-700-wilshire-blvd",
+   "block": "700 WILSHIRE BLVD",
+   "lat": 34.049008,
+   "lng": -118.257802,
+   "centsPerHour": 700,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-701-garland-ave",
+   "block": "701 GARLAND AVE",
+   "lat": 34.051443,
+   "lng": -118.266569,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 3,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-701-grand-ave",
+   "block": "701 GRAND AVE",
+   "lat": 34.046351,
+   "lng": -118.257589,
+   "centsPerHour": 400,
+   "limitMinutes": 120,
+   "spaces": 2,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-800-figueroa-st",
+   "block": "800 FIGUEROA ST",
+   "lat": 34.046884,
+   "lng": -118.262022,
+   "centsPerHour": 150,
+   "limitMinutes": 120,
+   "spaces": 10,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-800-flower-st",
+   "block": "800 FLOWER ST",
+   "lat": 34.046717,
+   "lng": -118.260462,
+   "centsPerHour": 700,
+   "limitMinutes": 120,
+   "spaces": 12,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-800-grand-ave",
+   "block": "800 GRAND AVE",
+   "lat": 34.045017,
+   "lng": -118.258593,
+   "centsPerHour": 100,
+   "limitMinutes": 240,
+   "spaces": 3,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-800-hope-st",
+   "block": "800 HOPE ST",
+   "lat": 34.045803,
+   "lng": -118.259621,
+   "centsPerHour": 100,
+   "limitMinutes": 240,
+   "spaces": 17,
+   "serves": [
+    "figat7th"
+   ]
+  },
+  {
+   "id": "meter-downtown-la-800-olive-st",
+   "block": "800 OLIVE ST",
+   "lat": 34.044397,
+   "lng": -118.257495,
+   "centsPerHour": 800,
+   "limitMinutes": 120,
+   "spaces": 5,
+   "serves": [
+    "figat7th"
+   ]
+  }
+ ]
+}

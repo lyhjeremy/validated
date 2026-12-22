@@ -1,0 +1,114 @@
+{
+ "place": {
+  "id": "r6167671",
+  "name": "Hobie Beach",
+  "kind": "beach",
+  "city": "Unincorporated",
+  "lat": 34.50122,
+  "lng": -118.61198
+ },
+ "report": {
+  "status": "published",
+  "reason": "Two official pages list Castaic Lake vehicle entry fees. Neither mentions Hobie Beach by name; a 2017 Weekend Sherpa story places it at Castaic Lake, past South Beach on the way to Paradise Cove. The fees are therefore recreation-area entry fees, not a Hobie Beach lot rate. That story's $11 parking figure is old and has been left out of the rules.",
+  "sources": [
+   {
+    "url": "https://www.castaiclake.com/lake-hours-fees",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://parks.lacounty.gov/castaic-lake-state-recreation-area-2/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.weekendsherpa.com/stories/escaping-summer-heat-at-castaic-lake",
+    "sourceType": "press",
+    "date": "2017-08-17"
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Daily vehicle entry to Castaic Lake Recreation Area is $15.",
+    "kind": "rate",
+    "url": "https://parks.lacounty.gov/castaic-lake-state-recreation-area-2/",
+    "quote": "$15.00 Daily"
+   },
+   {
+    "summary": "Daily entry for a senior (65+) or disabled vehicle is $8.",
+    "kind": "rate",
+    "url": "https://www.castaiclake.com/lake-hours-fees",
+    "quote": "Senior/Disabled Vehicle — $8"
+   },
+   {
+    "summary": "Daily RV entry is $23.",
+    "kind": "rate",
+    "url": "https://www.castaiclake.com/lake-hours-fees",
+    "quote": "RV — $23"
+   },
+   {
+    "summary": "The entry kiosk does not accept bills larger than $20.",
+    "kind": "limit",
+    "url": "https://www.castaiclake.com/lake-hours-fees",
+    "quote": "BILLS LARGER THAN $20.00 ARE NOT ACCEPTED."
+   },
+   {
+    "summary": "The lake is closed Mondays and Tuesdays until further notice.",
+    "kind": "limit",
+    "url": "https://www.castaiclake.com/lake-hours-fees",
+    "quote": "Castaic Lake will be closed on Mondays and Tuesdays until further notice."
+   },
+   {
+    "summary": "The park may close on busy summer weekends when it reaches capacity.",
+    "kind": "limit",
+    "url": "https://www.castaiclake.com/lake-hours-fees",
+    "quote": "During busy summer weekends, the park may close when maximum capacity is reached."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "missing",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 3890,
+  "cache_read_input_tokens": 12982,
+  "output_tokens": 1556,
+  "output_tokens_details": {
+   "thinking_tokens": 254
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3890,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 887,
+    "cache_read_input_tokens": 5135,
+    "cache_creation_input_tokens": 401,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 401
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 56338,
+ "listUsd": 0.0508623
+}

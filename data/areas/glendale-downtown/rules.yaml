@@ -1,0 +1,70 @@
+rates:
+- id: galleria-rate
+  facilityId: galleria-garages
+  days: &id001
+  - sun
+  - mon
+  - tue
+  - wed
+  - thu
+  - fri
+  - sat
+  segments:
+  - kind: flat
+    throughMinutes: 720
+    totalCents: 0
+  evidenceIds:
+  - galleria-official
+- id: glendale-city-rate
+  facilityId: glendale-city-garages
+  days: *id001
+  segments:
+  - kind: flat
+    throughMinutes: 90
+    totalCents: 0
+  - kind: increment
+    everyMinutes: 60
+    addCents: 300
+    throughMinutes: 1440
+  dailyMaxCents: 1500
+  evidenceIds:
+  - glendale-city-official
+- id: americana-rate
+  facilityId: americana-garage
+  days: *id001
+  segments:
+  - kind: flat
+    throughMinutes: 60
+    totalCents: 500
+  - kind: flat
+    throughMinutes: 120
+    totalCents: 1300
+  claimKey: americana-self
+  evidenceIds:
+  - americana-parkopedia
+  - americana-review-14
+- id: americana-rate-14
+  facilityId: americana-garage
+  days: *id001
+  segments:
+  - kind: flat
+    throughMinutes: 150
+    totalCents: 1400
+  claimKey: americana-self
+  evidenceIds:
+  - americana-review-14-claim
+validations:
+- id: americana-restaurant
+  facilityId: americana-garage
+  merchantId: americana-restaurants
+  requirement:
+    kind: other
+  coveredMinutes: 120
+  coveredTotalCents: 0
+  overstay: void
+  stackable: false
+  howTo: Ask the restaurant to validate.
+  evidenceIds:
+  - americana-void-yelp
+  - americana-void-review
+limits: []

@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "r6941830",
+  "name": "Tawa Gateway",
+  "kind": "mall",
+  "city": "San Gabriel",
+  "lat": 34.07815,
+  "lng": -118.10132,
+  "address": "140 West Valley Boulevard",
+  "website": "https://tawagateway.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no page stating visitor parking rates, free parking, validation or time limits for Tawa Gateway. The official homepage (https://tawagateway.com/) showed no parking information. A coloradoboulevard.net article and an artdelreyrealty.com blog post had no parking rules either. A Business Wire release from 2026 returned HTTP 403, so it was not checked. Search summaries mentioned a private lot and a space count from a 2022 site plan, but neither is a visitor parking rule. This does not mean parking is free. Check with the center directly before visiting; the official homepage lists (714) 266-1688.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4929,
+  "cache_read_input_tokens": 14815,
+  "output_tokens": 1008,
+  "output_tokens_details": {
+   "thinking_tokens": 108
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4929,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 254,
+    "cache_read_input_tokens": 6249,
+    "cache_creation_input_tokens": 326,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 326
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 18781,
+ "listUsd": 0.057535100000000006
+}

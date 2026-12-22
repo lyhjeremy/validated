@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "w107752278",
+  "name": "SouthBay Pavilion",
+  "kind": "shopping_area",
+  "city": "Carson",
+  "lat": 33.84399,
+  "lng": -118.26122,
+  "address": "20700 Avalon Boulevard",
+  "website": "https://www.southbaypavilion.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "The official SouthBay Pavilion home and directions pages that I read showed no parking information. Search summaries of directory and listing sites, including Roadtrippers, described parking as free. The Roadtrippers page and an eventsincalifornia.com page both returned HTTP 403, so I could not confirm that wording on either page. I found no stated time limit, rate or validation rule. All 4 page reads are used. The mall's phone number on its directions page is (310) 366-6636.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4882,
+  "cache_read_input_tokens": 14373,
+  "output_tokens": 1038,
+  "output_tokens_details": {
+   "thinking_tokens": 206
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4882,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 323,
+    "cache_read_input_tokens": 5981,
+    "cache_creation_input_tokens": 547,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 547
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 17392,
+ "listUsd": 0.0555818
+}

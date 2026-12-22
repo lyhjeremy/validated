@@ -1,0 +1,58 @@
+{
+ "place": {
+  "id": "w649268639",
+  "name": "Los Angeles International Airport",
+  "kind": "airport",
+  "city": "Los Angeles",
+  "lat": 33.94215,
+  "lng": -118.40883,
+  "address": "1 World Way",
+  "website": "https://www.flylax.com"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "All four page reads of official LAX parking pages (parking.flylax.com terminal and economy pages, sandd.flylax.com/parking and www.flylax.com/parking) returned HTTP 403, so no sentence could be copied word for word. A search summary attributed these Central Terminal Area rates to official flylax.com pages: $9 for the first hour, $7 per 30 minutes after that and a $60 daily maximum. It also showed conflicting free grace periods of 10 and 15 minutes. These figures are unverified, so no rules are reported. Check the rates posted at the lot entrance or on flylax.com.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "accepted": [],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 2685,
+  "cache_read_input_tokens": 12599,
+  "output_tokens": 1030,
+  "output_tokens_details": {
+   "thinking_tokens": 206
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2685,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 346,
+    "cache_read_input_tokens": 4342,
+    "cache_creation_input_tokens": 307,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 307
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 14490,
+ "listUsd": 0.0340779
+}

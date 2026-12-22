@@ -1,0 +1,24 @@
+- id: ovation-base
+  sourceType: official
+  title: Ovation Hollywood visit page
+  url: https://www.ovationhollywood.com/visit
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: $2.50 every 20 minutes, $25 maximum.
+- id: ovation-v2
+  sourceType: official
+  title: Ovation Hollywood visit page
+  url: https://www.ovationhollywood.com/visit
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: $3 for up to 2 hours with validation, then the regular rate.
+- id: ovation-v4
+  sourceType: official
+  title: Ovation Hollywood visit page
+  url: https://www.ovationhollywood.com/visit
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: $3 for up to 4 hours at TCL and listed venues. Dolby Theatre does not validate.

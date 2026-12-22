@@ -1,0 +1,114 @@
+{
+ "place": {
+  "id": "r9671838",
+  "name": "Manhattan Village Mall",
+  "kind": "mall",
+  "city": "Manhattan Beach",
+  "lat": 33.89952,
+  "lng": -118.39411,
+  "website": "https://www.shopmanhattanvillage.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The mall's official amenities page says self-parking is complimentary and lists a $20 valet at the South Garage during select Friday and Saturday hours; it does not give those hours. The official pages I read state no time limit or validation rule. A third-party listing shows a 2-hour limit, but I did not open or verify it, so it is left out. BOA Steakhouse/Sushi Roku valet is mentioned without a price.",
+  "sources": [
+   {
+    "url": "https://www.shopmanhattanvillage.com/amenities/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "free",
+    "url": "https://www.shopmanhattanvillage.com/amenities/",
+    "quote": "Complimentary self-parking.",
+    "lot": "Self-parking"
+   },
+   {
+    "kind": "rate",
+    "url": "https://www.shopmanhattanvillage.com/amenities/",
+    "quote": "Valet parking is available at the South Garage for $20 select afternoon/evening hours Friday and Saturday.",
+    "lot": "South Garage valet",
+    "days": [
+     "fri",
+     "sat"
+    ],
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 1440,
+      "totalCents": 2000
+     }
+    ]
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok"
+ ],
+ "accepted": [
+  {
+   "lot": "Self-parking",
+   "url": "https://www.shopmanhattanvillage.com/amenities/",
+   "quote": "Complimentary self-parking.",
+   "kind": "free"
+  },
+  {
+   "lot": "South Garage valet",
+   "url": "https://www.shopmanhattanvillage.com/amenities/",
+   "quote": "Valet parking is available at the South Garage for $20 select afternoon/evening hours Friday and Saturday.",
+   "days": [
+    "fri",
+    "sat"
+   ],
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "flat",
+     "throughMinutes": 1440,
+     "totalCents": 2000
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 4752,
+  "cache_read_input_tokens": 9168,
+  "output_tokens": 1113,
+  "output_tokens_details": {
+   "thinking_tokens": 189
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4752,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 576,
+    "cache_read_input_tokens": 4547,
+    "cache_creation_input_tokens": 2169,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2169
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 30359,
+ "listUsd": 0.05732230000000001
+}

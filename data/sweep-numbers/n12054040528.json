@@ -1,0 +1,113 @@
+{
+ "place": {
+  "id": "n12054040528",
+  "name": "Cinépolis Luxury Cinemas Inglewood IMAX",
+  "kind": "cinema",
+  "city": "Inglewood",
+  "lat": 33.94635,
+  "lng": -118.34307,
+  "address": "1233 District Drive",
+  "website": "https://www.cinepolisusa.com/our-theaters/g01u0-cinepolis-inglewood-imax/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The official Hollywood Park parking page lists a Cinepolis validation rate and a general daily rate. It also says $5 for each additional half hour (or fraction thereof) after the free period, with a $30 daily maximum and lost tickets charged that maximum. Those charges are left out of the rules because no single quoted sentence holds all the prices and times. The Cinépolis theater pages returned HTTP 403. A search summary of the theater's page pointed to Parking Structure 2 (Prairie Ave and 97th Street), but I could not read that page to confirm it. The quotes come from the page reader's extraction of the Hollywood Park page, which shows no date.",
+  "sources": [
+   {
+    "url": "https://hollywoodparkca.com/parking",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "validation",
+    "url": "https://hollywoodparkca.com/parking",
+    "quote": "$0 for the first 3 Hours (or fraction thereof) with Cinepolis validation",
+    "lot": "Hollywood Park retail district parking",
+    "merchant": "Cinepolis",
+    "coveredMinutes": 180,
+    "coveredTotalCents": 0
+   },
+   {
+    "kind": "rate",
+    "url": "https://hollywoodparkca.com/parking",
+    "quote": "Free for the first 60 Minutes",
+    "lot": "Hollywood Park retail district parking",
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 60,
+      "totalCents": 0
+     }
+    ]
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok"
+ ],
+ "accepted": [
+  {
+   "lot": "Hollywood Park retail district parking",
+   "url": "https://hollywoodparkca.com/parking",
+   "quote": "$0 for the first 3 Hours (or fraction thereof) with Cinepolis validation",
+   "kind": "validation",
+   "merchant": "Cinepolis",
+   "coveredMinutes": 180,
+   "coveredTotalCents": 0
+  },
+  {
+   "lot": "Hollywood Park retail district parking",
+   "url": "https://hollywoodparkca.com/parking",
+   "quote": "Free for the first 60 Minutes",
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "flat",
+     "throughMinutes": 60,
+     "totalCents": 0
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4533,
+  "cache_read_input_tokens": 15260,
+  "output_tokens": 2010,
+  "output_tokens_details": {
+   "thinking_tokens": 831
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4533,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1283,
+    "cache_read_input_tokens": 5729,
+    "cache_creation_input_tokens": 768,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 768
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 42851,
+ "listUsd": 0.0551735
+}

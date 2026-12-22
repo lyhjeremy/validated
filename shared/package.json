@@ -1,0 +1,1 @@
+{"name":"@validated/shared","private":true,"type":"module","exports":{"./engine":"./engine/index.ts","./schemas":"./schemas/index.ts"},"dependencies":{"zod":"^4.6.7"}}

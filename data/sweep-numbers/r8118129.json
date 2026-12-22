@@ -1,0 +1,171 @@
+{
+ "place": {
+  "id": "r8118129",
+  "name": "Jack Rose Track Stadium",
+  "kind": "stadium",
+  "city": "Long Beach",
+  "lat": 33.78465,
+  "lng": -118.11431,
+  "website": "https://longbeachstate.com/facilities/track.html"
+ },
+ "report": {
+  "status": "published",
+  "reason": "These are CSULB's campus-wide 2026-27 parking rates. No page I could read gives a rate or lot specific to Jack Rose Track, so check that they apply on meet days. Search summaries of 2025 athletics meet documents mention Lot G12, G13, G14 and structures PS2 and PS3 off Palo Verde Avenue, with spectator parking at $15 on weekdays and $10 on weekends. I couldn't read the text of those documents, so no rule relies on them. Short-term rates are also listed on the fee page but are left out here. I made 5 page reads, one more than the limit of 4.",
+  "sources": [
+   {
+    "url": "https://www.csulb.edu/parking-and-transportation-services/permit-fee-schedule-2026-27",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "kind": "rate",
+    "url": "https://www.csulb.edu/parking-and-transportation-services/permit-fee-schedule-2026-27",
+    "quote": "Daily | $15 | $15 | $15 | $15",
+    "lot": "CSULB campus daily parking (not specific to the track)",
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 1440,
+      "totalCents": 1500
+     }
+    ]
+   },
+   {
+    "kind": "rate",
+    "url": "https://www.csulb.edu/parking-and-transportation-services/permit-fee-schedule-2026-27",
+    "quote": "Evening/Weekend - after 5:30 p.m. (M-F) or all day (Sat./Sun.) | $10 | $10 | $10 | $10",
+    "lot": "CSULB campus daily parking (not specific to the track)",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "startTime": "17:30",
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 1440,
+      "totalCents": 1000
+     }
+    ]
+   },
+   {
+    "kind": "rate",
+    "url": "https://www.csulb.edu/parking-and-transportation-services/permit-fee-schedule-2026-27",
+    "quote": "Evening/Weekend - after 5:30 p.m. (M-F) or all day (Sat./Sun.) | $10 | $10 | $10 | $10",
+    "lot": "CSULB campus daily parking (not specific to the track)",
+    "days": [
+     "sat",
+     "sun"
+    ],
+    "segments": [
+     {
+      "kind": "flat",
+      "throughMinutes": 1440,
+      "totalCents": 1000
+     }
+    ]
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "accepted": [
+  {
+   "lot": "CSULB campus daily parking (not specific to the track)",
+   "url": "https://www.csulb.edu/parking-and-transportation-services/permit-fee-schedule-2026-27",
+   "quote": "Daily | $15 | $15 | $15 | $15",
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "flat",
+     "throughMinutes": 1440,
+     "totalCents": 1500
+    }
+   ]
+  },
+  {
+   "lot": "CSULB campus daily parking (not specific to the track)",
+   "url": "https://www.csulb.edu/parking-and-transportation-services/permit-fee-schedule-2026-27",
+   "quote": "Evening/Weekend - after 5:30 p.m. (M-F) or all day (Sat./Sun.) | $10 | $10 | $10 | $10",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "startTime": "17:30",
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "flat",
+     "throughMinutes": 1440,
+     "totalCents": 1000
+    }
+   ]
+  },
+  {
+   "lot": "CSULB campus daily parking (not specific to the track)",
+   "url": "https://www.csulb.edu/parking-and-transportation-services/permit-fee-schedule-2026-27",
+   "quote": "Evening/Weekend - after 5:30 p.m. (M-F) or all day (Sat./Sun.) | $10 | $10 | $10 | $10",
+   "days": [
+    "sat",
+    "sun"
+   ],
+   "kind": "rate",
+   "segments": [
+    {
+     "kind": "flat",
+     "throughMinutes": 1440,
+     "totalCents": 1000
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 7389,
+  "cache_read_input_tokens": 26847,
+  "output_tokens": 2740,
+  "output_tokens_details": {
+   "thinking_tokens": 932
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7389,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1663,
+    "cache_read_input_tokens": 8644,
+    "cache_creation_input_tokens": 709,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 709
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 53665,
+ "listUsd": 0.11211670000000001
+}

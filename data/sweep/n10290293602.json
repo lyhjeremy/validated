@@ -1,0 +1,77 @@
+{
+ "place": {
+  "id": "n10290293602",
+  "name": "Raymond M. Alf Museum of Paleontology",
+  "kind": "museum",
+  "city": "Claremont",
+  "lat": 34.12352,
+  "lng": -117.73885,
+  "address": "1175 West Baseline Road",
+  "website": "https://www.alfmuseum.org/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "The museum's visit and tour information pages give no parking price, time limit or validation for regular visits. The visit page only says visitors must check in at The Webb Schools security kiosk in the main parking lot with a valid picture ID. The only official parking statements I found are for past one-day Fossil Fest events: 'Free parking, spaces limited' (February 21, 2026), and free parking in the lower lot with the upper lot for drop-off and accessible parking only (March 8, 2025). These may not apply on ordinary days. Contact the museum to confirm, at (909) 624-2798 or info@alfmuseum.org (contact details as shown in search results).",
+  "sources": [
+   {
+    "url": "https://www.alfmuseum.org/visit/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.alfmuseum.org/events/fossilfest2026/",
+    "sourceType": "official",
+    "date": "2026-02-21"
+   },
+   {
+    "url": "https://www.alfmuseum.org/events/fossil-fest-2025/",
+    "sourceType": "official",
+    "date": "2025-03-08"
+   },
+   {
+    "url": "https://www.alfmuseum.org/education/tour-information/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 5092,
+  "cache_read_input_tokens": 15100,
+  "output_tokens": 1607,
+  "output_tokens_details": {
+   "thinking_tokens": 497
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5092,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 867,
+    "cache_read_input_tokens": 6179,
+    "cache_creation_input_tokens": 559,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 559
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 26960,
+ "listUsd": 0.063612
+}

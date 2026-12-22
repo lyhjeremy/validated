@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n1011108775",
+  "name": "GW Supermarket",
+  "kind": "supermarket",
+  "city": "Monterey Park",
+  "lat": 34.06723,
+  "lng": -118.13484,
+  "address": "421 North Atlantic Boulevard",
+  "website": "https://www.gw-supermarket.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no page I could read that states a parking rule for GW Supermarket at 421 N Atlantic Blvd. The official website returned only the page title, and the atly.com directory page had no sentence about this store's parking. The LoopNet listing for Mar Plaza (419-423 N Atlantic Blvd) and the MapQuest store page both returned HTTP 403. A search summary said the LoopNet listing mentions a shared surface lot and free parking, but I couldn't read the page to confirm or quote it, so I haven't treated it as a rule. Whether parking is free, time-limited or validated is unconfirmed.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4339,
+  "cache_read_input_tokens": 13346,
+  "output_tokens": 1084,
+  "output_tokens_details": {
+   "thinking_tokens": 167
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4339,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 369,
+    "cache_read_input_tokens": 5499,
+    "cache_creation_input_tokens": 486,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 486
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 16961,
+ "listUsd": 0.0536846
+}

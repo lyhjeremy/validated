@@ -1,0 +1,77 @@
+{
+ "place": {
+  "id": "n13462996032",
+  "name": "Ramona Museum of California History",
+  "kind": "museum",
+  "city": "San Gabriel",
+  "lat": 34.09736,
+  "lng": -118.10884,
+  "address": "339 South Mission Drive",
+  "website": "https://www.ramonaparlor.org/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "The official Ramona Parlor #109 pages I read (home, museum, accessibility and contact) showed no parking information. A search summary said a travel blog mentions free on-site parking, but I did not open that page to check it, and I found no official or second independent confirmation. Free museum admission does not mean parking is free.",
+  "sources": [
+   {
+    "url": "https://www.ramonaparlor.org/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.ramonaparlor.org/museum.html",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.ramonaparlor.org/accessibility.html",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.ramonaparlor.org/contact-us.html",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 5204,
+  "cache_read_input_tokens": 14812,
+  "output_tokens": 1093,
+  "output_tokens_details": {
+   "thinking_tokens": 182
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5204,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 325,
+    "cache_read_input_tokens": 6427,
+    "cache_creation_input_tokens": 423,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 423
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 22708,
+ "listUsd": 0.058691900000000005
+}

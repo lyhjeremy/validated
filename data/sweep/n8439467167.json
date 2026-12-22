@@ -1,0 +1,82 @@
+{
+ "place": {
+  "id": "n8439467167",
+  "name": "Sony Pictures Studio Tour",
+  "kind": "attraction",
+  "city": "Culver City",
+  "lat": 34.01615,
+  "lng": -118.40373,
+  "website": "https://www.sonypicturesstudiostours.com/tours.html"
+ },
+ "report": {
+  "status": "published",
+  "reason": "Two independent pages, the Los Angeles tourism board listing and a third-party tour guide, both say parking is free. The official tour page I read says nothing about parking. The official directions PDF could not be read as text, so free parking is not confirmed by the studio itself. Check when booking.",
+  "sources": [
+   {
+    "url": "https://www.discoverlosangeles.com/things-to-do/sony-pictures-studios",
+    "sourceType": "directory",
+    "date": null
+   },
+   {
+    "url": "https://hollywoodstudiotours.com/guides/sony-pictures-studio-tour-guide/",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Parking is listed as free (self parking).",
+    "kind": "free",
+    "url": "https://www.discoverlosangeles.com/things-to-do/sony-pictures-studios",
+    "quote": "Free parking."
+   },
+   {
+    "summary": "Tour visitors park free in the Overland Parking Structure, 3990 Overland Ave, Culver City.",
+    "kind": "free",
+    "url": "https://hollywoodstudiotours.com/guides/sony-pictures-studio-tour-guide/",
+    "quote": "Parking is free in the Overland Parking Structure at 3990 Overland Ave in Culver City, as stated on the official site."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 5671,
+  "cache_read_input_tokens": 20715,
+  "output_tokens": 1319,
+  "output_tokens_details": {
+   "thinking_tokens": 216
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5671,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 495,
+    "cache_read_input_tokens": 6584,
+    "cache_creation_input_tokens": 733,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 733
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 46208,
+ "listUsd": 0.0727318
+}

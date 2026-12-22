@@ -1,0 +1,56 @@
+- id: grove-garage
+  areaId: grove-fairfax
+  name: The Grove parking structure
+  kind: garage
+  access: public
+  serves:
+  - the-grove
+  - farmers-market
+  entrances:
+  - name: Farmers Market Place
+    lat: 34.0729
+    lng: -118.3585
+    address: Farmers Market Place, off Fairfax Ave
+  - name: The Grove Drive
+    lat: 34.0743
+    lng: -118.3563
+    address: The Grove Drive
+  walkMinutes:
+    the-grove: 3
+- id: farmers-market-lot
+  areaId: grove-fairfax
+  name: Farmers Market lots
+  kind: lot
+  access: public
+  serves:
+  - farmers-market
+  - the-grove
+  entrances:
+  - name: Surface lots
+    lat: 34.0722
+    lng: -118.3604
+    address: 6333 W 3rd St
+  walkMinutes:
+    farmers-market: 2
+    the-grove: 4
+- id: ross-lot
+  areaId: grove-fairfax
+  name: Ross lot, 6298 W 3rd St
+  kind: lot
+  access: customers_only
+  serves:
+  - the-grove
+  - farmers-market
+  - ross-third-street
+  entrances:
+  - name: Lot
+    lat: 34.0711
+    lng: -118.3589
+    address: 6298 W 3rd St
+  walkMinutes:
+    the-grove: 4
+    farmers-market: 4
+    ross-third-street: 1
+  customerOf:
+  - ross-third-street
+  grayArea: true

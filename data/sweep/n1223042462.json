@@ -1,0 +1,84 @@
+{
+ "place": {
+  "id": "n1223042462",
+  "name": "Superman: Escape from Krypton",
+  "kind": "attraction",
+  "city": "Unincorporated",
+  "lat": 34.42412,
+  "lng": -118.59807,
+  "website": "https://www.sixflags.com/magicmountain/attractions/superman-escape-krypton"
+ },
+ "report": {
+  "status": "published",
+  "reason": "Superman: Escape from Krypton is a ride inside Six Flags Magic Mountain, so these are the park's parking terms from its official parking page. The ride page itself has no parking information. Prices are 'starting from' and may change. Search summaries showed $40 general and $60 preferred, but the official page as fetched showed $42 and $62. The page reader returned the price label, amount and tax note as separate fragments, so each rate quote is only the amount.",
+  "sources": [
+   {
+    "url": "https://www.sixflags.com/magicmountain/parking",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Daily General Parking at Six Flags Magic Mountain starts from $42, plus applicable tax.",
+    "kind": "rate",
+    "url": "https://www.sixflags.com/magicmountain/parking",
+    "quote": "$42"
+   },
+   {
+    "summary": "Daily Preferred Parking starts from $62, plus applicable tax.",
+    "kind": "rate",
+    "url": "https://www.sixflags.com/magicmountain/parking",
+    "quote": "$62"
+   },
+   {
+    "summary": "The park advertises free parking with a membership or season pass. Check which pass tiers include it before relying on this.",
+    "kind": "free",
+    "url": "https://www.sixflags.com/magicmountain/parking",
+    "quote": "Unlimited visits, free parking, exclusive benefits & more!"
+   }
+  ]
+ },
+ "checks": [
+  "missing",
+  "missing",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 5260,
+  "cache_read_input_tokens": 22983,
+  "output_tokens": 1907,
+  "output_tokens_details": {
+   "thinking_tokens": 641
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5260,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 776,
+    "cache_read_input_tokens": 6461,
+    "cache_creation_input_tokens": 445,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 445
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 49443,
+ "listUsd": 0.0694299
+}

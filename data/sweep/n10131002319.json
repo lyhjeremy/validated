@@ -1,0 +1,72 @@
+{
+ "place": {
+  "id": "n10131002319",
+  "name": "Trader Joe's",
+  "kind": "supermarket",
+  "city": "West Hollywood",
+  "lat": 34.09056,
+  "lng": -118.34901,
+  "address": "7310 Santa Monica Boulevard",
+  "website": "https://locations.traderjoes.com/ca/west-hollywood/40/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no parking rule for 7310 Santa Monica Blvd that I could confirm on a page I read. The official Trader Joe's store page has no parking text. Beverly Press (May 4, 2017) reports that the store reopened in the Movietown Square project, but the page reading showed no parking terms in the article. SpotAngels does not give the street address of the store it covers, and the ParkMe page showed only a login screen. Search summaries of directory and review listings mention a free first hour in an underground garage. I did not read those pages (the page-read limit was used up, and Yelp is excluded), so this is unverified and not listed as a rule. Check the posted signs or call the store at 323-969-8048.",
+  "sources": [
+   {
+    "url": "https://locations.traderjoes.com/ca/west-hollywood/40/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://beverlypress.com/2017/05/movietown-square-project-is-ready-for-its-close-up/",
+    "sourceType": "press",
+    "date": "2017-05-04"
+   },
+   {
+    "url": "https://www.spotangels.com/west-hollywood/trader-joe's-parking",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 7896,
+  "cache_read_input_tokens": 29368,
+  "output_tokens": 1590,
+  "output_tokens_details": {
+   "thinking_tokens": 268
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7896,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 530,
+    "cache_read_input_tokens": 7962,
+    "cache_creation_input_tokens": 1580,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1580
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 39578,
+ "listUsd": 0.1013975
+}

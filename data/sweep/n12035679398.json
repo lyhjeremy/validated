@@ -1,0 +1,62 @@
+{
+ "place": {
+  "id": "n12035679398",
+  "name": "Target",
+  "kind": "department_store",
+  "city": "Commerce",
+  "lat": 34.01786,
+  "lng": -118.15065,
+  "address": "5600 Whittier Boulevard",
+  "website": "https://www.target.com/sl/commerce/189"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no page stating any parking rule for the Target at 5600 Whittier Boulevard, including whether parking is free, time limits or validation. Target's official store page gives the address and phone number but says nothing about parking. The LoopNet and MapQuest pages refused access (HTTP 403), and the Bravo Sierra directory page returned HTTP 404. Search summaries mentioned a large lot, but that doesn't establish any parking rule. Calling the store at (323) 725-1121, the number on the official page, would be the way to confirm.",
+  "sources": [
+   {
+    "url": "https://www.target.com/sl/commerce/189",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 5785,
+  "cache_read_input_tokens": 19979,
+  "output_tokens": 1048,
+  "output_tokens_details": {
+   "thinking_tokens": 65
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5785,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 248,
+    "cache_read_input_tokens": 6097,
+    "cache_creation_input_tokens": 1334,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1334
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 20416,
+ "listUsd": 0.0722732
+}

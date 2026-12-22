@@ -1,0 +1,33 @@
+- id: smo-table
+  sourceType: official
+  title: City of Santa Monica rate table
+  url: https://www.santamonica.gov/media/Parking/Parking%20Prices/Approved%20Pricing%20Table%20-%20FINAL%20RATES.pdf
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: 'Weekdays: $1 to 90 minutes, $3 to 3 hours, $10 to 5 hours, $20 all day.'
+- id: smo-press
+  sourceType: official
+  title: City of Santa Monica announcement
+  url: https://www.santamonica.gov/press/2026/03/26/santa-monica-launches-comprehensive-economic-revitalization-strategy
+  observedOn: '2026-03-26'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: 90 minutes for $1 downtown.
+- id: smo-guide
+  sourceType: press
+  title: Santa Monica parking guide
+  url: https://samoscoop.com/blog/santa-monica-parking-guide/
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Same weekday rates.
+  undated: true
+- id: smo-table-weekend
+  sourceType: official
+  title: City of Santa Monica rate table
+  url: https://www.santamonica.gov/media/Parking/Parking%20Prices/Approved%20Pricing%20Table%20-%20FINAL%20RATES.pdf
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: 'Weekends: $1 to 90 minutes, $4 to 3 hours, $12 to 5 hours, $22 all day.'

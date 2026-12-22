@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n10028517391",
+  "name": "El Marlin Seafood Store",
+  "kind": "supermarket",
+  "city": "Pico Rivera",
+  "lat": 33.95412,
+  "lng": -118.09908,
+  "address": "9551 Telegraph Road",
+  "website": "https://elmarlinseafood.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no parking statement for El Marlin Seafood Store at 9551 Telegraph Road. The official home, About and Contact pages and an Atly listing don't mention parking, and one web search turned up no parking rules for this address. This doesn't show whether parking is free, paid or limited. The store's site lists 1-562-844-0342 if you want to ask.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3597,
+  "cache_read_input_tokens": 8642,
+  "output_tokens": 697,
+  "output_tokens_details": {
+   "thinking_tokens": 48
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3597,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 166,
+    "cache_read_input_tokens": 4645,
+    "cache_creation_input_tokens": 598,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 598
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 12964,
+ "listUsd": 0.036324499999999996
+}

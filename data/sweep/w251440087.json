@@ -1,0 +1,78 @@
+{
+ "place": {
+  "id": "w251440087",
+  "name": "The Exchange Parking Structure",
+  "kind": "public_parking",
+  "city": "Glendale",
+  "lat": 34.14715,
+  "lng": -118.25424,
+  "address": "115 North Artsakh Avenue",
+  "website": "https://www.glendaleca.gov/government/departments/public-works/engineering/parking-information/downtown-parking-meters-hours-pricing"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "The City of Glendale pages I tried to open, including the website you gave, returned HTTP 403, so I read no official page. Only one page could be read: the downtown association's parking page, which I classed as a directory. It states 90 minutes free, then $3/hr, with a $15 daily maximum, for all three city structures including the Exchange. That is one source, short of the two agreeing independent pages required. Search result summaries also showed other figures ($2/hr with a $12 maximum, and $1 per half hour with a $9 maximum). I did not verify those on any page, so check the current rate before relying on it. The page I read does not mention validation.",
+  "sources": [
+   {
+    "url": "https://downtownglendale.com/visit/parking/",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "The first 90 minutes are free at the Exchange, Marketplace and Orange Street structures.",
+    "kind": "free",
+    "url": "https://downtownglendale.com/visit/parking/",
+    "quote": "that all offer 90 minutes of free parking, then $3/hr with a daily maximum charge of $15."
+   },
+   {
+    "summary": "After the free 90 minutes the rate is $3 per hour, up to $15 per day.",
+    "kind": "rate",
+    "url": "https://downtownglendale.com/visit/parking/",
+    "quote": "that all offer 90 minutes of free parking, then $3/hr with a daily maximum charge of $15."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 4872,
+  "cache_read_input_tokens": 19260,
+  "output_tokens": 1683,
+  "output_tokens_details": {
+   "thinking_tokens": 437
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4872,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 663,
+    "cache_read_input_tokens": 6127,
+    "cache_creation_input_tokens": 391,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 391
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 39592,
+ "listUsd": 0.06281450000000001
+}

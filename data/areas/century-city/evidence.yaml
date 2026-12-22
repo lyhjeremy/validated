@@ -1,0 +1,86 @@
+- id: cc-yelp-table
+  sourceType: forum
+  title: Yelp parking listing
+  url: https://m.yelp.com/search?cflt=parking&find_loc=Century+City%2C+Los+Angeles%2C+CA
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: First hour free, $4 at 1 hour 20 minutes, then $2 per 20 minutes, $32 maximum.
+  originId: cc-table
+  undated: true
+- id: cc-timeout-max
+  sourceType: press
+  title: Time Out Los Angeles
+  url: https://www.timeout.com/los-angeles/news/notes-from-a-valley-girl-why-the-818-does-it-better-081926
+  observedOn: '2026-08-19'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Puts Century City parking at up to $32.
+- id: cc-threads-19
+  sourceType: forum
+  title: Threads post
+  url: https://www.threads.com/@liahaberman/post/DYskgS6Eq9v/i-just-paid-for-parking-at-century-city-not-valet-just-regular-parking-for/
+  observedOn: '2026-05-23'
+  checkedOn: '2026-12-21'
+  supports: false
+  summary: A driver paid $19 for 3 hours.
+- id: cc-threads-19-claim
+  sourceType: forum
+  title: Threads post
+  url: https://www.threads.com/@liahaberman/post/DYskgS6Eq9v/i-just-paid-for-parking-at-century-city-not-valet-just-regular-parking-for/
+  observedOn: '2026-05-23'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: A driver paid $19 for 3 hours.
+- id: cc-amc-yelp
+  sourceType: forum
+  title: Yelp answers
+  url: https://www.yelp.com/biz/westfield-century-city-los-angeles-2?start=720
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: AMC validates; past the validated time the full rate applies.
+  undated: true
+- id: cc-amc-guide
+  sourceType: directory
+  title: Worth a Journey
+  url: https://worthajourney.com/shopping-malls/westfield-century-city/
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Only AMC and Gelson's validate, for 3 hours.
+  undated: true
+- id: cc-gelsons-yelp
+  sourceType: forum
+  title: Yelp answers
+  url: https://www.yelp.com/biz/westfield-century-city-los-angeles-2?start=720
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Gelson's validates with a purchase; over the time, the full rate applies.
+  undated: true
+- id: cc-gelsons-guide
+  sourceType: directory
+  title: Worth a Journey
+  url: https://worthajourney.com/shopping-malls/westfield-century-city/
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Only AMC and Gelson's validate, for 3 hours.
+  undated: true
+- id: cc-gelsons-threads
+  sourceType: forum
+  title: Threads replies
+  url: https://www.threads.com/@liahaberman/post/DYskgS6Eq9v/i-just-paid-for-parking-at-century-city-not-valet-just-regular-parking-for/
+  observedOn: '2026-05-23'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: $10 at Gelson's validates about 3 hours.
+- id: cc-gelsons-17
+  sourceType: forum
+  title: Reddit thread
+  url: https://www.reddit.com/r/LosAngeles/comments/1t8t6v1/whats_the_deal_with_parking_at_century_city_now/
+  observedOn: '2026-05-15'
+  checkedOn: '2026-12-21'
+  supports: false
+  summary: One reply says the minimum purchase is $17.

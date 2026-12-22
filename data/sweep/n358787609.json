@@ -1,0 +1,90 @@
+{
+ "place": {
+  "id": "n358787609",
+  "name": "Leo Carrillo State Beach",
+  "kind": "beach",
+  "city": "Unincorporated Santa Monica Mountains",
+  "lat": 34.04417,
+  "lng": -118.93926
+ },
+ "report": {
+  "status": "published",
+  "reason": "The official California State Parks page lists day-use parking rates and hours. The same page, read on 2026-12-22, also says the park is currently closed: \"Leo Carrillo State Park will be closed starting Tuesday, December 1.\" It cites localized flooding and debris flow and gives no reopening date. The rates and hours below may not apply until it reopens, so check the page before visiting.",
+  "sources": [
+   {
+    "url": "https://www.parks.ca.gov/?page_id=616",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Vehicle day use costs $12.00.",
+    "kind": "rate",
+    "url": "https://www.parks.ca.gov/?page_id=616",
+    "quote": "Vehicle Day Use: $12.00"
+   },
+   {
+    "summary": "Hourly parking is listed at $3.00.",
+    "kind": "rate",
+    "url": "https://www.parks.ca.gov/?page_id=616",
+    "quote": "Hourly Parking: $3.00"
+   },
+   {
+    "summary": "Rates may differ during peak season, high-demand holiday periods and weekends.",
+    "kind": "rate",
+    "url": "https://www.parks.ca.gov/?page_id=616",
+    "quote": "Special rates may apply for peak season, high demand holiday periods, and during weekends."
+   },
+   {
+    "summary": "Day-use parking hours are 8:00 AM to 10:00 PM, when the park is open.",
+    "kind": "limit",
+    "url": "https://www.parks.ca.gov/?page_id=616",
+    "quote": "Day-use parking: 8:00 AM – 10:00 PM"
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 3240,
+  "cache_read_input_tokens": 11816,
+  "output_tokens": 1049,
+  "output_tokens_details": {
+   "thinking_tokens": 180
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3240,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 691,
+    "cache_read_input_tokens": 4141,
+    "cache_creation_input_tokens": 745,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 745
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 4,
+ "ms": 51906,
+ "listUsd": 0.0403267
+}

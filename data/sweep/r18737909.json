@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "r18737909",
+  "name": "George Chevrolet",
+  "kind": "shopping_area",
+  "city": "Bellflower",
+  "lat": 33.8791,
+  "lng": -118.1414,
+  "address": "17000 Lakewood Boulevard",
+  "website": "https://www.georgechevy.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no published parking rule for George Chevrolet at 17000 Lakewood Boulevard. The official homepage, as read, says nothing about visitor parking, rates, validation or time limits. Two web searches also turned up no parking information in their summaries. I did not open the directory listings they returned, and I make no assumption about whether parking is free.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3794,
+  "cache_read_input_tokens": 8093,
+  "output_tokens": 492,
+  "output_tokens_details": {
+   "thinking_tokens": 36
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3794,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 141,
+    "cache_read_input_tokens": 4100,
+    "cache_creation_input_tokens": 1340,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1340
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 4,
+ "ms": 11701,
+ "listUsd": 0.0473439
+}

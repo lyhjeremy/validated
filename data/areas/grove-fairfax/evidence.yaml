@@ -1,0 +1,90 @@
+- id: grove-parkopedia
+  sourceType: directory
+  title: Parkopedia
+  url: https://en.parkopedia.com/parking/garage/the_grove/90036/los_angeles/
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: $5, $10, $15 for 1 to 3 hours, then $2 per 30 minutes, $35 maximum.
+  undated: true
+- id: grove-market-first-hour
+  sourceType: directory
+  title: Farmers Market visit page
+  url: https://farmersmarketla.com/visit
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: First hour in The Grove structure is $5.
+- id: grove-review-16
+  sourceType: forum
+  title: Tripadvisor review
+  url: https://www.tripadvisor.com/ShowUserReviews-g32655-d547175-r1005592371-The_Grove-Los_Angeles_California.html
+  observedOn: '2025-09-01'
+  checkedOn: '2026-12-21'
+  supports: false
+  summary: Says one minute past the AMC window cost $16.
+- id: grove-amc-yelp
+  sourceType: forum
+  title: Yelp answers
+  url: https://www.yelp.com/questions/amc-the-grove-14-is-there-parking-for-the-theatre-what-is-the-pricing-for-parking-and-does-the-t/YCMU3coNUqu6bpLZU4I4AQ
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: AMC validates up to 4 hours for $5; one minute over voids it.
+  undated: true
+- id: grove-amc-review
+  sourceType: forum
+  title: Tripadvisor review
+  url: https://www.tripadvisor.com/ShowUserReviews-g32655-d547175-r1005592371-The_Grove-Los_Angeles_California.html
+  observedOn: '2025-09-01'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: 4 hours for $5; 4:01 pays the full rate.
+- id: grove-amc-tiktok
+  sourceType: forum
+  title: TikTok topic page
+  url: https://www.tiktok.com/discover/the-grove-amc-parking-validation
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: $6 for 4 hours; a minute over voids it.
+  undated: true
+- id: grove-amc-reddit
+  sourceType: forum
+  title: Reddit thread
+  url: https://www.reddit.com/r/AskLosAngeles/comments/1jsxttv/did_i_really_just_pay_15_to_park_at_the_grove_for/
+  observedOn: '2025-04-06'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: $5 for up to four hours with AMC validation.
+- id: fm-official-base
+  sourceType: official
+  title: Farmers Market visit page
+  url: https://farmersmarketla.com/visit
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Without validation $3.50 per 15 minutes, $56 maximum.
+- id: fm-official-validated
+  sourceType: official
+  title: Farmers Market visit page
+  url: https://farmersmarketla.com/visit
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: 90 minutes free, then $4.50 for 15 minutes and $2.50 per 15, $47 maximum.
+- id: fm-official-grocer
+  sourceType: official
+  title: Farmers Market visit page
+  url: https://farmersmarketla.com/visit
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: 2 hours free with validation from select grocers.
+- id: ross-owner
+  sourceType: owner
+  title: Reported by the site owner
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Free for about 90 minutes, no gate, not overnight. No published limit found.

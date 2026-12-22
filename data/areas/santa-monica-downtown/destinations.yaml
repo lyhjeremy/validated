@@ -1,0 +1,9 @@
+- id: downtown-santa-monica
+  name: Downtown Santa Monica
+  kind: place
+  lat: 34.0165
+  lng: -118.495
+  aliases:
+  - third street promenade
+  - santa monica promenade
+  - santa monica

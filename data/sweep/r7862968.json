@@ -1,0 +1,55 @@
+{
+ "place": {
+  "id": "r7862968",
+  "name": "Pioneer Oil Refinery Park",
+  "kind": "attraction",
+  "city": "Santa Clarita",
+  "lat": 34.36964,
+  "lng": -118.51993,
+  "website": "https://www.asme.org/about-asme/who-we-are/engineering-history/landmarks/8-pioneer-oil-refinery-california-star-oil-works"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "None of the search results or pages I could read gave a parking rule (fee, time limit or validation) from an official page or from two independent reliable pages. A Signal article about construction, seen only as a search summary, says a parking lot was part of phase one, and a low-quality travel listing says parking is available. Neither says it is free or gives any limits, and I did not open either page. Two Signal articles about the June 2025 opening, which I did read, contained nothing on parking or fees. SCVNews and Hometown Station returned HTTP 403, and I found no city page with parking details. The supplied website is an ASME landmark page, which I did not open.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 6609,
+  "cache_read_input_tokens": 17568,
+  "output_tokens": 1185,
+  "output_tokens_details": {
+   "thinking_tokens": 94
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6609,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 302,
+    "cache_read_input_tokens": 7680,
+    "cache_creation_input_tokens": 575,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 575
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 21423,
+ "listUsd": 0.0806188
+}

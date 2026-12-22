@@ -1,0 +1,75 @@
+{
+ "place": {
+  "id": "n13456921079",
+  "name": "Riviera Village Farmers Market",
+  "kind": "marketplace",
+  "city": "Redondo Beach",
+  "lat": 33.81763,
+  "lng": -118.38611,
+  "website": "https://www.rivieravillagefarmersmarket.com"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The City of Redondo Beach's parking page states a 4-hour limit at parking meters in the Riviera Village area, where the market is. It is a rule for the area's meters, not one specific to the market. The market's website says it is held in the triangle parking lot across from Trader Joe's but gives no visitor parking rules. No page I read confirmed free parking, a current hourly rate, validation or Sunday meter enforcement, so check the posted signs.",
+  "sources": [
+   {
+    "url": "https://Redondo.org/departments/police/services/parking_enforcement/parking_permits.php",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.rivieravillagefarmersmarket.com",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Parking meters in the Riviera Village area have a 4-hour time limit, as posted on the meter poles.",
+    "kind": "limit",
+    "url": "https://Redondo.org/departments/police/services/parking_enforcement/parking_permits.php",
+    "quote": "There is a 4-hour time limit at the parking meters in the Riviera Village Area, as indicated by signage on meter poles."
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 7248,
+  "cache_read_input_tokens": 22051,
+  "output_tokens": 1782,
+  "output_tokens_details": {
+   "thinking_tokens": 568
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7248,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 750,
+    "cache_read_input_tokens": 8004,
+    "cache_creation_input_tokens": 890,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 890
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 39568,
+ "listUsd": 0.08778549999999999
+}

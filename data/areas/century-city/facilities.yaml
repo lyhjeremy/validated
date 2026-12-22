@@ -1,0 +1,14 @@
+- id: cc-garage
+  areaId: century-city
+  name: Westfield Century City self-parking
+  kind: garage
+  access: public
+  serves:
+  - westfield-century-city
+  entrances:
+  - name: Mall garage
+    lat: 34.0589
+    lng: -118.419
+    address: 10250 Santa Monica Blvd
+  walkMinutes:
+    westfield-century-city: 3

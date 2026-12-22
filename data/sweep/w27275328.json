@@ -1,0 +1,78 @@
+{
+ "place": {
+  "id": "w27275328",
+  "name": "City Place B",
+  "kind": "public_parking",
+  "city": "Long Beach",
+  "lat": 33.77236,
+  "lng": -118.19168,
+  "address": "50 East 5th Street",
+  "website": "https://www.parklb.com/parking-lotsgarages/downtown-parking/city-place-b-50-e-5th-st/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The official ParkLB page for City Place B publishes a free first 90 minutes, rates after that, a daily maximum and opening hours. The page lists rates as effective October 1, 2026. It shows no publication or last-updated date, and I saw no mention of validation.",
+  "sources": [
+   {
+    "url": "https://www.parklb.com/parking-lotsgarages/downtown-parking/city-place-b-50-e-5th-st/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "The first 90 minutes are free.",
+    "kind": "free",
+    "url": "https://www.parklb.com/parking-lotsgarages/downtown-parking/city-place-b-50-e-5th-st/",
+    "quote": "First 90 minutes free."
+   },
+   {
+    "summary": "After the first 90 minutes, parking is $2.00 per 30 minutes, up to a $12.00 daily maximum.",
+    "kind": "rate",
+    "url": "https://www.parklb.com/parking-lotsgarages/downtown-parking/city-place-b-50-e-5th-st/",
+    "quote": "After 90 minutes, parking remains $2.00 every 30 minutes, with a $12.00 daily maximum."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 2292,
+  "cache_read_input_tokens": 10517,
+  "output_tokens": 1062,
+  "output_tokens_details": {
+   "thinking_tokens": 197
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2292,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 402,
+    "cache_read_input_tokens": 3525,
+    "cache_creation_input_tokens": 413,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 413
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 4,
+ "ms": 35619,
+ "listUsd": 0.0235325
+}

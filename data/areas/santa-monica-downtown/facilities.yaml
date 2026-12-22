@@ -1,0 +1,42 @@
+- id: smo-structures
+  areaId: santa-monica-downtown
+  name: Downtown Santa Monica city structures
+  kind: garage
+  access: public
+  serves:
+  - downtown-santa-monica
+  entrances:
+  - name: Structure 1
+    lat: 34.0182
+    lng: -118.4978
+    address: 1234 4th St
+  - name: Structure 2
+    lat: 34.0169
+    lng: -118.4989
+    address: 1235 2nd St
+  - name: Structure 4
+    lat: 34.016
+    lng: -118.4978
+    address: 1321 2nd St
+  - name: Structure 5
+    lat: 34.0152
+    lng: -118.4943
+    address: 1431 4th St
+  - name: Structure 6
+    lat: 34.0144
+    lng: -118.496
+    address: 1432 2nd St
+  - name: Structure 7
+    lat: 34.0144
+    lng: -118.4938
+    address: 350 Broadway
+  - name: Structure 8
+    lat: 34.0129
+    lng: -118.4937
+    address: 1555 2nd St
+  - name: Ken Edwards Center
+    lat: 34.0148
+    lng: -118.4927
+    address: 1527 4th St
+  walkMinutes:
+    downtown-santa-monica: 3

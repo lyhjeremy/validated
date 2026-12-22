@@ -1,0 +1,55 @@
+{
+ "place": {
+  "id": "n12874552243",
+  "name": "CVHS MacDonald Auditorium",
+  "kind": "theatre",
+  "city": "Unincorporated",
+  "lat": 34.22335,
+  "lng": -118.24394,
+  "website": "https://gusd.net/cvhs"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no page stating visitor or event parking rules for MacDonald Auditorium. The Crescenta Valley High School homepage, theatre, theater program and map-and-directions pages showed no parking information. Search results mentioned parking for CVHS graduation and Glendale Community College theatre events, but neither covers events at this auditorium. This does not mean parking is free or unrestricted. To confirm, call the school at 818-249-5871 or email crescentavalleyhs@gusd.net.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 6315,
+  "cache_read_input_tokens": 23926,
+  "output_tokens": 1015,
+  "output_tokens_details": {
+   "thinking_tokens": 100
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6315,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 225,
+    "cache_read_input_tokens": 7673,
+    "cache_creation_input_tokens": 288,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 288
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 21884,
+ "listUsd": 0.0782424
+}

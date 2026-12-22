@@ -1,0 +1,71 @@
+{
+ "place": {
+  "id": "r7304563",
+  "name": "Plaza West Covina",
+  "kind": "mall",
+  "city": "West Covina",
+  "lat": 34.07073,
+  "lng": -117.93194,
+  "address": "112 Plaza Drive",
+  "website": "https://www.shoppingplazawestcovina.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The official code of conduct bans unauthorized overnight parking. The official pages I read (home page and code of conduct) did not say whether parking is free or give rates, validation or a daytime time limit. A local guide, westcovinaliving.com/explore/plaza-west-covina/, says there are free garages and outdoor lots. I left that out of the rules because it is not official and I did not confirm it on a second page.",
+  "sources": [
+   {
+    "url": "https://plazawestcovina.com/code-of-conduct/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Unauthorized overnight parking is not permitted.",
+    "kind": "limit",
+    "url": "https://plazawestcovina.com/code-of-conduct/",
+    "quote": "No unauthorized overnight parking or camping is permitted."
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 6019,
+  "cache_read_input_tokens": 26751,
+  "output_tokens": 1617,
+  "output_tokens_details": {
+   "thinking_tokens": 592
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6019,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 630,
+    "cache_read_input_tokens": 7261,
+    "cache_creation_input_tokens": 404,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 404
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 40973,
+ "listUsd": 0.0799299
+}

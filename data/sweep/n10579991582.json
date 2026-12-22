@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n10579991582",
+  "name": "Birmingham Community Charter High School",
+  "kind": "campus",
+  "city": "Los Angeles",
+  "lat": 34.18883,
+  "lng": -118.5044,
+  "address": "17000 Haynes Street",
+  "website": "https://www.birminghamcharter.com"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No rule could be verified from page text. All 4 page reads returned HTTP 403: the birminghamcharter.com home page and, on bcchs.net, the parking pass, ADA and campus access, and visitors policy pages. A search summary of bcchs.net pages says there is visitor parking in a Victory lot (Victory Blvd, via Birmingham Drive) and a Haynes lot (Haynes Gate entrance), and that visitors need a permit from the Security Booth or main office during school hours. That is a paraphrase I could not check against the pages, so it is not listed as a rule. Nothing found states whether visitor parking is free or has a time limit. To confirm, see https://www.bcchs.net/visitors-policy or call the school at (818) 758-5200, a number a search summary attributed to the state education listing.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 6808,
+  "cache_read_input_tokens": 29883,
+  "output_tokens": 1516,
+  "output_tokens_details": {
+   "thinking_tokens": 298
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6808,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 413,
+    "cache_read_input_tokens": 7870,
+    "cache_creation_input_tokens": 584,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 584
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 24811,
+ "listUsd": 0.09169390000000001
+}

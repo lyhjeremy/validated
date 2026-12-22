@@ -1,0 +1,35 @@
+# Needs two secrets (CF_ACCOUNT_ID, CF_API_TOKEN) and two variables (COMMIT_NAME, COMMIT_EMAIL), set by the owner.
+name: research
+on:
+  schedule:
+    - cron: '17 14 * * 1'
+    - cron: '17 14 * * 3'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: research
+jobs:
+  research:
+    # Skips until the repository has been set up with its variables and secrets.
+    if: vars.COMMIT_NAME != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx tsx scripts/research/weekly.ts
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      - run: npm run check && npm run export:data
+      - name: Commit the data
+        env:
+          COMMIT_NAME: ${{ vars.COMMIT_NAME }}
+          COMMIT_EMAIL: ${{ vars.COMMIT_EMAIL }}
+        run: |
+          git config user.name "$COMMIT_NAME"
+          git config user.email "$COMMIT_EMAIL"
+          git add data
+          git diff --cached --quiet || git commit -m "Weekly parking data check"
+          git push

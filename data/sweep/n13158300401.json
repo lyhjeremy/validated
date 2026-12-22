@@ -1,0 +1,71 @@
+{
+ "place": {
+  "id": "n13158300401",
+  "name": "Parson’s Nose Theater",
+  "kind": "theatre",
+  "city": "Pasadena",
+  "lat": 34.14782,
+  "lng": -118.14631,
+  "address": "95 North Marengo Avenue",
+  "website": "https://parsonsnose.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The theater's official contact page has an \"Event Parking\" section naming 150 East Holly and noting free parking after 6 PM and on Sundays. The page text runs the lines together, so it is unclear whether \"50 yards West on Holly\" gives directions to that address or refers to a second spot. The page states no daytime rate, validation or time limit, and no date for this information. The FAQ, building and Visit Pasadena pages I read do not mention parking.",
+  "sources": [
+   {
+    "url": "https://parsonsnose.com/contact/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Event parking is listed at 150 East Holly (with the note \"50 yards West on Holly\"), free after 6 PM and on Sundays.",
+    "kind": "free",
+    "url": "https://parsonsnose.com/contact/",
+    "quote": "(Free after 6 PM and on Sundays)"
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 4426,
+  "cache_read_input_tokens": 18091,
+  "output_tokens": 1140,
+  "output_tokens_details": {
+   "thinking_tokens": 146
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4426,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 423,
+    "cache_read_input_tokens": 5862,
+    "cache_creation_input_tokens": 210,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 210
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 28397,
+ "listUsd": 0.0568184
+}

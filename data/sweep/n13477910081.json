@@ -1,0 +1,67 @@
+{
+ "place": {
+  "id": "n13477910081",
+  "name": "IPIC Theaters",
+  "kind": "cinema",
+  "city": "Pasadena",
+  "lat": 34.14657,
+  "lng": -118.15151,
+  "address": "42 Miller Alley",
+  "website": "https://www.ipic.com/pasadena-ca/location"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "IPIC Pasadena closed on June 3, 2026. Cinema Treasures reports that Look Dine-In Cinemas reopened the site on December 10, 2026, so this listing should be updated. The only IPIC validation terms I read (3 hours free) are on an undated copy of a One Colorado page at onecolorado.beswifty.com. Its monthly rates are dated June 2018, and it is not a reliable source for current parking. I did not check Look Dine-In's parking or validation terms, so IPIC's old terms should not be applied to it.",
+  "sources": [
+   {
+    "url": "https://cinematreasures.org/theaters/30715",
+    "sourceType": "directory",
+    "date": null
+   },
+   {
+    "url": "https://onecolorado.beswifty.com/?p=264",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 6124,
+  "cache_read_input_tokens": 9390,
+  "output_tokens": 1100,
+  "output_tokens_details": {
+   "thinking_tokens": 308
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6124,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 570,
+    "cache_read_input_tokens": 5395,
+    "cache_creation_input_tokens": 2375,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2375
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 19703,
+ "listUsd": 0.0736001
+}

@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n10138374546",
+  "name": "Go For Broke National Education Center",
+  "kind": "museum",
+  "city": "Los Angeles",
+  "lat": 34.04945,
+  "lng": -118.23924,
+  "address": "355 East 1st Street",
+  "website": "https://goforbroke.org/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I could not confirm any parking rule from page text. The official home, visit and Defining Courage exhibition pages I read showed no parking information, and /planning-your-visit returned a 404, which used up the 4 page reads. A search summary said the official site states that the center does not validate or reimburse parking, and names public lots at Japanese Village Plaza (35 E. 2nd St.) and 101 Judge John Aiso St. I did not open the page behind that summary and could not tell which page it was, so it is an unverified lead, not a rule. https://goforbroke.org/frequently-asked-questions/ appeared in the results and may be worth checking.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4975,
+  "cache_read_input_tokens": 12949,
+  "output_tokens": 1142,
+  "output_tokens_details": {
+   "thinking_tokens": 291
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4975,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 529,
+    "cache_read_input_tokens": 4768,
+    "cache_creation_input_tokens": 1853,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1853
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 22068,
+ "listUsd": 0.059070300000000006
+}

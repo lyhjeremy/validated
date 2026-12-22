@@ -1,0 +1,78 @@
+{
+ "place": {
+  "id": "n10929779005",
+  "name": "Rose Bowl Flea Market",
+  "kind": "marketplace",
+  "city": "Pasadena",
+  "lat": 34.15981,
+  "lng": -118.16664,
+  "address": "1001 Rose Bowl Drive",
+  "website": "https://www.rgcshows.com/rose-bowl/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The organizer's official Rose Bowl Flea Market page says there is free parking and also preferred parking at $20. A second page on the same official site, as read through the page fetcher, carries the same sentence. Neither page shows a publication date. The pages I read did not mention validation or a parking time limit.",
+  "sources": [
+   {
+    "url": "https://www.rgcshows.com/rose-bowl/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Free parking is offered for the flea market.",
+    "kind": "free",
+    "url": "https://www.rgcshows.com/rose-bowl/",
+    "quote": "There is plenty of FREE PARKING and there is also PREFERRED PARKING at $20.00 credit card and cash are accepted."
+   },
+   {
+    "summary": "Optional preferred parking costs $20.00, payable by credit card or cash.",
+    "kind": "rate",
+    "url": "https://www.rgcshows.com/rose-bowl/",
+    "quote": "There is plenty of FREE PARKING and there is also PREFERRED PARKING at $20.00 credit card and cash are accepted."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3484,
+  "cache_read_input_tokens": 8456,
+  "output_tokens": 834,
+  "output_tokens_details": {
+   "thinking_tokens": 40
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3484,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 372,
+    "cache_read_input_tokens": 4451,
+    "cache_creation_input_tokens": 679,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 679
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 30851,
+ "listUsd": 0.039126
+}

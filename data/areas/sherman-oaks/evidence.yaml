@@ -1,0 +1,17 @@
+- id: fashion-timeout
+  sourceType: press
+  title: Time Out Los Angeles
+  url: https://www.timeout.com/los-angeles/news/notes-from-a-valley-girl-why-the-818-does-it-better-081926
+  observedOn: '2026-08-19'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Self-parking is completely free.
+- id: fashion-review
+  sourceType: forum
+  title: Tripadvisor reviews
+  url: https://www.tripadvisor.com/Attraction_Review-g32655-d12853860-Reviews-Westfield_Fashion_Square-Los_Angeles_California.html
+  observedOn: '2026-12-21'
+  checkedOn: '2026-12-21'
+  supports: true
+  summary: Parking is free.
+  undated: true

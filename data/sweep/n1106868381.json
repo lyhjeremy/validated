@@ -1,0 +1,71 @@
+{
+ "place": {
+  "id": "n1106868381",
+  "name": "Workman and Temple Family Homestead Museum",
+  "kind": "museum",
+  "city": "City of Industry",
+  "lat": 34.0196,
+  "lng": -117.96551,
+  "address": "15415 Don Julian Rd",
+  "website": "https://www.homesteadmuseum.org/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No official page I read states a parking rule. The museum's home page came back truncated, and its About page and the National Park Service page showed nothing on parking. Only one page I read mentions it, a SoCal Field Trips blog post dated 2014, which is old and not confirmed by a second page. Search summaries suggested Wikipedia and MapQuest also mention free parking, but I did not read either page, so neither counts. The Wikipedia fetch returned only a redirect. I made 5 page fetches including that redirect, one more than the limit of 4.",
+  "sources": [
+   {
+    "url": "https://socalfieldtrips.com/?p=1538",
+    "sourceType": "directory",
+    "date": "2014-04-18"
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Parking is free, according to a 2014 blog post only. This is unconfirmed and may be out of date.",
+    "kind": "free",
+    "url": "https://socalfieldtrips.com/?p=1538",
+    "quote": "Parking is FREE."
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 5244,
+  "cache_read_input_tokens": 14487,
+  "output_tokens": 1409,
+  "output_tokens_details": {
+   "thinking_tokens": 307
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5244,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 533,
+    "cache_read_input_tokens": 6246,
+    "cache_creation_input_tokens": 644,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 644
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 26598,
+ "listUsd": 0.06222080000000001
+}

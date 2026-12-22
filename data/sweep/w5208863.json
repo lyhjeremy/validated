@@ -1,0 +1,78 @@
+{
+ "place": {
+  "id": "w5208863",
+  "name": "Rose Bowl Stadium",
+  "kind": "stadium",
+  "city": "Pasadena",
+  "lat": 34.16132,
+  "lng": -118.16778,
+  "address": "1001 Rose Bowl Drive",
+  "website": "https://www.rosebowlstadium.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no official page with a readable parking rule. The stadium homepage showed no parking information, and its parking and stadium guide pages returned only a title. Visit Pasadena's guide, which I treated as a directory source, says on-site parking is available and discounted if prepaid, but gives no price. I did not open a second independent page to confirm it. Nothing I found says whether parking is free or paid on non-event days or during tours, so don't assume it is free. Search results showed event parking prices that varied or looked dated, so I left them out.",
+  "sources": [
+   {
+    "url": "https://www.visitpasadena.com/things-to-do/sports/rose-bowl-stadium/",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Prepaid parking is available at a discount when bought in advance. No price is stated.",
+    "kind": "rate",
+    "url": "https://www.visitpasadena.com/things-to-do/sports/rose-bowl-stadium/",
+    "quote": "Prepaid parking is available and discounted with advance purchase."
+   },
+   {
+    "summary": "In-and-out parking is not allowed.",
+    "kind": "limit",
+    "url": "https://www.visitpasadena.com/things-to-do/sports/rose-bowl-stadium/",
+    "quote": "In-and-out privileges are NOT permitted."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 8014,
+  "cache_read_input_tokens": 26051,
+  "output_tokens": 1664,
+  "output_tokens_details": {
+   "thinking_tokens": 254
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8014,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 652,
+    "cache_read_input_tokens": 9138,
+    "cache_creation_input_tokens": 522,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 522
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 42647,
+ "listUsd": 0.1019884
+}

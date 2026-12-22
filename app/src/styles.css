@@ -1,0 +1,118 @@
+/* biome-ignore-all lint/style/noDescendingSpecificity: element rules and component rules do not target the same elements. */
+@import './fonts/fonts.css';
+@import './tokens.css';
+
+* { box-sizing: border-box; scrollbar-color: var(--color-muted) var(--color-paper); }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font: var(--text-md) / 1.45 var(--font-body); }
+header, main { max-width: 34rem; margin: 0 auto; padding: 0 var(--space-md); }
+main { padding-bottom: 6rem; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 900; font-stretch: 125%; text-transform: uppercase; line-height: 1.05; min-width: 0; overflow-wrap: break-word; }
+h1, h2, h3 { text-wrap: balance; }
+h1 { margin: var(--space-md) 0 0; font-size: var(--text-xl); }
+h2 { margin: var(--space-2xs) 0; font-size: var(--text-lg); }
+h3 { font-size: var(--text-md); }
+p { margin: var(--space-xs) 0; }
+header p { margin: 0; color: var(--color-muted); }
+a:not(.primary) { color: var(--color-ink); text-decoration-color: var(--color-accent); text-decoration-thickness: 2px; }
+a:not(.primary):hover { text-decoration-color: var(--color-ink); }
+::selection { background: color-mix(in oklab, var(--color-accent-2) 40%, transparent); }
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+label { display: block; margin: var(--space-sm) 0; }
+input, select, button { font: inherit; color: inherit; }
+input:not([type=checkbox]), select { display: block; width: 100%; min-height: var(--control); padding: var(--space-xs) var(--space-sm); border: 0; border-radius: 0; background: var(--color-paper); box-shadow: inset 0 0 0 2px var(--color-ink); }
+/* Safari ignores the height of its own dropdown, so the arrow is drawn here. */
+select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%); background-position: right 1.1rem center, right 0.75rem center; background-size: 0.35rem 0.35rem; background-repeat: no-repeat; padding-right: 2.25rem; }
+input[type=checkbox] { accent-color: var(--color-accent); width: 1.25rem; height: 1.25rem; vertical-align: middle; }
+label:has(> input[type=checkbox]) { min-height: var(--control); display: flex; align-items: center; gap: var(--space-xs); }
+fieldset { border: 0; padding: 0; margin: var(--space-sm) 0; min-width: 0; }
+summary { cursor: pointer; }
+
+/* Controls: a filled teal pass for the main action and the current choice, an ink outline for the rest. */
+button, .primary { min-height: var(--control); min-width: var(--control); padding: var(--space-xs) var(--space-md); border: 0; border-radius: 0; background: transparent; box-shadow: inset 0 0 0 2px var(--color-ink); font: 600 var(--text-sm) var(--font-label); text-transform: uppercase; cursor: pointer; }
+button:hover { background: var(--color-paper-2); }
+button:active { background: var(--color-ink); color: var(--color-paper); }
+button:disabled { background: var(--color-paper-2); color: var(--color-muted); cursor: not-allowed; }
+.primary, [aria-pressed=true], [aria-current=page], [aria-pressed=true]:hover, [aria-current=page]:hover { display: inline-flex; align-items: center; justify-content: center; background: var(--color-accent); color: var(--color-accent-ink); box-shadow: none; text-decoration: none; }
+.primary:hover { background: var(--color-accent-2); color: var(--color-accent-2-ink); }
+.primary:active { background: var(--color-ink); color: var(--color-paper); }
+
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.chips legend { margin-bottom: var(--space-2xs); }
+.chips label { width: 100%; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.places { list-style: none; padding: 0; }
+.places button { width: 100%; margin: var(--space-2xs) 0; text-align: left; text-transform: none; font: var(--text-md) var(--font-body); }
+
+/* Answers are ruled rows, not boxes. */
+.card { border-top: var(--rule-bar) solid var(--color-ink); margin: var(--space-md) 0; padding: var(--space-sm) 0 var(--space-md); }
+.card.gray { border-top: var(--rule-bar) dashed var(--color-accent-2); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2xs) var(--space-sm); }
+.tag { font: 600 var(--text-xs) var(--font-label); color: var(--color-muted); }
+.meta { font-size: var(--text-xs); color: var(--color-muted); }
+.price, .countdown, .where { width: fit-content; max-width: 100%; font-family: var(--font-display); font-weight: 900; font-stretch: 125%; font-variant-numeric: tabular-nums; line-height: 1.15; overflow-wrap: break-word; }
+.price { font-variant-numeric: tabular-nums; padding: var(--space-2xs) var(--space-sm); background: var(--color-accent); color: var(--color-accent-ink); font-size: var(--text-xl); }
+.countdown { font-variant-numeric: tabular-nums; width: 100%; padding: var(--space-lg) var(--space-md); background: var(--color-accent); color: var(--color-accent-ink); font-size: var(--text-2xl); }
+.where { width: 100%; padding: var(--space-md); background: var(--color-accent-2); color: var(--color-accent-2-ink); font-size: var(--text-lg); }
+.warn { color: var(--color-warn); font-weight: 600; }
+[role=status]:empty, [role=alert]:empty { display: none; }
+
+nav { position: fixed; inset: auto 0 0 0; display: flex; gap: var(--space-xs); justify-content: center; padding: var(--space-sm); background: var(--color-paper); border-top: var(--rule-bar) solid var(--color-ink); }
+nav button { flex: 1; max-width: 11rem; }
+
+/* Find: the map fills the screen; search floats on top and results sit in a sheet. */
+.over-map { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.map { position: fixed; inset: 0 0 var(--nav) 0; }
+.mapbox { width: 100%; height: 100%; }
+.mapfail { position: absolute; inset: 40% var(--space-md) auto; text-align: center; }
+.search { position: fixed; z-index: 3; top: var(--space-xs); left: var(--space-xs); right: var(--space-xs); max-width: 34rem; max-height: calc(100dvh - var(--nav) - 1rem); margin: 0 auto; overflow: auto; padding: var(--space-2xs) var(--space-sm); background: var(--color-paper); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.search label { margin: var(--space-2xs) 0 0; font-size: var(--text-xs); }
+.search input { margin-bottom: var(--space-xs); }
+.sheet { position: fixed; z-index: 2; left: 0; right: 0; bottom: var(--nav); overflow: auto; overscroll-behavior: contain; padding: 0 var(--space-md) var(--space-md); background: var(--color-paper); border-top: var(--rule-bar) solid var(--color-ink); }
+.sheet[data-size=peek] { height: 28dvh; }
+.sheet[data-size=half] { height: 60dvh; }
+.search.chosen label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.search.chosen input { margin: var(--space-2xs) 0; }
+.sheet[data-size=full] { height: calc(100dvh - var(--nav) - 6.5rem); }
+.handle, .handle:hover, .handle:active { position: sticky; top: 0; z-index: 1; display: block; width: 100%; min-height: 1.75rem; background: var(--color-paper); box-shadow: none; touch-action: none; }
+.handle::after { content: ""; display: block; width: 3rem; height: var(--rule-bar); margin: 0 auto; background: var(--color-muted); }
+
+.map .maplibregl-ctrl-attrib.maplibregl-compact { background: var(--color-paper); color: var(--color-ink); border-radius: 0; }
+.map .maplibregl-ctrl-attrib a { color: var(--color-ink); }
+.pin { min-width: 0; min-height: 0; padding: var(--space-2xs) var(--space-xs); background: var(--color-paper); color: var(--color-ink); box-shadow: 0 0 0 2px var(--color-ink); font: 900 var(--text-sm) var(--font-display); font-stretch: 125%; }
+button.pin { min-width: var(--control); min-height: var(--control); }
+button.pin:hover { background: var(--color-paper-2); }
+.pin.pick, button.pin.pick:hover { background: var(--color-accent-2); color: var(--color-accent-2-ink); z-index: 1; }
+.pin.gray { box-shadow: none; border: 2px dashed var(--color-ink); }
+.pin.place { background: var(--color-ink); color: var(--color-paper); font-size: var(--text-xs); }
+
+@media (min-width: 800px), (orientation: landscape) and (max-height: 500px) {
+  .panel { position: fixed; z-index: 2; inset: 0 auto var(--nav) 0; width: var(--panel); overflow: auto; background: var(--color-paper); color: var(--color-ink); border-right: var(--rule-bar) solid var(--color-ink); }
+  .search { position: static; max-height: none; }
+  .sheet, .sheet[data-size] { position: static; height: auto; border: 0; overflow: visible; }
+  .handle { display: none; }
+  .map { left: var(--panel); bottom: 0; }
+  nav { right: auto; width: var(--panel); }
+}
+
+/* Phones: each set of choices is one scrolling row, so the answer sits near the top. */
+@media (max-width: 799px) {
+  .sheet .chips:not(:has(label)) { flex-wrap: nowrap; overflow-x: auto; padding: var(--space-2xs); }
+  .sheet .chips:not(:has(label)) button { flex: none; }
+  .sheet fieldset { margin: var(--space-2xs) 0; }
+}
+summary { min-height: var(--control); display: flex; align-items: center; gap: var(--space-xs); list-style: none; font-weight: 600; }
+summary::before { content: "+"; font: 900 var(--text-lg) var(--font-display); }
+details[open] > summary::before { content: "\2013"; }
+summary::-webkit-details-marker { display: none; }
+
+.chips button:has(small) { flex-direction: column; }
+.chips button small { display: block; font: 600 var(--text-xs) var(--font-label); text-transform: none; }
+.places button { display: flex; justify-content: space-between; align-items: center; gap: var(--space-sm); }
+.places b { font: 900 var(--text-md) var(--font-display); font-variant-numeric: tabular-nums; }
+progress { appearance: none; width: 100%; height: var(--space-sm); border: 2px solid var(--color-ink); background: var(--color-paper); }
+progress::-webkit-progress-bar { background: var(--color-paper); }
+progress::-webkit-progress-value { background: var(--color-accent); }
+progress::-moz-progress-bar { background: var(--color-accent); }
+progress.walk::-webkit-progress-value, progress.soon::-webkit-progress-value, progress.over::-webkit-progress-value { background: var(--color-accent-2); }
+progress.walk::-moz-progress-bar, progress.soon::-moz-progress-bar, progress.over::-moz-progress-bar { background: var(--color-accent-2); }

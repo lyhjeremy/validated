@@ -1,0 +1,55 @@
+{
+ "place": {
+  "id": "n358858517",
+  "name": "Irell & Manella Graduate School of Biological Sciences",
+  "kind": "campus",
+  "city": "Duarte",
+  "lat": 34.13039,
+  "lng": -117.97202,
+  "website": "https://www.cityofhope.org/education/irell-and-manella-graduate-school-of-biological-sciences"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I couldn't confirm any parking rule from page text. City of Hope's 'Before You Visit' page and its August 2025 Duarte flyer both returned 403, the county-hosted campus map returned 404, and the text of a campus map PDF hosted by CSHE couldn't be read. Search summaries indicated that City of Hope says self-parking is free for patients and visitors, but I couldn't verify that on the page, and it may not apply to graduate school visitors. To check, open https://www.cityofhope.org/locations/los-angeles/visiting-duarte in a browser, or call the parking customer service number shown in the campus map search results, (877) 264-7275.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 8651,
+  "cache_read_input_tokens": 34805,
+  "output_tokens": 1753,
+  "output_tokens_details": {
+   "thinking_tokens": 472
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8651,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 406,
+    "cache_read_input_tokens": 9628,
+    "cache_creation_input_tokens": 669,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 669
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 35625,
+ "listUsd": 0.1096908
+}

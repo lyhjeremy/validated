@@ -1,0 +1,70 @@
+{
+ "place": {
+  "id": "n10832935120",
+  "name": "Huntington Library Exhibition Hall",
+  "kind": "museum",
+  "city": "San Marino",
+  "lat": 34.12756,
+  "lng": -118.11216,
+  "website": "https://huntington.org/library-exhibition-hall"
+ },
+ "report": {
+  "status": "published",
+  "reason": "A research guide on the Huntington's own subdomain (last updated Dec 18, 2026) states that parking at the Huntington is free. It covers the Huntington as a whole, not the Library Exhibition Hall specifically. The huntington.org exhibition hall and directions pages returned HTTP 429, so they could not be read directly and no other parking conditions are confirmed.",
+  "sources": [
+   {
+    "url": "https://researchguides.huntington.org/usingthelibrary/before",
+    "sourceType": "official",
+    "date": "2026-12-18"
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Parking at the Huntington is free.",
+    "kind": "free",
+    "url": "https://researchguides.huntington.org/usingthelibrary/before",
+    "quote": "Parking at the Huntington is free."
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 3342,
+  "cache_read_input_tokens": 12867,
+  "output_tokens": 802,
+  "output_tokens_details": {
+   "thinking_tokens": 47
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3342,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 277,
+    "cache_read_input_tokens": 4646,
+    "cache_creation_input_tokens": 342,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 342
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 19783,
+ "listUsd": 0.0351432
+}

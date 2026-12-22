@@ -1,0 +1,11 @@
+id: hollywood
+name: Hollywood
+city: Los Angeles
+center:
+  lat: 34.1025
+  lng: -118.3404
+bounds:
+  south: 34.0945
+  west: -118.3504
+  north: 34.1105
+  east: -118.3304

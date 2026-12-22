@@ -1,0 +1,56 @@
+{
+ "place": {
+  "id": "n13527495744",
+  "name": "The Home Depot",
+  "kind": "hardware",
+  "city": "Monterey Park",
+  "lat": 34.0372,
+  "lng": -118.10148,
+  "address": "3500 Market Place Drive",
+  "website": "https://www.homedepot.com/l/monterey-park/ca/monterey-park/91755/2304"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no official or independent page stating parking rules for this Home Depot or its shopping center. The store page returned HTTP 403, so I couldn't read it. The City of Monterey Park's Market Place page has no sentence about parking. Search summaries mentioned only customer review comments, such as remarks on lot cleanliness and Pro spots, and these don't establish any rule. This doesn't show whether parking is free or restricted.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 4282,
+  "cache_read_input_tokens": 9734,
+  "output_tokens": 652,
+  "output_tokens_details": {
+   "thinking_tokens": 56
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4282,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 191,
+    "cache_read_input_tokens": 5724,
+    "cache_creation_input_tokens": 204,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 204
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 5,
+ "ms": 13372,
+ "listUsd": 0.0485556
+}

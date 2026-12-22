@@ -1,0 +1,109 @@
+{
+ "place": {
+  "id": "w1209626565",
+  "name": "Intuit Dome",
+  "kind": "stadium",
+  "city": "Inglewood",
+  "lat": 33.94376,
+  "lng": -118.34229,
+  "address": "3930 W Century Blvd",
+  "website": "https://intuitdome.com/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "Official Intuit Dome pages give parking pass, timing and accessible parking rules. The official pages I read give no fixed price (fees vary by event) and mention no free parking or validation. The free shuttles they describe are a transport service, not free parking, so they are not listed as a rule.",
+  "sources": [
+   {
+    "url": "https://intuitdome.com/plan-your-visit/parking-information",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://intuitdome.com/about/a-z-guide",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://intuitdome.com/about/faq",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Parking fees vary by event.",
+    "kind": "rate",
+    "url": "https://intuitdome.com/plan-your-visit/parking-information",
+    "quote": "Parking fees may vary based on each event."
+   },
+   {
+    "summary": "Buying a parking pass before the event is recommended to guarantee garage access.",
+    "kind": "limit",
+    "url": "https://intuitdome.com/plan-your-visit/parking-information",
+    "quote": "To be guaranteed access to garages, we recommend purchasing an Intuit Dome parking pass prior to the event."
+   },
+   {
+    "summary": "Guaranteed garage access requires a parking pass and a completed Vehicle Profile before the event.",
+    "kind": "limit",
+    "url": "https://intuitdome.com/about/a-z-guide",
+    "quote": "To be guaranteed access to one of our garages, you must purchase a parking pass"
+   },
+   {
+    "summary": "Garages are scheduled to open about four hours before the event starts.",
+    "kind": "limit",
+    "url": "https://intuitdome.com/plan-your-visit/parking-information",
+    "quote": "Parking garages will open approximately four hours before showtime."
+   },
+   {
+    "summary": "Accessible spaces are sold for purchase on a first-come, first-served basis.",
+    "kind": "limit",
+    "url": "https://intuitdome.com/about/a-z-guide",
+    "quote": "Accessible parking spaces are available for purchase on a first-come, first-served basis."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 5912,
+  "cache_read_input_tokens": 17472,
+  "output_tokens": 1553,
+  "output_tokens_details": {
+   "thinking_tokens": 236
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5912,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 846,
+    "cache_read_input_tokens": 5433,
+    "cache_creation_input_tokens": 2125,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2125
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 63355,
+ "listUsd": 0.0718529
+}

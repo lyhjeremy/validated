@@ -1,0 +1,26 @@
+/* Every color and font in the app is defined here. The map reads the --map-* values, so those are hex. */
+:root {
+  color-scheme: light dark;
+  --color-paper: oklch(91.5% 0.014 92); --color-paper-2: oklch(87.5% 0.018 90);
+  --color-ink: oklch(17% 0.008 60); --color-muted: oklch(42% 0.012 70); --color-rule: oklch(78% 0.02 85);
+  --color-accent: oklch(65% 0.12 212); --color-accent-ink: oklch(17% 0.008 60); --color-focus: oklch(44% 0.1 220);
+  --color-accent-2: oklch(71% 0.19 50); --color-accent-2-ink: oklch(17% 0.008 60); --color-warn: oklch(44% 0.14 45);
+  --font-display: "Anybody", ui-sans-serif, sans-serif; --font-body: "Archivo", ui-sans-serif, sans-serif;
+  --font-label: "Archivo Narrow", "Archivo", ui-sans-serif, sans-serif;
+  --rule-bar: 4px;
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px;
+  --text-xs: 0.875rem; --text-sm: 0.9375rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.5rem; --text-2xl: 2rem;
+  --control: 2.75rem; --nav: 4rem; --panel: min(400px, 55vw);
+  --map-land: #e6e2d8; --map-block: #dedacf; --map-building: #d3cec1; --map-road: #f4f1e9; --map-road-edge: #cbc5b6;
+  --map-park: #c9d3b8; --map-water: #9fd0da; --map-label: #4c4842; --map-halo: #ece9df;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: oklch(20% 0.01 280); --color-paper-2: oklch(25% 0.012 280);
+    --color-ink: oklch(95% 0.01 90); --color-muted: oklch(73% 0.012 90); --color-rule: oklch(36% 0.012 280);
+    --color-accent: oklch(78% 0.13 200); --color-focus: oklch(78% 0.13 200);
+    --color-accent-2: oklch(88% 0.17 95); --color-warn: oklch(88% 0.17 95);
+    --map-land: #18181f; --map-block: #1d1d25; --map-building: #25252f; --map-road: #34343f; --map-road-edge: #14141a;
+    --map-park: #1d2a24; --map-water: #123a44; --map-label: #b9b6ad; --map-halo: #15151b;
+  }
+}

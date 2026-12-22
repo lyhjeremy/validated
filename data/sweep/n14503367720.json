@@ -1,0 +1,102 @@
+{
+ "place": {
+  "id": "n14503367720",
+  "name": "Cayton Children's Museum",
+  "kind": "museum",
+  "city": "Santa Monica",
+  "lat": 34.01408,
+  "lng": -118.4933,
+  "address": "395 Santa Monica Place",
+  "website": "https://www.caytonmuseum.org/"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The museum's visit page and the City of Santa Monica's Structure 7 page disagree on the first 90 minutes. The museum says it is free, while the city lists $1.00. The city runs the structures, so expect to pay at least $1.00 and check the posted rates on arrival. Neither page shows a date. A search summary of press coverage indicated that the city was changing downtown rates in 2026, but I did not open that article. Both pages that address validation say the museum does not offer it. I read the city page for Structure 7 only, not Structure 8.",
+  "sources": [
+   {
+    "url": "https://www.caytonmuseum.org/visit",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.santamonica.gov/places/parking-lots/parking-structure-7",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://mommypoppins.com/los-angeles-kids/cayton-childrens-museum-santa-monica-formerly-zimmer",
+    "sourceType": "directory",
+    "date": "2022-02-17"
+   }
+  ],
+  "rules": [
+   {
+    "summary": "The museum does not validate parking.",
+    "kind": "validation",
+    "url": "https://www.caytonmuseum.org/visit",
+    "quote": "Please note, we do not validate."
+   },
+   {
+    "summary": "City Structure 7, weekdays and weekends: the first 90 minutes cost $1.00. The quote is a table row.",
+    "kind": "rate",
+    "url": "https://www.santamonica.gov/places/parking-lots/parking-structure-7",
+    "quote": "First 90 minutes: $1.00"
+   },
+   {
+    "summary": "City Structure 7 charges for longer stays. Weekdays: $3.00 for 1.5 to 3 hours, $10.00 for 3 to 5 hours, $20.00 daily maximum. Weekends: $4.00, $12.00 and $22.00 respectively. The quote is the weekend daily maximum row.",
+    "kind": "rate",
+    "url": "https://www.santamonica.gov/places/parking-lots/parking-structure-7",
+    "quote": "5.0 hours to Daily Maximum: $22.00"
+   },
+   {
+    "summary": "The museum says the first 90 minutes in Structures 7 and 8, next to Santa Monica Place, are free. This may be out of date, since the city's Structure 7 page lists $1.00.",
+    "kind": "free",
+    "url": "https://www.caytonmuseum.org/visit",
+    "quote": "The first 90 minutes are free, with a fee after that."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 6856,
+  "cache_read_input_tokens": 14581,
+  "output_tokens": 2042,
+  "output_tokens_details": {
+   "thinking_tokens": 450
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6856,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1212,
+    "cache_read_input_tokens": 6417,
+    "cache_creation_input_tokens": 2085,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2085
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 40129,
+ "listUsd": 0.0900398
+}

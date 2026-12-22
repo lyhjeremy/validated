@@ -1,0 +1,11 @@
+id: glendale-downtown
+name: Downtown Glendale
+city: Glendale
+center:
+  lat: 34.1465
+  lng: -118.2555
+bounds:
+  south: 34.1385
+  west: -118.2655
+  north: 34.1545
+  east: -118.2455

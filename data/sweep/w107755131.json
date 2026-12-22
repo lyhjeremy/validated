@@ -1,0 +1,54 @@
+{
+ "place": {
+  "id": "w107755131",
+  "name": "Goodyear Blimp Base Airport",
+  "kind": "airport",
+  "city": "Carson",
+  "lat": 33.85509,
+  "lng": -118.27608
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No page I read states a visitor parking rule for the Goodyear Blimp Base in Carson. Goodyear's Oct. 27, 2026 release and its PR Newswire copy give the Toys for Tots tour dates (Dec. 4 and 5, 2026, now past) but don't mention parking. A search summary attributed free parking, with a ticket required to park, to an Eventbrite listing for that event. The page itself showed no parking text when I read it, so I haven't counted it as a rule. That claim would also apply only to the event, not to ordinary visits.",
+  "sources": [],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 7162,
+  "cache_read_input_tokens": 25277,
+  "output_tokens": 1353,
+  "output_tokens_details": {
+   "thinking_tokens": 256
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7162,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 323,
+    "cache_read_input_tokens": 8269,
+    "cache_creation_input_tokens": 539,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 539
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 8,
+ "ms": 30228,
+ "listUsd": 0.08493239999999999
+}

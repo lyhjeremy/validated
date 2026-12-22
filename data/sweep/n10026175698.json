@@ -1,0 +1,72 @@
+{
+ "place": {
+  "id": "n10026175698",
+  "name": "Trader Joe's",
+  "kind": "supermarket",
+  "city": "Los Angeles",
+  "lat": 34.18202,
+  "lng": -118.39562,
+  "address": "6130 Laurel Canyon Boulevard",
+  "website": "https://locations.traderjoes.com/ca/north-hollywood/252/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No page I read states a parking rule for this store. The official Trader Joe's store page and the NoHo West home and directions pages (the center at 6150 Laurel Canyon, next to the store's 6130 address) showed no parking information. The Parkopedia garage page returned HTTP 403. Search summaries mentioned a free first hour or two at the NoHo West garage, but they conflicted on the free period and later rates. I did not verify them on the source pages, so they are not listed as rules. Check posted signs or ask NoHo West management before parking. I have used all 4 searches and 4 page reads.",
+  "sources": [
+   {
+    "url": "https://locations.traderjoes.com/ca/north-hollywood/252/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.nohowest.com/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.nohowest.com/directions",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 7068,
+  "cache_read_input_tokens": 28252,
+  "output_tokens": 1400,
+  "output_tokens_details": {
+   "thinking_tokens": 217
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7068,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 495,
+    "cache_read_input_tokens": 8181,
+    "cache_creation_input_tokens": 533,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 533
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 30198,
+ "listUsd": 0.09349769999999999
+}

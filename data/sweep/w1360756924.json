@@ -1,0 +1,71 @@
+{
+ "place": {
+  "id": "w1360756924",
+  "name": "Southern California Live Steamers",
+  "kind": "attraction",
+  "city": "Torrance",
+  "lat": 33.8252,
+  "lng": -118.32074,
+  "address": "1200 Washington Avenue",
+  "website": "http://www.southerncalifornialivesteamers.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "No official page about parking could be read: the club's website failed to load (connection reset). The only parking statement I confirmed by reading a page is from one local guide, and it appears on a listing for the December 18-19, 2026 Holiday Lights Train, which has passed. It may not apply to regular run days. A search summary also mentioned free parking in the Wilson Park lot for the holiday train, but the Discover Torrance page I read had no parking information, so I have not counted it as a second source. The search and page-read limits are used up.",
+  "sources": [
+   {
+    "url": "https://localanchor.com/events/holiday-lights-train-at-southern-california-live-steamers",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "A local guide says free public parking is available, in its listing for the December 2026 Holiday Lights Train. This is unconfirmed for regular run days.",
+    "kind": "free",
+    "url": "https://localanchor.com/events/holiday-lights-train-at-southern-california-live-steamers",
+    "quote": "Free public parking is available."
+   }
+  ]
+ },
+ "checks": [
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 8375,
+  "cache_read_input_tokens": 22617,
+  "output_tokens": 1828,
+  "output_tokens_details": {
+   "thinking_tokens": 500
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8375,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 471,
+    "cache_read_input_tokens": 8455,
+    "cache_creation_input_tokens": 1566,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1566
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 39755,
+ "listUsd": 0.10316419999999998
+}

@@ -1,0 +1,69 @@
+{
+ "place": {
+  "id": "n13309605902",
+  "name": "Los Angeles College of Music",
+  "kind": "campus",
+  "city": "Pasadena",
+  "lat": 34.14034,
+  "lng": -118.15024,
+  "address": "300 South Fair Oaks Avenue",
+  "website": "https://lacm.edu/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "LACM's visit page links to a parking options PDF, but the page reader could not extract its text, so no price sentence could be copied word for word from the document. Search summaries of the PDF mention nearby options at about $4 per day (a public lot next to 333 South Fair Oaks Ave) and $6 per day (the Del Mar Station garage and the S. Fair Oaks Medical Building), with asterisks and a note that rates are subject to change. These figures are unverified and may be out of date: the file's metadata shows it was created in April 2019, although it was uploaded in August 2025. No visitor rate, validation, free parking or time limit was confirmed for a garage at 300 South Fair Oaks. Check the PDF directly or call LACM front reception at 626-568-8850 ext. 100.",
+  "sources": [
+   {
+    "url": "https://lacm.edu/wp-content/uploads/2025/08/PARKING-OPTIONS_LACM.pdf",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://lacm.edu/visit",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "accepted": [],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 6759,
+  "cache_read_input_tokens": 23905,
+  "output_tokens": 1818,
+  "output_tokens_details": {
+   "thinking_tokens": 721
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6759,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 726,
+    "cache_read_input_tokens": 7637,
+    "cache_creation_input_tokens": 1086,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1086
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 32431,
+ "listUsd": 0.10253740000000001
+}

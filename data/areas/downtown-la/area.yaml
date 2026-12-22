@@ -1,0 +1,11 @@
+id: downtown-la
+name: Downtown Los Angeles
+city: Los Angeles
+center:
+  lat: 34.0489
+  lng: -118.261
+bounds:
+  south: 34.0409
+  west: -118.271
+  north: 34.0569
+  east: -118.251

@@ -1,0 +1,27 @@
+- id: westfield-century-city
+  name: Westfield Century City
+  kind: place
+  lat: 34.0586
+  lng: -118.419
+  aliases:
+  - century city
+  - century city mall
+  - westfield
+- id: amc-century-city
+  name: AMC Century City 15
+  kind: merchant
+  lat: 34.0574
+  lng: -118.4186
+  aliases:
+  - amc century city
+  parentId: westfield-century-city
+  activities:
+  - movie
+- id: gelsons-century-city
+  name: Gelson's
+  kind: merchant
+  lat: 34.0577
+  lng: -118.4195
+  parentId: westfield-century-city
+  activities:
+  - groceries

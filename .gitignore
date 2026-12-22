@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.env
+test-results/
+playwright-report/
+.cache/
+*.log
+.DS_Store
+app/public/data.json
+app/public/map/la.pmtiles
+.e2e-dist/

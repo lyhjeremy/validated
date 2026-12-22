@@ -1,0 +1,77 @@
+{
+ "place": {
+  "id": "w159088637",
+  "name": "Stonewood Center",
+  "kind": "mall",
+  "city": "Downey",
+  "lat": 33.93576,
+  "lng": -118.11981,
+  "address": "251 Stonewood Street",
+  "website": "https://www.shopstonewoodcenter.com/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "The official home, Visit and Services pages for Stonewood Center showed no parking rules, rates, time limits or validation terms in the page text returned. The only third-party page I opened that addresses parking, an Atly list marked 'Updated December 2026', says parking is free. It is a single aggregator built partly on user comments, so it does not meet the bar of an official page or two independent pages that agree. Search summaries also suggested free surface parking, but I did not open those pages to verify it. To confirm, call the center at (562) 904-1832, the number on the official site.",
+  "sources": [
+   {
+    "url": "https://www.shopstonewoodcenter.com/",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.shopstonewoodcenter.com/Visit",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.shopstonewoodcenter.com/Services",
+    "sourceType": "official",
+    "date": null
+   },
+   {
+    "url": "https://www.atly.com/united-states/california/downey/best-parking-available",
+    "sourceType": "directory",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 7566,
+  "cache_read_input_tokens": 21805,
+  "output_tokens": 1549,
+  "output_tokens_details": {
+   "thinking_tokens": 314
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7566,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 556,
+    "cache_read_input_tokens": 7684,
+    "cache_creation_input_tokens": 1528,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1528
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 29502,
+ "listUsd": 0.098501
+}

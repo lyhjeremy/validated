@@ -1,0 +1,78 @@
+{
+ "place": {
+  "id": "n2048544138",
+  "name": "AMC Santa Monica 7",
+  "kind": "cinema",
+  "city": "Santa Monica",
+  "lat": 34.01668,
+  "lng": -118.49763,
+  "address": "1310 Third Street Promenade",
+  "website": "https://www.amctheatres.com/movie-theatres/los-angeles/amc-santa-monica-7"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "I found no parking or validation rule specific to AMC Santa Monica 7. The official AMC page returned HTTP 403. The city parking page I read showed no rates, and the city's rate table PDF could not be read as text. The only rate information I could quote comes from one press article about the city's downtown parking structures, which does not mention AMC or any movie theater. That is not enough to publish without an official page or a second independent page that agrees. The search and page-read limits are used up. To confirm, check the city's Parking Structure 1 page (https://www.santamonica.gov/places/parking-lots/parking-structure-1), which appeared in search results but which I did not open, and ask AMC whether it validates.",
+  "sources": [
+   {
+    "url": "https://santamonicanext.org/2026/04/new-downtown-parking-rates-and-validation-programs-went-into-effect-yesterday-at-city-lots-updated-cost-means-1-hour-for-first-90-minutes/",
+    "sourceType": "press",
+    "date": "2026-04-14"
+   }
+  ],
+  "rules": [
+   {
+    "summary": "City downtown parking structures (not specific to AMC): the first 90 minutes cost $1.",
+    "kind": "rate",
+    "url": "https://santamonicanext.org/2026/04/new-downtown-parking-rates-and-validation-programs-went-into-effect-yesterday-at-city-lots-updated-cost-means-1-hour-for-first-90-minutes/",
+    "quote": "the City Council acted in March to extend the initial discounted window back to 90 minutes at just $1"
+   },
+   {
+    "summary": "City downtown parking structures: rates go up at the 3-hour and 5-hour marks and differ slightly between weekdays and weekends.",
+    "kind": "rate",
+    "url": "https://santamonicanext.org/2026/04/new-downtown-parking-rates-and-validation-programs-went-into-effect-yesterday-at-city-lots-updated-cost-means-1-hour-for-first-90-minutes/",
+    "quote": "Rates increase at the 3-hour and 5-hour marks, with slight differences between weekday and weekend pricing"
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 8741,
+  "cache_read_input_tokens": 24877,
+  "output_tokens": 2132,
+  "output_tokens_details": {
+   "thinking_tokens": 435
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8741,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1070,
+    "cache_read_input_tokens": 8341,
+    "cache_creation_input_tokens": 2046,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2046
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 9,
+ "ms": 48199,
+ "listUsd": 0.11632999999999999
+}

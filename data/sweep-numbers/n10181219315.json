@@ -1,0 +1,64 @@
+{
+ "place": {
+  "id": "n10181219315",
+  "name": "Brentwood Farmers Market",
+  "kind": "marketplace",
+  "city": "Los Angeles",
+  "lat": 34.05067,
+  "lng": -118.47553,
+  "address": "741 South Gretna Green Way",
+  "website": "https://rawinspiration.org/locations/brentwood-farmers-market/"
+ },
+ "report": {
+  "status": "no_reliable_info",
+  "reason": "The official market page (Raw Inspiration) says only \"Ample street parking, residential community.\" It states no price, validation, free parking or time limit, and it doesn't say the street parking is free. Search summaries mentioned free street parking, but I couldn't confirm that on any page I read, so I haven't made it a rule. Of the other pages I tried, the AARP listing returned a 403 error, findthemarkets returned a 522 error, and Farmers Market SoCal had only blank parking fields. Check posted street signs for any restrictions.",
+  "sources": [
+   {
+    "url": "https://rawinspiration.org/locations/brentwood-farmers-market/",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": []
+ },
+ "checks": [],
+ "accepted": [],
+ "dropped": [],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4444,
+  "cache_read_input_tokens": 14576,
+  "output_tokens": 1141,
+  "output_tokens_details": {
+   "thinking_tokens": 206
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4444,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 338,
+    "cache_read_input_tokens": 5588,
+    "cache_creation_input_tokens": 820,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 820
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 7,
+ "ms": 36928,
+ "listUsd": 0.05455550000000001
+}

@@ -1,0 +1,106 @@
+{
+ "place": {
+  "id": "n4718019890",
+  "name": "Samuel Goldwyn Theater",
+  "kind": "cinema",
+  "city": "Beverly Hills",
+  "lat": 34.06748,
+  "lng": -118.38736,
+  "address": "8949 Wilshire Boulevard",
+  "website": "https://www.oscars.org/about/theaters/samuel-goldwyn-theater"
+ },
+ "report": {
+  "status": "published",
+  "reason": "The Academy's official event information page says free parking is available in two Wilshire Boulevard garages, with stated opening and closing times. The page shows no publication or update date, so check the details for your event. The theater's own page and its rentals page showed no parking information.",
+  "sources": [
+   {
+    "url": "https://www.oscars.org/events/academy-event-information",
+    "sourceType": "official",
+    "date": null
+   }
+  ],
+  "rules": [
+   {
+    "summary": "Free parking is available in the garages at 8920 Wilshire and 9025 Wilshire for Academy events.",
+    "kind": "free",
+    "url": "https://www.oscars.org/events/academy-event-information",
+    "quote": "Free parking is available in the garages at 8920 Wilshire and 9025 Wilshire."
+   },
+   {
+    "summary": "The 8920 Wilshire garage opens at 6:30 p.m.",
+    "kind": "limit",
+    "url": "https://www.oscars.org/events/academy-event-information",
+    "quote": "8920 Wilshire garage opens at 6:30 p.m."
+   },
+   {
+    "summary": "The 9025 Wilshire garage opens at 6:30 p.m.",
+    "kind": "limit",
+    "url": "https://www.oscars.org/events/academy-event-information",
+    "quote": "9025 Wilshire garage opens at 6:30 p.m."
+   },
+   {
+    "summary": "Both garages are locked 30 minutes after the event ends.",
+    "kind": "limit",
+    "url": "https://www.oscars.org/events/academy-event-information",
+    "quote": "Both garages will be closed and locked 30 minutes after the conclusion of the event."
+   },
+   {
+    "summary": "Side streets have strictly enforced residential permit parking requirements.",
+    "kind": "limit",
+    "url": "https://www.oscars.org/events/academy-event-information",
+    "quote": "Please note the strictly-enforced residential parking permit requirements on the side streets."
+   },
+   {
+    "summary": "Parking in the alleys is prohibited by city ordinance.",
+    "kind": "limit",
+    "url": "https://www.oscars.org/events/academy-event-information",
+    "quote": "A city ordinance prohibits parking in the alleys."
+   }
+  ]
+ },
+ "checks": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 4654,
+  "cache_read_input_tokens": 14226,
+  "output_tokens": 1273,
+  "output_tokens_details": {
+   "thinking_tokens": 45
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4654,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 690,
+    "cache_read_input_tokens": 5924,
+    "cache_creation_input_tokens": 376,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 376
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "turns": 6,
+ "ms": 53176,
+ "listUsd": 0.059469900000000006
+}
