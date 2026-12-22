@@ -111,7 +111,7 @@ export function Find({ data, rules, now, onPark }: { data: Data; rules: Rules; n
       {!place && (
         <ul className="places" aria-label="Places with checked parking">
           {findPlaces(places, query).sort((a, b) => a.name.localeCompare(b.name)).map((p, i) => <li key={p.id}><button type="button" onClick={() => choose(p)}><span>{p.name}</span> {i < 30 && <b>{priceFor(p.id, stayMinutes, { visiting: [] }) ?? 'No price'}</b>}</button></li>)}
-          {!findPlaces(places, query).length && <li>{canAsk && query.trim().split(/\s+/).length > 1 ? 'Press Go to read this.' : 'Not covered yet. Only the places listed here have checked parking rules.'}</li>}
+          {!findPlaces(places, query).length && <li>{canAsk && query.trim().split(/\s+/).length > 1 ? 'Press Search to read this.' : 'Not covered yet. Only the places listed here have checked parking rules.'}</li>}
         </ul>
       )}
       </div>

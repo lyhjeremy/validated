@@ -30,6 +30,6 @@ jobs:
         run: |
           git config user.name "$COMMIT_NAME"
           git config user.email "$COMMIT_EMAIL"
-          git add data
+          git add data app/public/data.json
           git diff --cached --quiet || git commit -m "Weekly parking data check"
           git push

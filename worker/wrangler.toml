@@ -10,6 +10,8 @@ binding = "AI"
 [vars]
 PARSE_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
 SPEECH_MODEL = "@cf/openai/whisper-large-v3-turbo"
+# The public copy of the current data, so a data change reaches the app without a site update.
+DATA_URL = "https://raw.githubusercontent.com/lyhjeremy/validated/main/app/public/data.json"
 
 # Ten requests a minute for each visitor.
 [[ratelimits]]
