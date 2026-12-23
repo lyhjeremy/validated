@@ -2,6 +2,8 @@
 
 [![checks](https://github.com/lyhjeremy/validated/actions/workflows/ci.yml/badge.svg)](https://github.com/lyhjeremy/validated/actions/workflows/ci.yml)
 
+[![Three screens: the map, parking options for The Grove, and the saved parking spot](figures/demo.jpg)](https://lyhjeremy.com/validated/)
+
 Finds free and cheap visitor parking in Los Angeles County, says what would change the price, saves where you parked, and reminds you when to walk back. A beta covering 12 places is at [lyhjeremy.com/validated](https://lyhjeremy.com/validated/). [Read the write-up](https://lyhjeremy.com/validated/overview/).
 
 ## How it works
@@ -27,7 +29,7 @@ A movie at Westfield Century City, two and a half hours, arriving at 1 PM. With 
 - Coverage is eight areas so far. A list of about 4,000 places is waiting for research.
 - Many rules come from guides and visitor reports, so they show as low confidence. Posted signs and the garage's own prices always win.
 - Street meters show the city's rate and time limit only. Check the sign for hours, sweeping and permits.
-- Sentence reading was 41 of 46 fully right on its first scored run and 45 of 46 after fixes made with those sentences in view. It has not been scored on new ones.
+- On 50 new sentences hashed before the first run, the model in use (Llama 3.3 70B) read 40 fully right and Llama 3.1 8B read 34. Both made no serious error on 46; the 70B model's four were sentences about a parked car read as searches. [Results](tests/frozen-results.txt).
 
 ## Running it
 

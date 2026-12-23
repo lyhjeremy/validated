@@ -279,7 +279,7 @@
     </div>
     <div class="claims">
       <div class="claim"><div class="n">12 places</div><p>covered so far, in eight areas. The county list has 4,064.</p></div>
-      <div class="claim"><div class="n">41 / 46</div><p>test sentences read fully right on the first run, with the sentences committed before it. 45 of 46 after fixes made with them in view.</p></div>
+      <div class="claim"><div class="n">40 / 50</div><p>new sentences read fully right, hashed before the first run. A model one-ninth the size read 34.</p></div>
       <div class="claim"><div class="n">39 / 100</div><p>places in a research trial had a publishable answer. Supermarkets, hardware and department stores had none.</p></div>
       <div class="claim"><div class="n">166</div><p>browser tests passing on iPhone, Android, Firefox and laptop setups. Real phones are not tested yet.</p></div>
     </div>
@@ -311,6 +311,19 @@
   </section>
 
   <section class="stop">
+    <h2>Testing the sentence reader</h2>
+    <p>I froze 50 new sentences in English, Chinese and Spanish (with typos, parked-car reports and two attempts to give the model orders), then ran the model the app uses and a smaller one on the same prompt. A serious error is a wrong value in a field the answer depends on; a smaller miss is one the form asks about.</p>
+    <div class="hscroll"><table>
+      <thead><tr><th>Model</th><th>Fully right</th><th>No serious error</th><th>Median time</th></tr></thead>
+      <tbody>
+        <tr><td>Llama 3.3 70B (used)</td><td>40 of 50</td><td>46 of 50</td><td>2.0 s</td></tr>
+        <tr><td>Llama 3.1 8B (baseline)</td><td>34 of 50</td><td>46 of 50</td><td>0.6 s</td></tr>
+      </tbody>
+    </table></div>
+    <p>The larger model reads more sentences completely, but the two tie on serious errors and the smaller one is three times faster. All four of the larger model's serious errors read a sentence about a parked car as a search, which is the next thing to fix. <a href="https://github.com/lyhjeremy/validated/blob/main/tests/frozen-results.txt">Every miss, for both models</a>.</p>
+  </section>
+
+  <section class="stop">
     <h2>Covering the county is the open problem</h2>
     <p>In the first trial of 100 places, 125 of 133 quoted sentences were found on their pages. An AI check of 20 rules against their quotes found 17 faithful, and 3 of the 20 were not really parking rules. A second test of 20 places that had answered found a price or time limit at only 7. Scaled to the county, that is roughly one place in seven, from a small sample.</p>
     <div class="chart hscroll"><img src="../figures/trial.svg" width="724" height="468" alt="Bar chart of publishable answers by kind of place: marketplaces and stadiums 5 of 6, beaches 4 of 6, down to 0 of 6 for supermarkets, hardware stores and department stores"></div>
@@ -318,12 +331,13 @@
 
   <section class="stop stop--warn">
     <h2>Limits</h2>
-    <p>Coverage is 12 places. Many rules come from guides and visitor reports and show as low confidence; posted signs and the garage's own prices always win. Street meters show the city's rate and time limit, without hours. The sentence reader has not been scored on new sentences, and no baseline has been measured for it. Lots marked unchecked come from OpenStreetMap and may be closed or private. The app has not run on a real iPhone or Android phone, so push notifications are untested on a device, and the weekly job has not yet run.</p>
+    <p>Coverage is 12 places. Many rules come from guides and visitor reports and show as low confidence; posted signs and the garage's own prices always win. Street meters show the city's rate and time limit, without hours. The 50 test sentences were written for the test and not collected from drivers. Lots marked unchecked come from OpenStreetMap and may be closed or private. The app has not run on a real iPhone or Android phone, so push notifications are untested on a device, and the weekly job has not yet run.</p>
   </section>
 
   <section class="stop stop--end">
     <h2>Next</h2>
     <ul>
+      <li>Fix parked-car sentences that are read as searches, then test on new sentences again.</li>
       <li>Test on real phones: microphone, share sheet, notifications, location and offline.</li>
       <li>Research the places where a price is most likely to be published, and leave the zero-result kinds for last.</li>
       <li>Work through the county list until every place has a status.</li>

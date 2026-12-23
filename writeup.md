@@ -19,8 +19,10 @@ For research, Claude returns each rule with a sentence copied from a public page
 | Measure | Result |
 | --- | --- |
 | Coverage | 12 places in eight areas |
-| Sentence reading, first run on 46 committed sentences | 41 fully right |
-| Same sentences after fixes | 45 fully right |
+| 50 new sentences, hashed before the first run: Llama 3.3 70B (used) | 40 fully right, median 2.0 s |
+| Same sentences: Llama 3.1 8B (baseline) | 34 fully right, median 0.6 s |
+| Neither model made a serious error | 46 of 50, both |
+| Earlier 46 development sentences | 41 on the first run, 45 after fixes |
 | Research trial | 39 of 100 places had a publishable answer |
 | Quotes found on the cited page in that trial | 125 of 133 |
 | Second test, rules as numbers | price or time limit at 7 of 20 places |
@@ -33,7 +35,7 @@ For research, Claude returns each rule with a sentence copied from a public page
 
 ## Limits
 
-Many rules come from guides and visitor reports and show as low confidence. Posted signs and the garage's own prices always win. The sentence reader has not been scored on new sentences and has no measured baseline. Nothing has been tried on a real iPhone or Android phone, including push notifications. Unchecked lots may be closed or private. The weekly job has not yet run.
+Many rules come from guides and visitor reports and show as low confidence. Posted signs and the garage's own prices always win. The 50 test sentences were written for the test, by someone who knew the prompt, and not collected from drivers. All four serious errors by the 70B model read a sentence about a parked car as a search, and one sentence written to give it orders switched on the free-only filter. The smaller model had as few serious errors at a third of the time. Nothing has been tried on a real iPhone or Android phone, including push notifications. Unchecked lots may be closed or private. The weekly job has not yet run.
 
 ## Sources
 

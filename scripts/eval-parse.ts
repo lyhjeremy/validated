@@ -1,5 +1,5 @@
-// Scores the sentence reader against tests/parse-examples.json through a running Worker.
-// Usage: npx tsx scripts/eval-parse.ts [http://localhost:8787]
+// Scores the sentence reader through a running Worker, with the median and slowest times.
+// Usage: npx tsx scripts/eval-parse.ts [http://localhost:8787] [tests/parse-examples.json]
 // "Wrong" is a value that differs from what was said (the dangerous kind). "Missed" is a value left empty, which the form asks for.
 import { readFileSync } from 'node:fs';
 import { matchPlace, resolveTime, type Fields } from '../shared/engine/parse.ts';
@@ -8,15 +8,18 @@ import { toLocal } from '../shared/engine/time.ts';
 const base = process.argv[2] ?? 'http://localhost:8787';
 const data = JSON.parse(readFileSync('app/public/data.json', 'utf8')) as { areas: { destinations: Parameters<typeof matchPlace>[1] }[] };
 const places = data.areas.flatMap((a) => a.destinations);
-const examples = JSON.parse(readFileSync('tests/parse-examples.json', 'utf8')) as [string, Record<string, unknown>][];
+const examples = JSON.parse(readFileSync(process.argv[3] ?? 'tests/parse-examples.json', 'utf8')) as [string, Record<string, unknown>][];
 const now = new Date('2026-12-22T22:20:00Z');
 const hhmm = (said: string | null, when: 'past' | 'future') => { const d = said ? resolveTime(said, now, when) : null; if (!d) return null; const l = toLocal(d); return `${String(l.hour).padStart(2, '0')}:${String(l.minute).padStart(2, '0')}`; };
 const REQUIRED = ['mode', 'place', 'stayMinutes', 'enteredAt', 'minutesAgo'];
 
 let right = 0, safe = 0, failures = 0;
+const times: number[] = [];
 for (const [sentence, expected] of examples) {
+  const start = Date.now();
   const res = await fetch(`${base}/api/parse`, { method: 'POST', headers: { 'content-type': 'application/json', 'cf-connecting-ip': `eval-${right}-${safe}-${failures}-${Math.random()}` }, body: JSON.stringify({ text: sentence }) });
   const body = (await res.json()) as { fields?: Fields; error?: string };
+  times.push(Date.now() - start);
   if (!body.fields) { failures++; console.log(`ERROR ${body.error}  ${sentence}`); if (body.error === 'slow_down') break; continue; }
   const f = body.fields;
   const got: Record<string, unknown> = { ...f, place: f.place ? matchPlace(f.place, places) : null, arriveAt: hhmm(f.arriveAt, 'future'), enteredAt: hhmm(f.enteredAt, 'past') };
@@ -30,4 +33,6 @@ for (const [sentence, expected] of examples) {
   if (!wrong.length) safe++;
   if (off.length) console.log(`${wrong.length ? 'WRONG' : 'partial'}  ${sentence}\n    ${off.map((k) => `${k}: ${got[k]} (want ${want[k]})`).join(', ')}`);
 }
-console.log(`\n${right}/${examples.length} fully right, ${safe}/${examples.length} with no wrong required field, ${failures} errors`);
+times.sort((a, b) => a - b);
+console.log(`\nmedian ${times[Math.floor(times.length / 2)]} ms, p95 ${times[Math.ceil(times.length * 0.95) - 1]} ms`);
+console.log(`${right}/${examples.length} fully right, ${safe}/${examples.length} with no wrong required field, ${failures} errors`);
